@@ -1,0 +1,163 @@
+timestamp 1611405103
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use iso_switch_via_med iso_switch_via_med_15 1 0 2209 0 -1 -1882
+use iso_switch_via_med iso_switch_via_med_11 1 0 1736 0 -1 -1316
+use iso_switch_via_med iso_switch_via_med_10 1 0 1420 0 -1 -1316
+use iso_switch_via_med iso_switch_via_med_9 1 0 2052 0 -1 -1316
+use iso_switch_via_med iso_switch_via_med_8 1 0 1893 0 -1 -1882
+use iso_switch_via_med iso_switch_via_med_7 1 0 1577 0 -1 -1882
+use iso_switch_via_med iso_switch_via_med_6 1 0 1261 0 -1 -1882
+use iso_switch_via_med iso_switch_via_med_1 1 0 945 0 -1 -1882
+use iso_switch_via_med iso_switch_via_med_0 1 0 1104 0 -1 -1316
+use iso_switch_via_med iso_switch_via_med_27 -1 0 4740 0 -1 -1314
+use iso_switch_via_med iso_switch_via_med_18 -1 0 4582 0 -1 -1880
+use iso_switch_via_med iso_switch_via_med_17 -1 0 4266 0 -1 -1880
+use iso_switch_via_med iso_switch_via_med_13 -1 0 4424 0 -1 -1314
+use iso_switch_via_med iso_switch_via_med_12 -1 0 4108 0 -1 -1314
+use sky130_fd_pr__nfet_g5v0d10v5_N9BQ2J XM15 -1 0 3737 0 1 1097
+use sky130_fd_pr__pfet_g5v0d10v5_KLJ6Y6 XM4 1 0 2265 0 1 1113
+port "out" 6 4206 604 4374 804 m2
+port "in" 7 4207 1396 4373 1596 m2
+port "on" 2 3089 1996 3156 2172 m1
+port "off" 3 2981 1992 3049 2173 m1
+port "vss" 4 4140 315 4340 422 m1
+port "vdd" 5 1481 1786 1681 1864 m1
+node "out" 1 714.206 4206 604 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1203120 6434 0 0 0 0 0 0 0 0
+node "in" 1 734.626 4207 1396 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1220832 6516 0 0 0 0 0 0 0 0
+node "on" 12 72.859 3089 1996 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 129680 7036 0 0 0 0 0 0 0 0 0 0
+node "off" 14 767.757 2981 1992 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 167700 8806 0 0 0 0 0 0 0 0 0 0
+node "vss" 563 519.178 4140 315 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 554123 10070 516124 7856 0 0 0 0 0 0 0 0 0 0
+node "w_3126_333#" 5426 0 3126 333 pw 1893192 5534 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "vdd" 51811 26590.8 1481 1786 m1 0 0 6310820 10386 2945979 20220 0 0 0 0 0 0 771080 20840 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2009030 28440 604636 9480 0 0 0 0 0 0 0 0 0 0
+substrate "SUB" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "w_3126_333#" "out" 251.375
+cap "vdd" "out" 526.343
+cap "in" "vss" 647.095
+cap "vdd" "off" 1507.54
+cap "vss" "on" 882.744
+cap "vdd" "w_3126_333#" 5810.82
+cap "vss" "out" 649.781
+cap "off" "vss" 0.357971
+cap "vss" "w_3126_333#" 1724.89
+cap "vdd" "vss" 2066.8
+cap "in" "on" 400.506
+cap "in" "out" 740.691
+cap "in" "off" 438.8
+cap "on" "out" 378.165
+cap "off" "on" 802.909
+cap "in" "w_3126_333#" 252.609
+cap "in" "vdd" 568.821
+cap "on" "w_3126_333#" 503.087
+cap "vdd" "on" 233.518
+cap "off" "out" 500.315
+cap "XM4/w_n861_n797#" "XM15/a_n287_n588#" -0.0544554
+cap "XM4/a_603_n500#" "XM4/w_n861_n797#" 306.263
+cap "XM4/a_603_n500#" "XM4/a_503_n597#" 401.501
+cap "XM4/w_n861_n797#" "XM4/a_503_n597#" 45.5701
+cap "XM4/a_603_n500#" "XM4/a_445_n500#" 1531.04
+cap "XM4/w_n861_n797#" "XM4/a_445_n500#" -49.8119
+cap "XM4/a_445_n500#" "XM4/a_503_n597#" 185.057
+cap "XM4/a_503_n597#" "XM4/a_445_n500#" 35.329
+cap "XM4/a_445_n500#" "XM15/a_n287_n588#" 258.297
+cap "XM15/a_n479_n678#" "XM4/a_445_n500#" 30.9779
+cap "XM4/w_n861_n797#" "XM4/a_445_n500#" -14.2791
+cap "XM4/a_503_n597#" "XM4/a_603_n500#" 475.97
+cap "XM4/a_603_n500#" "XM15/a_n287_n588#" 254.729
+cap "XM4/a_603_n500#" "XM15/a_n479_n678#" -185.054
+cap "XM4/w_n861_n797#" "XM4/a_603_n500#" 64.235
+cap "XM4/a_503_n597#" "XM15/a_n287_n588#" 4.09273
+cap "XM4/a_603_n500#" "XM4/a_445_n500#" 1556.47
+cap "XM4/a_503_n597#" "XM15/a_n479_n678#" 3.91743
+cap "XM4/a_503_n597#" "XM4/w_n861_n797#" 23.708
+cap "XM15/a_n479_n678#" "XM15/a_n287_n588#" 65.0693
+cap "XM4/w_n861_n797#" "XM15/a_n287_n588#" 56.5981
+cap "XM4/w_n861_n797#" "XM15/a_n479_n678#" 26.6799
+cap "XM15/a_n287_n588#" "XM15/a_n479_n678#" 17.0608
+cap "vdd" "XM4/a_445_n500#" -7.10543e-15
+cap "XM15/a_n479_n678#" "XM4/a_503_n597#" 0.00972007
+cap "vdd" "XM4/a_603_n500#" 5.68434e-14
+cap "XM4/a_445_n500#" "XM15/a_n479_n678#" 304.218
+cap "XM15/a_n287_n588#" "XM4/a_445_n500#" -19.5171
+cap "XM15/a_n479_n678#" "XM4/a_603_n500#" -92.4258
+cap "XM15/a_n287_n588#" "XM4/a_603_n500#" 5.69105
+cap "XM4/a_445_n500#" "XM4/a_603_n500#" 186.202
+cap "vdd" "XM15/a_n479_n678#" 0.963478
+cap "XM15/a_n287_n588#" "vdd" 3.43219
+cap "XM4/a_503_n597#" "XM4/a_603_n500#" 46.2648
+cap "XM4/w_n861_n797#" "XM4/a_603_n500#" 52.8707
+cap "XM4/a_445_n500#" "XM4/a_503_n597#" 254.317
+cap "XM4/a_445_n500#" "XM4/w_n861_n797#" -47.1853
+cap "XM4/w_n861_n797#" "XM4/a_503_n597#" 74.945
+cap "XM4/a_445_n500#" "XM4/a_603_n500#" 416.469
+cap "XM15/a_n287_n588#" "XM4/a_445_n500#" 234.022
+cap "XM4/a_445_n500#" "XM4/a_503_n597#" 67.72
+cap "XM15/a_n287_n588#" "XM4/a_503_n597#" 2.74297
+cap "XM15/a_n479_n678#" "XM4/a_603_n500#" -2.60723
+cap "XM4/w_n861_n797#" "XM15/a_n479_n678#" 9.61734
+cap "XM15/a_n479_n678#" "XM4/a_445_n500#" -38.4442
+cap "XM15/a_n479_n678#" "XM4/a_503_n597#" 4.52066
+cap "XM15/a_n479_n678#" "XM15/a_n287_n588#" 131.217
+cap "XM4/w_n861_n797#" "XM4/a_603_n500#" 8.29744
+cap "XM4/a_445_n500#" "XM4/a_603_n500#" 355.971
+cap "XM4/w_n861_n797#" "XM4/a_445_n500#" -12.7105
+cap "XM15/a_n287_n588#" "XM4/a_603_n500#" 37.9668
+cap "XM4/w_n861_n797#" "XM15/a_n287_n588#" 40.3484
+cap "XM4/a_503_n597#" "XM4/a_603_n500#" 83.7192
+cap "XM4/w_n861_n797#" "XM4/a_503_n597#" 49.169
+cap "XM15/a_n479_n678#" "vdd" 0.0114804
+cap "XM4/a_603_n500#" "vdd" -5.55112e-17
+cap "XM15/a_n287_n588#" "XM15/a_n479_n678#" 29.0471
+cap "XM15/a_n479_n678#" "XM4/a_445_n500#" 79.3163
+cap "XM15/a_n287_n588#" "XM4/a_603_n500#" 0.033046
+cap "XM4/a_603_n500#" "XM4/a_445_n500#" -23.9157
+cap "XM15/a_n479_n678#" "XM4/a_603_n500#" -1.20584
+cap "XM15/a_n287_n588#" "vdd" 3.4362
+cap "vdd" "XM4/a_445_n500#" 0.25785
+cap "XM15/a_n287_n588#" "XM4/a_445_n500#" 0.763027
+merge "XM4/a_445_n500#" "XM4/a_129_n500#" -4376.01 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -138690 -6674 -456608 -8136 0 0 0 0 0 0 0 0
+merge "XM4/a_129_n500#" "XM4/a_n187_n500#"
+merge "XM4/a_n187_n500#" "XM4/a_n503_n500#"
+merge "XM4/a_n503_n500#" "iso_switch_via_med_27/m1_612_n2914#"
+merge "iso_switch_via_med_27/m1_612_n2914#" "XM15/a_n345_n500#"
+merge "XM15/a_n345_n500#" "iso_switch_via_med_13/m1_612_n2914#"
+merge "iso_switch_via_med_13/m1_612_n2914#" "XM15/a_n29_n500#"
+merge "XM15/a_n29_n500#" "iso_switch_via_med_12/m1_612_n2914#"
+merge "iso_switch_via_med_12/m1_612_n2914#" "XM15/a_287_n500#"
+merge "XM15/a_287_n500#" "iso_switch_via_med_11/m1_612_n2914#"
+merge "iso_switch_via_med_11/m1_612_n2914#" "iso_switch_via_med_10/m1_612_n2914#"
+merge "iso_switch_via_med_10/m1_612_n2914#" "iso_switch_via_med_9/m1_612_n2914#"
+merge "iso_switch_via_med_9/m1_612_n2914#" "iso_switch_via_med_0/m1_612_n2914#"
+merge "iso_switch_via_med_0/m1_612_n2914#" "in"
+merge "XM4/a_603_n500#" "XM4/a_287_n500#" -4237.56 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -136114 -6562 -438880 -8048 0 0 0 0 0 0 0 0
+merge "XM4/a_287_n500#" "XM4/a_n29_n500#"
+merge "XM4/a_n29_n500#" "XM4/a_n345_n500#"
+merge "XM4/a_n345_n500#" "XM4/a_n661_n500#"
+merge "XM4/a_n661_n500#" "iso_switch_via_med_18/m1_612_n2914#"
+merge "iso_switch_via_med_18/m1_612_n2914#" "XM15/a_n187_n500#"
+merge "XM15/a_n187_n500#" "iso_switch_via_med_17/m1_612_n2914#"
+merge "iso_switch_via_med_17/m1_612_n2914#" "XM15/a_129_n500#"
+merge "XM15/a_129_n500#" "iso_switch_via_med_15/m1_612_n2914#"
+merge "iso_switch_via_med_15/m1_612_n2914#" "iso_switch_via_med_8/m1_612_n2914#"
+merge "iso_switch_via_med_8/m1_612_n2914#" "iso_switch_via_med_7/m1_612_n2914#"
+merge "iso_switch_via_med_7/m1_612_n2914#" "iso_switch_via_med_6/m1_612_n2914#"
+merge "iso_switch_via_med_6/m1_612_n2914#" "iso_switch_via_med_1/m1_612_n2914#"
+merge "iso_switch_via_med_1/m1_612_n2914#" "out"
+merge "XM15/a_n287_n588#" "XM15/a_n129_n588#" -824.477 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -26496 -2048 0 0 0 0 0 0 0 0 0 0
+merge "XM15/a_n129_n588#" "XM15/a_29_n588#"
+merge "XM15/a_29_n588#" "XM15/a_187_n588#"
+merge "XM15/a_187_n588#" "on"
+merge "XM4/a_503_n597#" "XM4/a_345_n597#" -1060.6 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -52992 -4096 0 0 0 0 0 0 0 0 0 0
+merge "XM4/a_345_n597#" "XM4/a_187_n597#"
+merge "XM4/a_187_n597#" "XM4/a_29_n597#"
+merge "XM4/a_29_n597#" "XM4/a_n129_n597#"
+merge "XM4/a_n129_n597#" "XM4/a_n287_n597#"
+merge "XM4/a_n287_n597#" "XM4/a_n445_n597#"
+merge "XM4/a_n445_n597#" "XM4/a_n603_n597#"
+merge "XM4/a_n603_n597#" "off"
+merge "XM15/a_n479_n678#" "vss" -1240.66 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -100860 -8908 0 0 0 0 0 0 0 0 0 0 0 0
+merge "vss" "w_3126_333#"
+merge "XM4/w_n861_n797#" "vdd" -16439.5 0 0 -1088340 -3062 -1015999 -15804 0 0 0 0 0 0 -227920 -6160 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -671968 -17402 0 0 0 0 0 0 0 0 0 0 0 0

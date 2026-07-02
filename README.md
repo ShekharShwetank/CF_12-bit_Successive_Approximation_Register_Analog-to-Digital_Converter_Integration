@@ -2,7 +2,7 @@
 
 <img src="https://umsousercontent.com/lib_lnlnuhLgkYnZdkSC/hj0vk05j0kemus1i.png" alt="ChipFoundry Logo" height="140" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&size=44&duration=3000&pause=600&color=4C6EF5&center=true&vCenter=true&width=1100&lines=Caravel+User+Project+Template;OpenLane+%2B+ChipFoundry+Flow;Verification+and+Shuttle-Ready)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&size=44&duration=3000&pause=600&color=4C6EF5&center=true&vCenter=true&width=1100&lines=12-bit+SAR+ADC+User+Project;OpenLane+%2B+ChipFoundry+Flow;Verification+and+Characterization)](https://git.io/typing-svg)
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![ChipFoundry Marketplace](https://img.shields.io/badge/ChipFoundry-Marketplace-6E40C9.svg)](https://platform.chipfoundry.io/marketplace)
@@ -17,15 +17,22 @@
 - [Starting Your Project](#starting-your-project)
 - [Development Flow](#development-flow)
 - [GPIO Configuration](#gpio-configuration)
+- [Verification & Characterization](#verification--characterization)
 - [Local Precheck](#local-precheck)
 - [Checklist for Shuttle Submission](#checklist-for-shuttle-submission)
 
-## Overview
-This repository contains a user project designed for integration into the **Caravel chip user space**. Use it as a template for integrating custom RTL with Caravel's system-on-chip (SoC) utilities, including:
+---
 
-* **IO Pads:** Configurable general-purpose input/output.
-* **Logic Analyzer Probes:** 128 signals for non-intrusive hardware debugging.
-* **Wishbone Port:** A 32-bit standard bus interface for communication between the RISC-V management core and your custom hardware.
+## Overview
+This repository contains a **12-bit Successive Approximation Register (SAR) Analog-to-Digital Converter (ADC)** user project integrated into the **Caravel chip user space**. It combines ChipFoundry's `sky130_ef_ip__adc3v_12bit` analog macro with a custom digital SAR controller (`sar_ctrl.v`) and is instantiated inside `user_project_wrapper.v` via direct LA/GPIO control (`ADC_TOP`).
+
+The ADC uses:
+* **Analog Pin Connection:** The analog input is routed to `analog_io[16]`.
+* **Direct LA/GPIO Control:** Control and configurations are wired directly to Logic Analyzer (LA) signals for manual or firmware-driven control.
+
+### Trim Divisor Note
+The analog macro uses a trim divisor of `4069` rather than the traditional `4096`. As a result, codes `4069–4095` are unreachable by design. This scaling is compensated for in the characterization and conversion calculations:
+$$V_{in} = V_{refL} + \text{code} \times \frac{V_{refH} - V_{refL}}{4069.0}$$
 
 ---
 
@@ -42,7 +49,7 @@ For detailed hardware specifications and register maps, refer to the following o
 Ensure your environment meets the following requirements:
 
 1. **Docker** [Linux](https://docs.docker.com/desktop/setup/install/linux/ubuntu/) | [Windows](https://docs.docker.com/desktop/setup/install/windows-install/) | [Mac](https://docs.docker.com/desktop/setup/install/mac-install/)
-2. **Python 3.8+** with `pip`.
+2. **Python 3.8+** with `pip` and environment dependencies.
 3. **Git**: For repository management.
 
 ---
@@ -53,9 +60,11 @@ A successful Caravel project requires a specific directory layout for the automa
 | Directory | Description |
 | :--- | :--- |
 | `openlane/` | Configuration files for hardening macros and the wrapper. |
-| `verilog/rtl/` | Source Verilog code for the project. |
+| `verilog/rtl/` | Source Verilog code for the project wrapper. |
 | `verilog/gl/` | Gate-level netlists (generated after hardening). |
 | `verilog/dv/` | Design Verification (cocotb and Verilog testbenches). |
+| `ip/ADC_TOP/` | GDS, LEF, PNL, and RTL source code of the 12-bit SAR ADC IP macro block. |
+| `tests/adc_characterization/` | Python/ngspice/iverilog verification and characterization suite. |
 | `gds/` | Final GDSII binary files for fabrication. |
 | `lef/` | Library Exchange Format files for the macros. |
 
@@ -64,7 +73,7 @@ A successful Caravel project requires a specific directory layout for the automa
 ## Starting Your Project
 
 ### 1. Repository Setup
-Create a new repository based on the `caravel_user_project` template and clone it to your local machine:
+Create a new repository based on the template and clone it to your local machine:
 
 ```bash
 git clone <your-github-repo-URL>
@@ -122,54 +131,36 @@ cf harden <macro_name>   # Harden a specific macro
 ```
 
 #### Integration
-Instantiate your module(s) in `verilog/rtl/user_project_wrapper.v`.
+The macro is instantiated in `verilog/rtl/user_project_wrapper.v` as:
 
-Update `openlane/user_project_wrapper/config.json` environment variables (`VERILOG_FILES_BLACKBOX`, `EXTRA_LEFS`, `EXTRA_GDS_FILES`) to point to your new macros.
+```verilog
+ADC_TOP i_adc_top (
+`ifdef USE_POWER_PINS
+    .DVPWR(vccd1),
+    .DVGND(vssd1),
+    .AVPWR(vdda1),
+    .AVGND(vssa1),
+`endif
+    .ena_follower_amp(la_data_in[0]),
+    .ena_adc(la_data_in[1]),
+    .adc_reset(la_data_in[2]),
+    .adc_hold(la_data_in[3]),
+    .adc_dac_val(la_data_in[15:4]),
+    .adc_cmp(la_data_out[0]),
+    .adc_in(analog_io[16])
+);
+```
+
+Ensure your `openlane/user_project_wrapper/config.json` environment variables (`VERILOG_FILES_BLACKBOX`, `EXTRA_LEFS`, `EXTRA_GDS_FILES`) point to the `ADC_TOP` macros.
 
 #### Wrapper Hardening
-Finalize the top-level user project:
+Finalize the top-level user project wrapper:
 
 ```bash
 cf harden user_project_wrapper
 ```
 
-### Verification
-
-#### 1. Simulation
-We use cocotb for functional verification. Ensure your file lists are updated in `verilog/includes/`.
-
-**Configure GPIO settings first (required before verification):**
-
-```bash
-cf gpio-config
-```
-
-This interactive command will:
-- Configure all GPIO pins interactively
-- Automatically update `verilog/rtl/user_defines.v`
-- Automatically run `gen_gpio_defaults.py` to generate GPIO defaults for simulation
-
-GPIO configuration is required before running any verification tests.
-
-Run RTL Simulation:
-
-```bash
-cf verify <test_name>
-```
-
-Run Gate-Level (GL) Simulation:
-
-```bash
-cf verify <test_name> --sim gl
-```
-
-Run all tests:
-
-```bash
-cf verify --all
-```
-
-#### 2. Static Timing Analysis (STA)
+### Static Timing Analysis (STA)
 Verify that your design meets timing constraints using OpenSTA:
 
 ```bash
@@ -212,6 +203,57 @@ This command will:
 
 ---
 
+## Verification & Characterization
+
+### 1. Simulation
+We use cocotb for functional verification of the wrapper. Ensure your file lists are updated in `verilog/includes/`.
+
+**Configure GPIO settings first (required before verification):**
+```bash
+cf gpio-config
+```
+
+This interactive command will:
+- Configure all GPIO pins interactively
+- Automatically update `verilog/rtl/user_defines.v`
+- Automatically run `gen_gpio_defaults.py` to generate GPIO defaults for simulation
+
+Run RTL Simulation:
+```bash
+cf verify <test_name>
+```
+
+Run Gate-Level (GL) Simulation:
+```bash
+cf verify <test_name> --sim gl
+```
+
+Run all verification tests:
+```bash
+cf verify --all
+```
+
+### 2. ADC Characterization Suite
+A comprehensive verification and characterization suite is located in `tests/adc_characterization`. This suite validates the design against absolute performance thresholds across schematic, post-layout extracted SPICE, and RTL levels.
+
+To run the characterization suite:
+```bash
+python tests/adc_characterization/run_all_tests.py
+```
+
+#### Verification Engines
+The characterization suite evaluates the ADC design using three distinct engines:
+* **`[BEHAVIORAL]`**: A Python SAR model re-implementing Efabless `sky130_ef_ip__adc3v_12bit` behavior. Used for static DC metrics (DNL/INL) and dynamic AC FFT analysis (SNR/SFDR/THD/ENOB/IMD) against absolute performance thresholds.
+* **`[PHYSICAL]`**: Magic GDS→SPICE extraction combined with ngspice transistor/resistor simulations. Covers the open-source resistor divider chain (`res_div`) and `ADC_TOP` wire parasitics.
+* **`[HYBRID]`**: Actual RTL simulation in iverilog/vvp combined with behavioral analog models.
+
+#### Physical Design Highlights
+* **Resistor Divider Parasitics**: Layout extraction verifies a total parasitic capacitance of **23.797 fF** for the resistor divider (`res_div`).
+* **Top Level Parasitics**: The wire parasitic extraction of `ADC_TOP` measures a total parasitic capacitance of **30.261 pF**.
+* **Contact Shift**: Layout updates include a contact shift of `Y=+0.8µm` (layout-extracted verified) to optimize routing path impedance and improve settling time.
+
+---
+
 ## Local Precheck
 Before submitting your design for fabrication, run the local precheck to ensure it complies with all shuttle requirements:
 
@@ -228,12 +270,14 @@ You can also run specific checks or disable LVS:
 cf precheck --disable-lvs                    # Skip LVS check
 cf precheck --checks gpio_defines --checks xor  # Run specific checks only
 ```
+
 ---
 
 ## Checklist for Shuttle Submission
-- [ ] Top-level macro is named user_project_wrapper.
+- [ ] Top-level macro is named `user_project_wrapper`.
 - [ ] Full Chip Simulation passes for both RTL and GL.
-- [ ] Hardened Macros are LVS and DRC clean.
-- [ ] user_project_wrapper matches the required pin order/template.
-- [ ] Design passes the local cf precheck.
+- [ ] Hardened Macros (including `ADC_TOP`) are LVS and DRC clean.
+- [ ] `user_project_wrapper` matches the required pin order/template.
+- [ ] Design passes the local `cf precheck`.
 - [ ] Documentation (this README) is updated with project-specific details.
+

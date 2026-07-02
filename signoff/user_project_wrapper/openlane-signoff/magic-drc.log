@@ -11,203 +11,87 @@ The following types are not handled by extraction and will be treated as non-ele
     ubm 
 Scaled tech values by 2 / 1 to match internal grid scaling
 Loading sky130A Device Generator Menu ...
-Loading "/nix/store/pqxyc4xmydcs5adig47yyc29r3svp5nx-python3-3.11.9-env/lib/python3.11/site-packages/librelane/scripts/magic/wrapper.tcl" from command line.
+Loading "/nix/store/wn1fdnkvfs0r3b197kgsf2fwavmsn82c-python3.11-librelane-2.4.6/lib/python3.11/site-packages/librelane/scripts/magic/wrapper.tcl" from command line.
 Warning: Calma reading is not undoable!  I hope that's OK.
 Library written using GDS-II Release 3.0
 Library name: user_project_wrapper
-Reading "EZ_sky130_ef_sc_hd__decap_40_12".
-Reading "EZ_sky130_fd_sc_hd__decap_3".
-Reading "EZ_sky130_fd_sc_hd__fill_1".
-Reading "EZ_sky130_fd_sc_hd__tapvpwrvgnd_1".
-Reading "EZ_sky130_fd_sc_hd__fill_2".
-Reading "EZ_sky130_fd_sc_hd__fill_4".
-Reading "EZ_sky130_fd_sc_hd__buf_4".
-Reading "EZ_sky130_fd_sc_hd__fill_8".
-Reading "EZ_sky130_fd_sc_hd__diode_2".
-Reading "EZ_sky130_fd_sc_hd__buf_12".
-Reading "EZ_sky130_fd_sc_hd__clkbuf_8".
-Reading "EZ_sky130_fd_sc_hd__dlygate4sd3_1".
-Reading "EZ_sky130_fd_sc_hd__clkbuf_4".
-Reading "EZ_sky130_fd_sc_hd__buf_2".
-Reading "EZ_sky130_fd_sc_hd__dfxtp_1".
-Reading "EZ_sky130_fd_sc_hd__mux2_1".
-Reading "EZ_sky130_fd_sc_hd__dfxtp_2".
-Reading "EZ_sky130_fd_sc_hd__conb_1".
-Reading "EZ_sky130_fd_sc_hd__and2_4".
-Reading "EZ_sky130_fd_sc_hd__and2_2".
-Reading "EZ_sky130_fd_sc_hd__nand2_8".
-Reading "EZ_sky130_fd_sc_hd__nor2_2".
-Reading "EZ_sky130_fd_sc_hd__inv_2".
-Reading "EZ_sky130_fd_sc_hd__buf_6".
-Reading "EZ_sky130_fd_sc_hd__nand3b_4".
-Reading "EZ_sky130_fd_sc_hd__a211o_1".
-Reading "EZ_sky130_fd_sc_hd__nor2_1".
-Reading "EZ_sky130_fd_sc_hd__and3_1".
-Reading "EZ_sky130_fd_sc_hd__a21oi_4".
-Reading "EZ_sky130_fd_sc_hd__and2b_1".
-Reading "EZ_sky130_fd_sc_hd__buf_1".
-Reading "EZ_sky130_fd_sc_hd__a22o_1".
-Reading "EZ_sky130_fd_sc_hd__a31o_1".
-Reading "EZ_sky130_fd_sc_hd__o21a_1".
-Reading "EZ_sky130_fd_sc_hd__a221o_1".
-Reading "EZ_sky130_fd_sc_hd__a32o_1".
-Reading "EZ_sky130_fd_sc_hd__and2_1".
-Reading "EZ_sky130_fd_sc_hd__nand2_1".
-Reading "EZ_sky130_fd_sc_hd__o2bb2a_1".
-Reading "EZ_sky130_fd_sc_hd__a21oi_1".
-Reading "EZ_sky130_fd_sc_hd__o21ai_1".
-Reading "EZ_sky130_fd_sc_hd__a32o_4".
-Reading "EZ_sky130_fd_sc_hd__a21o_1".
-Reading "EZ_sky130_fd_sc_hd__or3b_2".
-Reading "EZ_sky130_fd_sc_hd__and2b_2".
-Reading "EZ_sky130_fd_sc_hd__a31o_4".
-Reading "EZ_sky130_fd_sc_hd__clkbuf_1".
-Reading "EZ_sky130_fd_sc_hd__or3b_4".
-Reading "EZ_sky130_fd_sc_hd__and4_1".
-Reading "EZ_sky130_fd_sc_hd__a41o_4".
-Reading "EZ_sky130_fd_sc_hd__and3b_4".
-Reading "EZ_sky130_fd_sc_hd__buf_8".
-Reading "EZ_sky130_fd_sc_hd__clkbuf_16".
-Reading "EZ_sky130_fd_sc_hd__dfxtp_4".
-Reading "EZ_sky130_fd_sc_hd__nor2_8".
-Reading "EZ_sky130_fd_sc_hd__or2_1".
-Reading "EZ_sky130_fd_sc_hd__o31a_1".
-Reading "EZ_sky130_fd_sc_hd__o211a_1".
-Reading "EZ_sky130_fd_sc_hd__o32a_1".
-Reading "EZ_sky130_fd_sc_hd__a31oi_1".
-Reading "EZ_sky130_fd_sc_hd__o31ai_1".
-Reading "EZ_sky130_fd_sc_hd__o211ai_4".
-Reading "EZ_sky130_fd_sc_hd__a41oi_4".
-Reading "EZ_sky130_fd_sc_hd__and4_2".
-Reading "EZ_sky130_fd_sc_hd__xor2_1".
-Reading "EZ_sky130_fd_sc_hd__or2_2".
-Reading "EZ_sky130_fd_sc_hd__nor2_4".
-Reading "EZ_sky130_fd_sc_hd__or3_4".
-Reading "EZ_sky130_fd_sc_hd__nand2_2".
-Reading "EZ_sky130_fd_sc_hd__xnor2_1".
-Reading "EZ_sky130_fd_sc_hd__and3b_1".
-Reading "EZ_sky130_fd_sc_hd__a31o_2".
-Reading "EZ_sky130_fd_sc_hd__a21bo_1".
-Reading "EZ_sky130_fd_sc_hd__a21boi_1".
-Reading "EZ_sky130_fd_sc_hd__nand2b_1".
-Reading "EZ_sky130_fd_sc_hd__xnor2_2".
-Reading "EZ_sky130_fd_sc_hd__nand4_2".
-Reading "EZ_sky130_fd_sc_hd__a41o_1".
-Reading "EZ_sky130_fd_sc_hd__and4_4".
-Reading "EZ_sky130_fd_sc_hd__clkbuf_2".
-Reading "user_proj_example".
-    5000 uses
-    10000 uses
-    15000 uses
-    20000 uses
-    25000 uses
-    30000 uses
-    35000 uses
-    40000 uses
-    45000 uses
-    50000 uses
-    55000 uses
-    60000 uses
-    65000 uses
-    70000 uses
-    75000 uses
-    80000 uses
-    85000 uses
-    90000 uses
-    95000 uses
-    100000 uses
-    105000 uses
-    110000 uses
-    115000 uses
-    120000 uses
-    125000 uses
-    130000 uses
-    135000 uses
-    140000 uses
-    145000 uses
-    150000 uses
-    155000 uses
-    160000 uses
-    165000 uses
-    170000 uses
-    175000 uses
-    180000 uses
-    185000 uses
-    190000 uses
-    195000 uses
-    200000 uses
-    205000 uses
-    210000 uses
-    215000 uses
-    220000 uses
-    225000 uses
-    230000 uses
-    235000 uses
-    240000 uses
-    245000 uses
-    250000 uses
-    255000 uses
-    260000 uses
-    265000 uses
-    270000 uses
-    275000 uses
-    280000 uses
-    285000 uses
-    290000 uses
-    295000 uses
-    300000 uses
-    305000 uses
-    310000 uses
-    315000 uses
-    320000 uses
-    325000 uses
-    330000 uses
-    335000 uses
-    340000 uses
-    345000 uses
-    350000 uses
-    355000 uses
-    360000 uses
-    365000 uses
-    370000 uses
-    375000 uses
-    380000 uses
-    385000 uses
-    390000 uses
-    395000 uses
-    400000 uses
-    405000 uses
-    410000 uses
-    415000 uses
-    420000 uses
-    425000 uses
-    430000 uses
-    435000 uses
-    440000 uses
-    445000 uses
-    450000 uses
-    455000 uses
-    460000 uses
-    465000 uses
-    470000 uses
-    475000 uses
-    480000 uses
-    485000 uses
-    490000 uses
-    495000 uses
-    500000 uses
-    505000 uses
-    510000 uses
-    515000 uses
-    520000 uses
-    525000 uses
-    530000 uses
-    535000 uses
-    540000 uses
-    545000 uses
-    550000 uses
-    555000 uses
+Reading "WU_iso_switch_via_med".
+Reading "WU_sky130_fd_pr__nfet_g5v0d10v5_N9BQ2J".
+Reading "WU_sky130_fd_pr__pfet_g5v0d10v5_KLJ6Y6".
+Reading "WU_sky130_fd_pr__pfet_g5v0d10v5_KLHCT5".
+Reading "WU_sky130_fd_pr__pfet_g5v0d10v5_KL97Y6".
+Reading "WU_sky130_fd_pr__nfet_g5v0d10v5_EJGQFX".
+Reading "WU_iso_switch_via".
+Reading "WU_sky130_fd_pr__nfet_g5v0d10v5_WSEQJ8".
+Reading "WU_sky130_fd_sc_hvl__nor2_1".
+Reading "WU_sky130_fd_sc_hvl__inv_2".
+Reading "WU_simple_analog_switch_2".
+Reading "WU_sky130_fd_sc_hvl__decap_8".
+Reading "WU_caparray_connect_split".
+Reading "WU_caparray_connect_far".
+Reading "WU_caparray_connect_near".
+Reading "WU_caparray_connect_none".
+Reading "WU_cdac_unit_cap".
+Reading "WU_sky130_fd_pr__res_high_po_1p41_3L9D94".
+Reading "WU_sky130_fd_pr__pfet_g5v0d10v5_G59KN9".
+Reading "WU_sky130_fd_pr__pfet_g5v0d10v5_VXYCT5".
+Reading "WU_sky130_fd_pr__nfet_g5v0d10v5_35MXHD".
+Reading "WU_sky130_fd_pr__pfet_g5v0d10v5_3P3PJP".
+Reading "WU_sky130_fd_pr__nfet_g5v0d10v5_VR3TSB".
+Reading "WU_sky130_fd_pr__pfet_g5v0d10v5_6THU7R".
+Reading "WU_sky130_fd_pr__pfet_g5v0d10v5_CBUN3Q".
+Reading "WU_sky130_fd_pr__pfet_g5v0d10v5_5FCQ7L".
+Reading "WU_sky130_fd_pr__nfet_g5v0d10v5_TEGW2X".
+Reading "WU_sky130_fd_pr__pfet_g5v0d10v5_CPKWZQ".
+Reading "WU_sky130_fd_pr__nfet_g5v0d10v5_D5V3WB".
+Reading "WU_sky130_fd_pr__nfet_g5v0d10v5_25MXQV".
+Reading "WU_sky130_fd_pr__nfet_g5v0d10v5_R6PXNO".
+Reading "WU_sky130_fd_pr__nfet_05v0_nvt_N7RQJ6".
+Reading "WU_simple_analog_switch".
+Reading "WU_sky130_fd_sc_hvl__fill_1".
+Reading "WU_sky130_fd_sc_hvl__lsbuflv2hv_1".
+Reading "WU_sky130_fd_sc_hvl__decap_4".
+Reading "WU_sky130_fd_sc_hvl__fill_2".
+Reading "WU_sky130_fd_sc_hvl__diode_2".
+Reading "WU_EF_AMUX21x".
+Reading "WU_cdac_ratioed_cap".
+Reading "WU_cdac_cross2_short".
+Reading "WU_cap_array_half".
+Reading "WU_cdac_cross_short".
+Reading "WU_scomp_bias".
+Reading "WU_comparator_high_gain".
+Reading "WU_EF_SW_RST".
+Reading "WU_cdac_dummy_switch".
+Reading "WU_cdac_via_3cut".
+Reading "WU_cdac_lvlshift_array".
+Reading "WU_EF_AMUX0201_ARRAY1".
+Reading "WU_EF_BANK_CAP_12".
+Reading "WU_sky130_ef_ip__scomp3v".
+Reading "WU_sky130_ef_ip__cdac3v_12bit".
+Reading "WU_adc_via_3cut".
+Reading "WU_adc_via2_8cut".
+Reading "WU_res_poly".
+Reading "WU_guard_ring_gen$2".
+Reading "WU_vias_gen".
+Reading "WU_sky130_fd_pr__pfet_g5v0d10v5_Z8JNCQ".
+Reading "WU_sky130_fd_pr__pfet_g5v0d10v5_AQ2WAW".
+Reading "WU_sky130_fd_pr__pfet_g5v0d10v5_KLJMY6".
+Reading "WU_sky130_fd_pr__pfet_g5v0d10v5_KLWMS5".
+Reading "WU_sky130_fd_pr__nfet_g5v0d10v5_XJGQ2Y".
+Reading "WU_sky130_fd_pr__nfet_05v0_nvt_BH6ZTK".
+Reading "WU_sky130_fd_pr__nfet_g5v0d10v5_FJGQFC".
+Reading "WU_sky130_fd_pr__nfet_g5v0d10v5_H7BQ24".
+Reading "WU_sky130_fd_pr__nfet_g5v0d10v5_CNP982".
+Reading "WU_sky130_fd_pr__diode_pw2nd_05v5_FT76RJ".
+Reading "WU_sky130_fd_pr__nfet_g5v0d10v5_UNEQFS".
+Reading "WU_amp_via_2cut".
+Reading "WU_sky130_fd_pr__res_xhigh_po_0p35_F8HFBR".
+Reading "WU_sky130_ef_ip__adc3v_12bit".
+Reading "WU_res_div".
+Reading "WU_follower_amp".
+Reading "ADC_TOP".
 Reading "user_project_wrapper".
+CIF file read warning: CIF style sky130(): units rescaled by factor of 5 / 1
 [INFO] Loading user_project_wrapper
 
 DRC style is now "drc(full)"
@@ -215,6 +99,6 @@ Loading DRC CIF style.
 No errors found.
 [INFO] COUNT: 0
 [INFO] Should be divided by 3 or 4
-[INFO] DRC Checking DONE (/home/marwan/caravel_user_project/openlane/user_project_wrapper/runs/25_11_11_05_00/55-magic-drc/reports/drc_violations.magic.rpt)
-[INFO] Saving mag view with DRC errors (/home/marwan/caravel_user_project/openlane/user_project_wrapper/runs/25_11_11_05_00/55-magic-drc/views/user_project_wrapper.drc.mag)
+[INFO] DRC Checking DONE (/home/ank/Desktop/WORK/T_5/caravel_user_project/openlane/user_project_wrapper/runs/26_07_02_18_24/55-magic-drc/reports/drc_violations.magic.rpt)
+[INFO] Saving mag view with DRC errors (/home/ank/Desktop/WORK/T_5/caravel_user_project/openlane/user_project_wrapper/runs/26_07_02_18_24/55-magic-drc/views/user_project_wrapper.drc.mag)
 [INFO] Saved

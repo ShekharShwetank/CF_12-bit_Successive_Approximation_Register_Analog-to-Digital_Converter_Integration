@@ -1,0 +1,1136 @@
+timestamp 1611405103
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use sky130_fd_sc_hvl__decap_8 sky130_fd_sc_hvl__decap_8_3 0 1 4872 -1 0 -6782
+use sky130_fd_sc_hvl__decap_8 sky130_fd_sc_hvl__decap_8_0 0 1 4872 -1 0 -7550
+use simple_analog_switch_2 simple_analog_switch_2_0 1 0 -230 0 1 -8538
+use sky130_fd_sc_hvl__inv_2 sky130_fd_sc_hvl__inv_2_3 0 1 4872 1 0 -6318
+use sky130_fd_sc_hvl__nor2_1 sky130_fd_sc_hvl__nor2_1_1 0 1 4872 -1 0 -6318
+use simple_analog_switch_2 simple_analog_switch_2_2 1 0 -230 0 1 -6248
+use sky130_fd_sc_hvl__inv_2 sky130_fd_sc_hvl__inv_2_5 0 1 4872 -1 0 -5358
+use sky130_fd_sc_hvl__inv_2 sky130_fd_sc_hvl__inv_2_1 0 1 4872 -1 0 -4878
+use sky130_fd_sc_hvl__inv_2 sky130_fd_sc_hvl__inv_2_2 0 1 4872 1 0 -4878
+use sky130_fd_sc_hvl__nor2_1 sky130_fd_sc_hvl__nor2_1_0 0 1 4872 1 0 -4398
+use sky130_fd_sc_hvl__decap_8 sky130_fd_sc_hvl__decap_8_2 0 1 4872 -1 0 -1902
+use sky130_fd_sc_hvl__decap_8 sky130_fd_sc_hvl__decap_8_1 0 1 4872 -1 0 -2670
+use simple_analog_switch_2 simple_analog_switch_2_1 1 0 -230 0 1 -3958
+use sky130_fd_sc_hvl__inv_2 sky130_fd_sc_hvl__inv_2_0 0 1 4872 1 0 -3918
+port "vdd1p8" 3 2895 -1804 3095 -1604 m3
+port "a" 6 3959 -1751 4139 -1551 m3
+port "cm" 9 1114 -1795 1323 -1594 m3
+port "vo" 4 4591 -6661 4791 -6461 m3
+port "b" 7 4264 -1744 4439 -1544 m3
+port "dvss" 8 3499 -1801 3699 -1601 m3
+port "vss" 5 2313 -1771 2513 -1625 m3
+port "vdd3p3" 2 1696 -1798 1896 -1598 m3
+port "sel" 1 1069 -3916 1217 -3785 m2
+port "selcm" 0 5399 -1825 5475 -1625 m1
+node "vdd1p8" 1 638.745 2895 -1804 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2885600 15228 0 0 0 0 0 0
+node "a" 2 357.924 3959 -1751 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 71690 1216 1298880 14792 0 0 0 0 0 0
+node "cm" 1 2745.24 1114 -1795 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 140609 1522 2523850 15122 0 0 0 0 0 0
+node "vo" 3 2410.76 4591 -6661 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 840672 6484 1290480 13560 0 0 0 0 0 0
+node "b" 2 748.061 4264 -1744 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 165465 1816 1298880 14792 0 0 0 0 0 0
+node "dvss" 8 3317.86 3499 -1801 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1088861 14724 358792 3650 2885600 15228 0 0 0 0 0 0
+node "vss" 13 2794.51 2313 -1771 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 174384 6564 1032696 13054 2884800 15224 0 0 0 0 0 0
+node "vdd3p3" 13 6058.94 1696 -1798 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1215205 18824 1016056 11250 2884800 15224 0 0 0 0 0 0
+node "li_5169_n6766#" 151 911.338 5169 -6766 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16041 910 114261 5490 42846 2588 0 0 0 0 0 0 0 0
+node "li_5043_n6002#" 65 601.382 5043 -6002 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7518 442 92762 4556 40074 2282 0 0 0 0 0 0 0 0
+node "li_5043_n5716#" 69 748.313 5043 -5716 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7518 442 80008 4158 87285 4870 0 0 0 0 0 0 0 0
+node "li_5043_n5228#" 149 646.239 5043 -5228 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16681 914 111067 5278 74537 4296 0 0 0 0 0 0 0 0
+node "sel" 161 1246.44 1069 -3916 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 17978 968 114438 4570 232362 10736 0 0 0 0 0 0 0 0
+node "selcm" 208 1341.45 5399 -1825 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 21635 1212 515786 16200 36364 1324 0 0 0 0 0 0 0 0
+node "li_5043_n4562#" 110 229.154 5043 -4562 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11313 690 43307 1842 0 0 0 0 0 0 0 0 0 0
+node "li_5169_n3987#" 82 794.248 5169 -3987 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 12356 604 169930 8370 45262 2274 0 0 0 0 0 0 0 0
+node "li_5049_n3600#" 72 1013.64 5049 -3600 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7518 442 156657 8296 36236 2084 0 0 0 0 0 0 0 0
+node "w_2896_n8205#" 5426 0 2896 -8205 pw 1893192 5534 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_2896_n5915#" 5426 0 2896 -5915 pw 1893192 5534 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_2896_n3625#" 5426 0 2896 -3625 pw 1893192 5534 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dw_1088_n8759#" 33921 3840.15 1088 -8759 dnw 0 0 1132044 7202 991959 8000 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dw_1088_n6506#" 34834 4439.54 1088 -6506 dnw 0 0 1436664 7802 799970 7818 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dw_1088_n4220#" 18553 6609.62 1088 -4220 dnw 0 0 2107944 7802 1523330 7818 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dw_1088_n1897#" 34682 3687.34 1088 -1897 dnw 0 0 1112526 7190 924240 7822 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "SUB" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "dvss" "vo" 1072.64
+cap "vss" "cm" 7.1635
+cap "selcm" "li_5043_n4562#" 218.927
+cap "vdd1p8" "li_5043_n5716#" 71.506
+cap "vdd3p3" "vdd1p8" 425.67
+cap "selcm" "li_5169_n3987#" 806.954
+cap "sel" "li_5043_n6002#" 28.5899
+cap "dw_1088_n1897#" "li_5169_n3987#" 28.1521
+cap "li_5043_n5228#" "a" 37.8401
+cap "dw_1088_n4220#" "a" 34.2674
+cap "dw_1088_n6506#" "a" 16.3794
+cap "dvss" "w_2896_n3625#" 278.762
+cap "b" "dvss" 329.221
+cap "vss" "w_2896_n8205#" 475.049
+cap "vss" "a" 535.825
+cap "vdd1p8" "li_5043_n6002#" 76.9021
+cap "li_5169_n6766#" "cm" 0.0153326
+cap "sel" "li_5043_n4562#" 56.8409
+cap "vss" "li_5049_n3600#" 7.66682
+cap "sel" "li_5169_n3987#" 4.66976
+cap "vo" "li_5043_n5228#" 290.99
+cap "dw_1088_n6506#" "vo" 5.98069
+cap "dw_1088_n4220#" "vo" 10.5801
+cap "selcm" "dw_1088_n8759#" 0.0382164
+cap "dvss" "w_2896_n5915#" 298.287
+cap "sel" "selcm" 1106.57
+cap "vdd3p3" "dvss" 677.764
+cap "li_5169_n6766#" "w_2896_n8205#" 125.43
+cap "dvss" "li_5043_n5716#" 501.122
+cap "li_5043_n5228#" "w_2896_n3625#" 15.9119
+cap "vo" "vss" 7.13824
+cap "vdd1p8" "li_5169_n3987#" 55.8656
+cap "li_5169_n6766#" "a" 40.9904
+cap "dw_1088_n4220#" "w_2896_n3625#" 197.001
+cap "b" "li_5043_n5228#" 58.1629
+cap "dw_1088_n4220#" "b" 27.7357
+cap "dw_1088_n6506#" "b" 10.8867
+cap "vss" "w_2896_n3625#" 423.433
+cap "b" "vss" 40.4787
+cap "dw_1088_n1897#" "vdd1p8" 39.7675
+cap "cm" "li_5049_n3600#" 0.279592
+cap "dvss" "li_5043_n6002#" 236.028
+cap "li_5043_n5228#" "w_2896_n5915#" 2.14849
+cap "vo" "li_5169_n6766#" 195.804
+cap "vdd3p3" "li_5043_n5228#" 5.02344
+cap "li_5043_n5228#" "li_5043_n5716#" 817.71
+cap "vdd1p8" "dw_1088_n8759#" 46.8721
+cap "a" "w_2896_n8205#" 209.309
+cap "vdd3p3" "dw_1088_n6506#" 65.4805
+cap "dw_1088_n4220#" "li_5043_n5716#" 30.233
+cap "dw_1088_n4220#" "vdd3p3" 117.032
+cap "vss" "w_2896_n5915#" 456.116
+cap "dvss" "li_5043_n4562#" 160.252
+cap "sel" "vdd1p8" 193.668
+cap "a" "li_5049_n3600#" 28.6356
+cap "b" "li_5169_n6766#" 81.9094
+cap "dvss" "li_5169_n3987#" 249.968
+cap "vss" "li_5043_n5716#" 30.2294
+cap "vdd3p3" "vss" 2530
+cap "li_5043_n5228#" "li_5043_n6002#" 0.0466634
+cap "dw_1088_n6506#" "li_5043_n6002#" 157.504
+cap "vo" "w_2896_n8205#" 58.672
+cap "dvss" "selcm" 262.96
+cap "vo" "a" 396.404
+cap "dw_1088_n1897#" "dvss" 42.3128
+cap "vss" "li_5043_n6002#" 124.196
+cap "vo" "li_5049_n3600#" 25.7044
+cap "vdd3p3" "li_5169_n6766#" 4.85017
+cap "li_5169_n6766#" "li_5043_n5716#" 0.0466634
+cap "cm" "w_2896_n5915#" 0.866833
+cap "li_5043_n5228#" "li_5043_n4562#" 16.0914
+cap "a" "w_2896_n3625#" 89.8169
+cap "dvss" "dw_1088_n8759#" 165.623
+cap "dw_1088_n4220#" "li_5043_n4562#" 1.19309
+cap "li_5043_n5228#" "li_5169_n3987#" 0.0633296
+cap "b" "a" 2923.01
+cap "dw_1088_n4220#" "li_5169_n3987#" 2.94597
+cap "li_5049_n3600#" "w_2896_n3625#" 0.273838
+cap "sel" "dvss" 778.539
+cap "cm" "li_5043_n5716#" 0.0421303
+cap "vdd3p3" "cm" 1875.71
+cap "b" "li_5049_n3600#" 49.8691
+cap "vss" "li_5169_n3987#" 1.69196
+cap "li_5043_n5228#" "selcm" 124.185
+cap "li_5169_n6766#" "li_5043_n6002#" 790.7
+cap "a" "w_2896_n5915#" 108.319
+cap "vo" "w_2896_n3625#" 58.1463
+cap "dvss" "vdd1p8" 1917.37
+cap "b" "vo" 3399.04
+cap "vdd3p3" "w_2896_n8205#" 5.12615
+cap "selcm" "vss" 0.292184
+cap "cm" "li_5043_n6002#" 0.296032
+cap "vdd3p3" "a" 208.515
+cap "a" "li_5043_n5716#" 51.7236
+cap "dw_1088_n1897#" "vss" 70.9891
+cap "vdd3p3" "li_5049_n3600#" 116.639
+cap "sel" "li_5043_n5228#" 676.191
+cap "b" "w_2896_n3625#" 95.7135
+cap "dw_1088_n4220#" "sel" 328.605
+cap "sel" "dw_1088_n6506#" 0.760696
+cap "vo" "w_2896_n5915#" 58.2966
+cap "vss" "dw_1088_n8759#" 187.303
+cap "w_2896_n8205#" "li_5043_n6002#" 0.303524
+cap "a" "li_5043_n6002#" 36.8756
+cap "cm" "li_5169_n3987#" 0.0421099
+cap "sel" "vss" 665.384
+cap "vdd3p3" "vo" 331.177
+cap "selcm" "li_5169_n6766#" 200.715
+cap "vo" "li_5043_n5716#" 521.679
+cap "vdd1p8" "li_5043_n5228#" 80.9466
+cap "dw_1088_n6506#" "vdd1p8" 29.1605
+cap "dw_1088_n4220#" "vdd1p8" 64.8438
+cap "vdd3p3" "w_2896_n3625#" 235.689
+cap "dw_1088_n1897#" "cm" 36.6333
+cap "a" "li_5043_n4562#" 0.169149
+cap "vdd1p8" "vss" 3148.46
+cap "b" "li_5043_n5716#" 95.0623
+cap "vdd3p3" "b" 338.607
+cap "a" "li_5169_n3987#" 34.8895
+cap "vo" "li_5043_n6002#" 200.785
+cap "li_5043_n4562#" "li_5049_n3600#" 11.2918
+cap "sel" "li_5169_n6766#" 257.696
+cap "li_5169_n3987#" "li_5049_n3600#" 1273.34
+cap "cm" "dw_1088_n8759#" 36.9875
+cap "selcm" "a" 1.30677
+cap "vdd3p3" "w_2896_n5915#" 4.85361
+cap "w_2896_n5915#" "li_5043_n5716#" 214.566
+cap "dw_1088_n1897#" "a" 20.1292
+cap "sel" "cm" 238.184
+cap "b" "li_5043_n6002#" 74.9245
+cap "selcm" "li_5049_n3600#" 30.3351
+cap "vo" "li_5043_n4562#" 10.4253
+cap "dw_1088_n1897#" "li_5049_n3600#" 189.295
+cap "vdd1p8" "li_5169_n6766#" 58.5119
+cap "vo" "li_5169_n3987#" 89.9784
+cap "vdd3p3" "li_5043_n5716#" 3.44607
+cap "dvss" "li_5043_n5228#" 414.253
+cap "dw_1088_n4220#" "dvss" 80.7655
+cap "dw_1088_n6506#" "dvss" 29.2511
+cap "a" "dw_1088_n8759#" 3.33182
+cap "w_2896_n5915#" "li_5043_n6002#" 21.1868
+cap "vdd1p8" "cm" 0.610989
+cap "li_5169_n3987#" "w_2896_n3625#" 153.982
+cap "dvss" "vss" 1417.1
+cap "sel" "a" 95.3116
+cap "vo" "selcm" 53.6071
+cap "b" "li_5043_n4562#" 0.276267
+cap "b" "li_5169_n3987#" 55.1054
+cap "sel" "li_5049_n3600#" 0.329445
+cap "vdd3p3" "li_5043_n6002#" 3.10829
+cap "li_5043_n5716#" "li_5043_n6002#" 117.131
+cap "vdd1p8" "w_2896_n8205#" 180.89
+cap "w_2896_n5915#" "li_5043_n4562#" 0.126433
+cap "vdd1p8" "a" 3.07583
+cap "b" "selcm" 4.18036
+cap "dw_1088_n1897#" "b" 15.673
+cap "dw_1088_n4220#" "li_5043_n5228#" 277.089
+cap "vdd1p8" "li_5049_n3600#" 65.2076
+cap "sel" "vo" 248.316
+cap "dvss" "li_5169_n6766#" 372.121
+cap "li_5043_n4562#" "li_5043_n5716#" 0.0209123
+cap "vdd3p3" "li_5043_n4562#" 1.03627
+cap "vdd3p3" "li_5169_n3987#" 559.619
+cap "li_5043_n5228#" "vss" 125.999
+cap "b" "dw_1088_n8759#" 2.62764
+cap "dw_1088_n6506#" "vss" 152.284
+cap "dw_1088_n4220#" "vss" 268.014
+cap "selcm" "w_2896_n5915#" 2.02206
+cap "sel" "b" 105.705
+cap "vo" "vdd1p8" 6.73881
+cap "selcm" "li_5043_n5716#" 4.82128
+cap "vdd3p3" "selcm" 2406.01
+cap "dw_1088_n1897#" "vdd3p3" 217.759
+cap "vdd1p8" "w_2896_n3625#" 164.282
+cap "dvss" "w_2896_n8205#" 300.357
+cap "li_5043_n5228#" "li_5169_n6766#" 2.16601
+cap "dvss" "a" 2609.39
+cap "sel" "w_2896_n5915#" 76.9305
+cap "vdd3p3" "dw_1088_n8759#" 47.856
+cap "b" "vdd1p8" 2.66088
+cap "dw_1088_n6506#" "li_5169_n6766#" 49.0116
+cap "selcm" "li_5043_n6002#" 2.28474
+cap "dvss" "li_5049_n3600#" 547.066
+cap "vdd3p3" "sel" 270.366
+cap "sel" "li_5043_n5716#" 37.2444
+cap "li_5043_n5228#" "cm" 0.302462
+cap "li_5169_n6766#" "vss" 4.12792
+cap "li_5043_n4562#" "li_5169_n3987#" 111.806
+cap "dw_1088_n6506#" "cm" 32.889
+cap "dw_1088_n4220#" "cm" 63.5295
+cap "vdd1p8" "w_2896_n5915#" 178.316
+cap "simple_analog_switch_2_0/XM4/a_n661_n500#" "simple_analog_switch_2_2/w_3126_333#" 363.027
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_2/w_3126_333#" 37.375
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/in" 92.2403
+cap "simple_analog_switch_2_0/XM4/a_n661_n500#" "simple_analog_switch_2_0/vdd" 744.963
+cap "simple_analog_switch_2_0/off" "simple_analog_switch_2_2/w_3126_333#" 43.8672
+cap "simple_analog_switch_2_0/off" "simple_analog_switch_2_0/vdd" 83.9864
+cap "cm" "simple_analog_switch_2_0/in" 17.6564
+cap "simple_analog_switch_2_0/off" "cm" 12.789
+cap "simple_analog_switch_2_0/XM4/a_n661_n500#" "cm" 283.119
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_2/w_3126_333#" 243.284
+cap "vdd1p8" "simple_analog_switch_2_0/vdd" 0.086304
+cap "cm" "simple_analog_switch_2_0/vdd" 343.32
+cap "simple_analog_switch_2_0/vdd" "vdd1p8" 95.8785
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/on" 6.38198
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/vss" -143.156
+cap "simple_analog_switch_2_0/vss" "simple_analog_switch_2_0/in" 54.3216
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/out" 565.846
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_0/out" 0.0612111
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/vss" 511.004
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/out" -75.1786
+cap "simple_analog_switch_2_0/off" "vdd1p8" 13.0239
+cap "cm" "simple_analog_switch_2_0/vdd" 0.140231
+cap "vdd1p8" "simple_analog_switch_2_0/on" 60.9487
+cap "simple_analog_switch_2_0/vss" "simple_analog_switch_2_0/off" 75.4452
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/in" 75.5369
+cap "simple_analog_switch_2_0/vss" "vdd1p8" -99.5939
+cap "simple_analog_switch_2_0/off" "simple_analog_switch_2_0/out" 0.00146209
+cap "cm" "simple_analog_switch_2_0/off" 0.0338391
+cap "simple_analog_switch_2_0/vss" "simple_analog_switch_2_0/on" 81.8448
+cap "simple_analog_switch_2_0/out" "vdd1p8" 679.415
+cap "simple_analog_switch_2_0/vdd" "sky130_fd_sc_hvl__decap_8_3/VNB" 95.872
+cap "cm" "simple_analog_switch_2_0/on" 0.00435369
+cap "simple_analog_switch_2_0/vss" "simple_analog_switch_2_0/out" 681.788
+cap "cm" "simple_analog_switch_2_0/vss" -0.0142946
+cap "sky130_fd_sc_hvl__inv_2_5/VPB" "simple_analog_switch_2_0/out" 0.00455986
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/off" 0.0258185
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_0/off" 0.00441355
+cap "simple_analog_switch_2_0/in" "vdd1p8" 79.5473
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/off" 2.48702
+cap "b" "simple_analog_switch_2_0/out" 0.0168138
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/on" 62.0939
+cap "simple_analog_switch_2_0/out" "vdd1p8" -2.26246
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/in" 54.4087
+cap "simple_analog_switch_2_0/vss" "simple_analog_switch_2_0/in" -46.1611
+cap "simple_analog_switch_2_0/out" "simple_analog_switch_2_0/on" 0.259485
+cap "simple_analog_switch_2_0/vss" "simple_analog_switch_2_0/vdd" 55.6768
+cap "simple_analog_switch_2_0/out" "simple_analog_switch_2_0/in" 240.623
+cap "simple_analog_switch_2_0/on" "b" 0.158771
+cap "simple_analog_switch_2_0/out" "simple_analog_switch_2_0/vdd" 157.085
+cap "simple_analog_switch_2_0/out" "simple_analog_switch_2_0/vss" 53.842
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "sky130_fd_sc_hvl__decap_8_3/VNB" -39.0516
+cap "simple_analog_switch_2_0/in" "b" 0.36771
+cap "simple_analog_switch_2_0/vss" "b" 11.8183
+cap "simple_analog_switch_2_0/vdd" "b" 80.1929
+cap "simple_analog_switch_2_0/out" "b" 0.806874
+cap "simple_analog_switch_2_0/on" "sky130_fd_sc_hvl__decap_8_3/VNB" 2.95012
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "simple_analog_switch_2_0/on" 0.470498
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "sky130_fd_sc_hvl__decap_8_3/VNB" 0.716889
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "simple_analog_switch_2_0/in" 0.503061
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "simple_analog_switch_2_0/vdd" 7.57346
+cap "simple_analog_switch_2_0/vdd" "sky130_fd_sc_hvl__decap_8_3/VNB" 188.148
+cap "simple_analog_switch_2_0/in" "sky130_fd_sc_hvl__decap_8_3/VNB" 12.5645
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "simple_analog_switch_2_0/vss" 6.72723
+cap "simple_analog_switch_2_0/vss" "sky130_fd_sc_hvl__decap_8_3/VNB" 16.8088
+cap "simple_analog_switch_2_0/out" "sky130_fd_sc_hvl__decap_8_3/VPWR" 51.065
+cap "simple_analog_switch_2_0/out" "sky130_fd_sc_hvl__decap_8_3/VNB" 176.849
+cap "vdd1p8" "simple_analog_switch_2_0/in" -0.0834827
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "simple_analog_switch_2_0/in" 0.000990484
+cap "b" "sky130_fd_sc_hvl__decap_8_3/VNB" 1.33257
+cap "vdd1p8" "simple_analog_switch_2_0/vdd" 0.249483
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "b" 0.464469
+cap "simple_analog_switch_2_0/on" "simple_analog_switch_2_0/in" 0.290946
+cap "simple_analog_switch_2_0/on" "simple_analog_switch_2_0/vdd" 0.169451
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "simple_analog_switch_2_0/vdd" 0.0475738
+cap "simple_analog_switch_2_0/vss" "vdd1p8" 1.28708
+cap "simple_analog_switch_2_0/vss" "simple_analog_switch_2_0/on" 1.331
+cap "simple_analog_switch_2_0/out" "simple_analog_switch_2_0/off" -0.00483007
+cap "simple_analog_switch_2_0/XM15/a_n129_n588#" "sky130_fd_sc_hvl__decap_8_3/VNB" 0.0733945
+cap "simple_analog_switch_2_0/vss" "sky130_fd_sc_hvl__decap_8_3/VNB" 0.131163
+cap "b" "sky130_fd_sc_hvl__decap_8_3/VNB" 0.0170196
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "sky130_fd_sc_hvl__decap_8_3/VNB" 35.6039
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "sky130_fd_sc_hvl__decap_8_3/VNB" -27.9447
+cap "simple_analog_switch_2_0/in" "sky130_fd_sc_hvl__decap_8_3/VNB" 0.0154935
+cap "simple_analog_switch_2_0/out" "sky130_fd_sc_hvl__decap_8_3/VNB" 0.260238
+cap "dw_1088_n6506#" "sky130_fd_sc_hvl__decap_8_3/VNB" 0.209904
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "sky130_fd_sc_hvl__decap_8_3/VPWR" 325.302
+cap "simple_analog_switch_2_2/w_3126_333#" "simple_analog_switch_2_0/XM4/a_n661_n500#" 3.66667
+cap "simple_analog_switch_2_0/XM4/a_n661_n500#" "simple_analog_switch_2_0/vdd" 5.44356
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_0/off" 8.02402
+cap "simple_analog_switch_2_2/XM4/a_n603_n597#" "simple_analog_switch_2_0/off" 4.37956
+cap "simple_analog_switch_2_2/w_3126_333#" "simple_analog_switch_2_0/vdd" 168.712
+cap "simple_analog_switch_2_2/w_3126_333#" "simple_analog_switch_2_0/in" 297.417
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_0/vdd" 710.413
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_0/XM4/a_n661_n500#" 6.54866
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_2/XM4/a_n603_n597#" 0.999035
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_0/vdd" 376.366
+cap "vdd1p8" "simple_analog_switch_2_0/vdd" -0.581176
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_0/in" 250.443
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_2/XM4/a_n603_n597#" 0.432811
+cap "simple_analog_switch_2_0/vdd" "dvss" -0.141018
+cap "simple_analog_switch_2_2/w_3126_333#" "simple_analog_switch_2_0/off" 25.7969
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/off" 136.239
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_2/XM4/a_n661_n500#" 10.2241
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/on" 0.180881
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_0/off" -2.27374e-13
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_2/XM4/a_n661_n500#" 8.85607
+cap "simple_analog_switch_2_0/off" "simple_analog_switch_2_2/XM4/a_n603_n597#" 1.45985
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/on" 26.4834
+cap "simple_analog_switch_2_0/out" "simple_analog_switch_2_0/vss" 1.02095
+cap "simple_analog_switch_2_0/out" "simple_analog_switch_2_0/in" -4.54747e-13
+cap "vdd1p8" "simple_analog_switch_2_0/out" 0.51835
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_0/vss" 399.914
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/vss" 215.967
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/in" 30.8476
+cap "simple_analog_switch_2_0/off" "simple_analog_switch_2_0/out" 0.257461
+cap "vdd1p8" "simple_analog_switch_2_0/vss" 37.7023
+cap "simple_analog_switch_2_2/XM15/a_187_n588#" "simple_analog_switch_2_0/on" 2.76481
+cap "b" "simple_analog_switch_2_0/on" 0.41561
+cap "vdd1p8" "simple_analog_switch_2_0/in" 644.383
+cap "vdd1p8" "simple_analog_switch_2_0/vdd" 146.963
+cap "simple_analog_switch_2_0/off" "simple_analog_switch_2_0/in" 1.91894
+cap "simple_analog_switch_2_0/off" "simple_analog_switch_2_0/vss" 107.567
+cap "simple_analog_switch_2_0/off" "simple_analog_switch_2_0/vdd" 109.115
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_2/in" 0.13043
+cap "simple_analog_switch_2_0/off" "vdd1p8" 15.5268
+cap "simple_analog_switch_2_0/out" "sky130_fd_sc_hvl__decap_8_3/VNB" 1.11512
+cap "simple_analog_switch_2_0/off" "simple_analog_switch_2_2/in" 0.748271
+cap "simple_analog_switch_2_0/in" "sky130_fd_sc_hvl__decap_8_3/VNB" 513.864
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/vss" 43.5104
+cap "simple_analog_switch_2_0/vdd" "sky130_fd_sc_hvl__decap_8_3/VNB" 100.657
+cap "simple_analog_switch_2_0/off" "sky130_fd_sc_hvl__decap_8_3/VNB" -1.39316
+cap "simple_analog_switch_2_0/vss" "simple_analog_switch_2_0/on" 73.0522
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_0/on" 2.45468
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/on" 166.993
+cap "vdd1p8" "simple_analog_switch_2_0/on" 67.464
+cap "simple_analog_switch_2_0/off" "simple_analog_switch_2_2/XM15/a_187_n588#" 2.99171
+cap "simple_analog_switch_2_0/off" "simple_analog_switch_2_0/on" 12.8463
+cap "simple_analog_switch_2_0/off" "b" -0.0153512
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_0/on" -0.0153326
+cap "simple_analog_switch_2_0/off" "sky130_fd_sc_hvl__inv_2_5/Y" 0.0361884
+cap "b" "sky130_fd_sc_hvl__nor2_1_1/B" 0.197332
+cap "simple_analog_switch_2_0/on" "sky130_fd_sc_hvl__nor2_1_1/B" 8.90549
+cap "simple_analog_switch_2_0/vss" "sky130_fd_sc_hvl__decap_8_3/VNB" 40.2169
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "sky130_fd_sc_hvl__inv_2_5/Y" 0.00122012
+cap "simple_analog_switch_2_0/vdd" "sky130_fd_sc_hvl__nor2_1_1/B" 2.22373
+cap "simple_analog_switch_2_0/in" "sky130_fd_sc_hvl__nor2_1_1/A" -3.18495e-17
+cap "simple_analog_switch_2_0/vss" "b" 21.6403
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "sky130_fd_sc_hvl__nor2_1_1/A" -4.66039
+cap "simple_analog_switch_2_0/vss" "simple_analog_switch_2_0/on" 32.1801
+cap "simple_analog_switch_2_0/out" "sky130_fd_sc_hvl__nor2_1_1/B" 4.87522
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "simple_analog_switch_2_0/off" 2.81724
+cap "simple_analog_switch_2_0/vss" "simple_analog_switch_2_0/vdd" -0.457988
+cap "sky130_fd_sc_hvl__nor2_1_1/a_251_443#" "sky130_fd_sc_hvl__decap_8_3/VNB" -0.149383
+cap "b" "sky130_fd_sc_hvl__nor2_1_1/A" 0.217339
+cap "simple_analog_switch_2_0/on" "sky130_fd_sc_hvl__nor2_1_1/A" 14.1465
+cap "simple_analog_switch_2_0/off" "simple_analog_switch_2_0/in" -4.02805
+cap "simple_analog_switch_2_0/vss" "simple_analog_switch_2_0/out" 7.67981
+cap "simple_analog_switch_2_0/vdd" "sky130_fd_sc_hvl__nor2_1_1/A" 3.37768
+cap "simple_analog_switch_2_0/in" "vdd1p8" -2.99235
+cap "sky130_fd_sc_hvl__nor2_1_1/a_251_443#" "simple_analog_switch_2_0/on" 0.0478024
+cap "simple_analog_switch_2_0/off" "simple_analog_switch_2_2/in" 0.060499
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "simple_analog_switch_2_0/in" 5.36611
+cap "simple_analog_switch_2_0/off" "sky130_fd_sc_hvl__decap_8_3/VNB" 26.1377
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "sky130_fd_sc_hvl__decap_8_3/VNB" -73.0411
+cap "simple_analog_switch_2_0/out" "sky130_fd_sc_hvl__nor2_1_1/A" 3.97497
+cap "b" "simple_analog_switch_2_0/off" -0.0293312
+cap "simple_analog_switch_2_0/vss" "sky130_fd_sc_hvl__nor2_1_1/B" 0.935452
+cap "simple_analog_switch_2_0/off" "simple_analog_switch_2_0/on" 14.242
+cap "sky130_fd_sc_hvl__nor2_1_1/a_251_443#" "simple_analog_switch_2_0/out" 0.082619
+cap "simple_analog_switch_2_0/on" "vdd1p8" -0.0103306
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/in" 87.5491
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "b" 0.721409
+cap "sky130_fd_sc_hvl__inv_2_5/A" "sky130_fd_sc_hvl__nor2_1_1/A" 0.00562024
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "simple_analog_switch_2_0/on" 5.82899
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/off" 112.069
+cap "simple_analog_switch_2_0/on" "simple_analog_switch_2_2/XM15/a_187_n588#" 0.10772
+cap "simple_analog_switch_2_0/vdd" "vdd1p8" 0.396691
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "simple_analog_switch_2_0/vdd" 5.76701
+cap "b" "simple_analog_switch_2_0/in" 12.2058
+cap "simple_analog_switch_2_0/on" "simple_analog_switch_2_0/in" -10.5188
+cap "simple_analog_switch_2_0/out" "simple_analog_switch_2_0/off" 4.4741
+cap "b" "sky130_fd_sc_hvl__decap_8_3/VNB" 3.91763
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "simple_analog_switch_2_0/out" 34.5158
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/on" 110.044
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/in" 99.5029
+cap "simple_analog_switch_2_0/vdd" "sky130_fd_sc_hvl__decap_8_3/VNB" 126.605
+cap "sky130_fd_sc_hvl__inv_2_5/A" "simple_analog_switch_2_0/off" 0.255533
+cap "b" "simple_analog_switch_2_0/on" 0.47846
+cap "simple_analog_switch_2_0/out" "simple_analog_switch_2_0/in" 1.03811
+cap "simple_analog_switch_2_0/off" "sky130_fd_sc_hvl__nor2_1_1/B" 1.23916
+cap "simple_analog_switch_2_0/out" "sky130_fd_sc_hvl__decap_8_3/VNB" 51.9371
+cap "b" "simple_analog_switch_2_0/vdd" 136.305
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "sky130_fd_sc_hvl__nor2_1_1/B" 4.17159
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/on" 191.605
+cap "sky130_fd_sc_hvl__inv_2_5/Y" "sky130_fd_sc_hvl__nor2_1_1/A" 0.0157706
+cap "simple_analog_switch_2_0/vss" "simple_analog_switch_2_0/off" 18.2995
+cap "simple_analog_switch_2_0/out" "simple_analog_switch_2_0/on" 10.8403
+cap "simple_analog_switch_2_0/vss" "vdd1p8" 1.60544
+cap "simple_analog_switch_2_0/vss" "sky130_fd_sc_hvl__decap_8_3/VPWR" 4.00231
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "simple_analog_switch_2_0/in" 0.0341974
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/out" 10.8776
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "sky130_fd_sc_hvl__nor2_1_1/B" -2.12977
+cap "simple_analog_switch_2_0/vss" "simple_analog_switch_2_0/in" -30.413
+cap "simple_analog_switch_2_0/off" "sky130_fd_sc_hvl__nor2_1_1/A" 1.75019
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "sky130_fd_sc_hvl__nor2_1_1/B" -14.7041
+cap "simple_analog_switch_2_0/in" "sky130_fd_sc_hvl__inv_2_3/A" -0.361558
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "sky130_fd_sc_hvl__inv_2_3/A" 41.5776
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "sky130_fd_sc_hvl__nor2_1_1/A" 99.2259
+cap "simple_analog_switch_2_0/in" "sky130_fd_sc_hvl__nor2_1_1/B" -0.136595
+cap "sky130_fd_sc_hvl__inv_2_5/A" "sky130_fd_sc_hvl__inv_2_3/Y" 1.20126
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "sky130_fd_sc_hvl__inv_2_3/Y" -4.25554
+cap "sky130_fd_sc_hvl__inv_2_3/Y" "sky130_fd_sc_hvl__inv_2_3/A" 5.05601
+cap "sky130_fd_sc_hvl__inv_2_5/A" "sky130_fd_sc_hvl__inv_2_3/A" -0.026034
+cap "sky130_fd_sc_hvl__inv_2_3/Y" "sky130_fd_sc_hvl__nor2_1_1/B" 28.4006
+cap "sky130_fd_sc_hvl__inv_2_5/A" "sky130_fd_sc_hvl__nor2_1_1/B" 0.156814
+cap "sky130_fd_sc_hvl__inv_2_3/A" "sky130_fd_sc_hvl__nor2_1_1/B" 23.9625
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "sky130_fd_sc_hvl__nor2_1_1/B" 517.266
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "sky130_fd_sc_hvl__inv_2_3/A" 64.0775
+cap "sky130_fd_sc_hvl__nor2_1_1/a_251_443#" "sky130_fd_sc_hvl__nor2_1_1/A" 0.307862
+cap "dw_1088_n6506#" "sky130_fd_sc_hvl__decap_8_3/VNB" 0.209904
+cap "dw_1088_n6506#" "sky130_fd_sc_hvl__nor2_1_1/A" -0.760696
+cap "sky130_fd_sc_hvl__nor2_1_1/a_251_443#" "sky130_fd_sc_hvl__nor2_1_1/B" 0.631666
+cap "sky130_fd_sc_hvl__nor2_1_1/a_251_443#" "sky130_fd_sc_hvl__inv_2_3/A" 0.184015
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "sky130_fd_sc_hvl__nor2_1_1/a_251_443#" -0.0480204
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "sky130_fd_sc_hvl__inv_2_5/Y" 0.0250621
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "sky130_fd_sc_hvl__inv_2_5/Y" 0.0831938
+cap "dw_1088_n6506#" "sky130_fd_sc_hvl__inv_2_3/A" -1.62794
+cap "sky130_fd_sc_hvl__inv_2_3/Y" "sky130_fd_sc_hvl__inv_2_5/Y" 2.61103
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/out" 0.143377
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "simple_analog_switch_2_0/out" -1.77592
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "sky130_fd_sc_hvl__inv_2_5/Y" 0.0734743
+cap "sky130_fd_sc_hvl__inv_2_3/A" "sky130_fd_sc_hvl__inv_2_5/Y" 0.0434273
+cap "simple_analog_switch_2_0/vss" "sky130_fd_sc_hvl__decap_8_3/VNB" 0.132496
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "simple_analog_switch_2_0/out" -0.472242
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "b" 0.0340391
+cap "sky130_fd_sc_hvl__inv_2_3/A" "simple_analog_switch_2_0/out" -1.44366
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "b" -0.674882
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/XM15/a_n129_n588#" 0.0677488
+cap "b" "sky130_fd_sc_hvl__nor2_1_1/B" -0.220998
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "sky130_fd_sc_hvl__nor2_1_1/A" -2.94883
+cap "b" "sky130_fd_sc_hvl__inv_2_3/A" -0.601591
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/in" 0.0500978
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "simple_analog_switch_2_0/in" -0.418496
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "sky130_fd_sc_hvl__inv_2_3/Y" 0.0536431
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "sky130_fd_sc_hvl__inv_2_3/Y" 34.9685
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "sky130_fd_sc_hvl__inv_2_3/A" 34.5063
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "sky130_fd_sc_hvl__decap_8_3/VNB" -58.9657
+cap "sky130_fd_sc_hvl__inv_2_5/A" "sky130_fd_sc_hvl__nor2_1_1/A" 0.622043
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "sky130_fd_sc_hvl__nor2_1_1/B" 41.4414
+cap "simple_analog_switch_2_2/in" "vdd1p8" -0.51186
+cap "simple_analog_switch_2_2/XM4/a_n661_n500#" "simple_analog_switch_2_0/in" 8.88307
+cap "simple_analog_switch_2_1/w_3126_333#" "simple_analog_switch_2_2/XM4/a_n661_n500#" 369.935
+cap "simple_analog_switch_2_2/XM4/a_n661_n500#" "simple_analog_switch_2_2/off" -1.13687e-12
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_1/w_3126_333#" 321.934
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_2/XM4/a_n661_n500#" 767.606
+cap "simple_analog_switch_2_0/off" "simple_analog_switch_2_2/off" 4.37956
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_2/off" 18.7422
+cap "simple_analog_switch_2_2/XM4/a_n661_n500#" "simple_analog_switch_2_0/XM4/a_n661_n500#" 0.0322495
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_0/vdd" 1368.94
+cap "simple_analog_switch_2_0/off" "simple_analog_switch_2_2/XM4/a_n661_n500#" 0.622791
+cap "simple_analog_switch_2_2/in" "sel" 18.0012
+cap "vdd1p8" "simple_analog_switch_2_0/vdd" 0.0518627
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_2/XM4/a_n661_n500#" 302.735
+cap "simple_analog_switch_2_1/w_3126_333#" "simple_analog_switch_2_2/off" 65.6737
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_2/off" 126.901
+cap "simple_analog_switch_2_1/w_3126_333#" "simple_analog_switch_2_0/vdd" 189.589
+cap "dvss" "simple_analog_switch_2_2/in" 587.537
+cap "vdd1p8" "simple_analog_switch_2_0/vdd" 23.9934
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "simple_analog_switch_2_2/in" 42.178
+cap "dvss" "simple_analog_switch_2_2/off" 0.0258185
+cap "simple_analog_switch_2_2/vss" "w_2896_n8205#" -23.1442
+cap "simple_analog_switch_2_2/on" "simple_analog_switch_2_0/out" 0.0421941
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_2/vss" 443.588
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/out" 0.000484749
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_2/in" 14.9488
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_0/off" -38.4072
+cap "dvss" "simple_analog_switch_2_0/out" 563.157
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_2/off" 5.04959
+cap "dvss" "simple_analog_switch_2_2/on" 103.089
+cap "simple_analog_switch_2_2/off" "simple_analog_switch_2_0/off" 1.45985
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/out" -77.7732
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_2/vss" 27.3707
+cap "vdd1p8" "simple_analog_switch_2_2/vss" -180.348
+cap "simple_analog_switch_2_2/on" "w_2896_n8205#" 1.83508
+cap "simple_analog_switch_2_2/on" "simple_analog_switch_2_0/vdd" 7.48027
+cap "vdd1p8" "simple_analog_switch_2_2/in" 721.918
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_2/off" 0.00441355
+cap "simple_analog_switch_2_2/on" "simple_analog_switch_2_0/off" 3.49456
+cap "vdd1p8" "simple_analog_switch_2_2/off" 19.4455
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_0/on" 2.38678
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_2/in" 414.145
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_2/off" 114.766
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_0/out" 0.0612111
+cap "vdd1p8" "simple_analog_switch_2_0/out" 675.89
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_2/off" 1.58742
+cap "simple_analog_switch_2_0/out" "b" 0.0168138
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_0/out" 711.937
+cap "vdd1p8" "simple_analog_switch_2_2/on" 99.8074
+cap "simple_analog_switch_2_0/out" "simple_analog_switch_2_2/in" -4.54747e-12
+cap "simple_analog_switch_2_0/out" "simple_analog_switch_2_2/off" 0.00146209
+cap "simple_analog_switch_2_2/on" "simple_analog_switch_2_2/vss" 110.451
+cap "simple_analog_switch_2_2/on" "simple_analog_switch_2_0/on" 3.1443
+cap "simple_analog_switch_2_2/on" "simple_analog_switch_2_2/in" 2.93029
+cap "dvss" "simple_analog_switch_2_2/vss" -243.705
+cap "simple_analog_switch_2_0/vdd" "b" 110.396
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/off" 23.611
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_2/off" 67.7348
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "sky130_fd_sc_hvl__decap_8_3/VNB" -5.21944
+cap "dvss" "simple_analog_switch_2_2/in" 138.544
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_0/off" -11.1204
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "simple_analog_switch_2_2/in" 11.7125
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_2/off" 2.66689
+cap "simple_analog_switch_2_2/on" "simple_analog_switch_2_0/out" 4.99948
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "simple_analog_switch_2_2/vss" 2.50216
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "b" 2.56598
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_0/vdd" 2.74839
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_0/in" 326.384
+cap "simple_analog_switch_2_2/vss" "b" 25.1156
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "simple_analog_switch_2_2/on" 0.0463017
+cap "simple_analog_switch_2_0/on" "simple_analog_switch_2_0/out" 2.29523
+cap "dvss" "simple_analog_switch_2_2/on" 1.8163
+cap "simple_analog_switch_2_2/off" "simple_analog_switch_2_0/off" 2.60126
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "simple_analog_switch_2_2/on" 1.40309
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "simple_analog_switch_2_2/off" 22.5793
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_2/on" 40.2085
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_2/on" -3.44266
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_2/in" 0.894134
+cap "simple_analog_switch_2_0/off" "b" -0.0175987
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_2/vss" 1.40317
+cap "simple_analog_switch_2_2/off" "b" 0.180919
+cap "simple_analog_switch_2_2/on" "sky130_fd_sc_hvl__decap_8_3/VPWR" 8.46391
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "b" 0.353178
+cap "simple_analog_switch_2_0/on" "simple_analog_switch_2_0/vdd" 0.947431
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_0/on" 0.00609333
+cap "vdd1p8" "simple_analog_switch_2_2/on" -0.637528
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_2/on" 59.9576
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_2/on" -36.1066
+cap "w_2896_n8205#" "simple_analog_switch_2_2/on" 0.0714964
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_2/off" 0.594285
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/on" -0.20769
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "simple_analog_switch_2_2/in" 0.446809
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "simple_analog_switch_2_0/out" 4.67909
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_0/on" 0.403105
+cap "simple_analog_switch_2_2/in" "b" 32.541
+cap "dvss" "simple_analog_switch_2_0/out" 112.738
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "simple_analog_switch_2_0/out" 5.78314
+cap "simple_analog_switch_2_2/on" "simple_analog_switch_2_0/off" -9.85731
+cap "simple_analog_switch_2_2/off" "simple_analog_switch_2_2/on" 17.8251
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/out" 163.918
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_0/out" 245.013
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "simple_analog_switch_2_2/on" 4.69436
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "sky130_fd_sc_hvl__nor2_1_1/A" 18.1608
+cap "simple_analog_switch_2_0/on" "simple_analog_switch_2_0/off" 5.51371
+cap "simple_analog_switch_2_0/out" "sky130_fd_sc_hvl__decap_8_3/VPWR" 25.2595
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "dvss" 0.0126555
+cap "simple_analog_switch_2_2/on" "b" 0.270611
+cap "simple_analog_switch_2_0/on" "simple_analog_switch_2_2/off" 6.16092
+cap "vdd1p8" "simple_analog_switch_2_0/out" -2.24219
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "simple_analog_switch_2_0/vdd" 2.37206
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "simple_analog_switch_2_0/in" 0.103928
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/out" 48.9514
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "sky130_fd_sc_hvl__decap_8_3/VPWR" 0.00874797
+cap "simple_analog_switch_2_0/on" "b" 0.0739179
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_0/vdd" 31.889
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_0/out" 63.8851
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "sky130_fd_sc_hvl__decap_8_3/VPWR" 0.427083
+cap "w_2896_n8205#" "simple_analog_switch_2_0/out" 0.010862
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_2/on" 43.5667
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "sky130_fd_sc_hvl__inv_2_0/Y" 0.400865
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "sky130_fd_sc_hvl__inv_2_2/Y" 10.9286
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "dvss" -7.73977
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "sky130_fd_sc_hvl__nor2_1_1/A" 38.5603
+cap "vdd1p8" "simple_analog_switch_2_0/vdd" 0.0379454
+cap "dvss" "simple_analog_switch_2_2/vss" -22.3027
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "simple_analog_switch_2_2/vss" 1.4485
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/vdd" 114.503
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_0/in" -6.54093
+cap "simple_analog_switch_2_0/off" "simple_analog_switch_2_0/out" 0.00203914
+cap "simple_analog_switch_2_2/off" "simple_analog_switch_2_0/out" 15.7214
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_0/vdd" 50.0149
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "simple_analog_switch_2_0/out" 10.2308
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_0/in" -44.1941
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "sky130_fd_sc_hvl__decap_8_3/VPWR" -83.4284
+cap "dvss" "simple_analog_switch_2_0/off" -0.011508
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "simple_analog_switch_2_2/off" -0.568229
+cap "simple_analog_switch_2_0/out" "b" 2.88597
+cap "simple_analog_switch_2_2/vss" "sky130_fd_sc_hvl__decap_8_3/VPWR" 1.05121
+cap "simple_analog_switch_2_0/on" "simple_analog_switch_2_2/on" 2.98145
+cap "dvss" "simple_analog_switch_2_2/off" 0.173437
+cap "vdd1p8" "simple_analog_switch_2_2/vss" 1.55166
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "sky130_fd_sc_hvl__inv_2_2/Y" 0.966402
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "sky130_fd_sc_hvl__nor2_1_1/A" 1.53091
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "simple_analog_switch_2_2/off" 2.06088
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "dvss" 0.254702
+cap "simple_analog_switch_2_0/vdd" "simple_analog_switch_2_0/off" 0.299196
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_0/off" -0.0102752
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "sky130_fd_sc_hvl__nor2_1_1/A" 6.64393
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "simple_analog_switch_2_2/vss" 33.775
+cap "simple_analog_switch_2_2/off" "simple_analog_switch_2_0/vdd" 3.9989
+cap "simple_analog_switch_2_0/in" "simple_analog_switch_2_2/off" 0.119006
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "simple_analog_switch_2_0/vdd" 3.56724
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "simple_analog_switch_2_0/in" 0.158198
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "b" 0.31622
+cap "simple_analog_switch_2_2/vss" "w_2896_n8205#" -5.47167
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_0/out" 0.580271
+cap "simple_analog_switch_2_2/off" "sky130_fd_sc_hvl__decap_8_3/VPWR" 1.25794
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "sky130_fd_sc_hvl__inv_2_2/Y" -4.15099
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "b" -0.754671
+cap "sky130_fd_sc_hvl__inv_2_5/A" "sky130_fd_sc_hvl__inv_2_3/Y" 1.36623
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "sky130_fd_sc_hvl__decap_8_3/VNB" 31.9839
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "sky130_fd_sc_hvl__inv_2_3/Y" -0.0300556
+cap "sky130_fd_sc_hvl__inv_2_5/Y" "sky130_fd_sc_hvl__decap_8_3/VPWR" -2.58037
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "sky130_fd_sc_hvl__inv_2_5/A" 46.4005
+cap "sky130_fd_sc_hvl__inv_2_5/A" "simple_analog_switch_2_0/out" -3.51314
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "simple_analog_switch_2_0/out" -0.964994
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "sky130_fd_sc_hvl__inv_2_0/Y" 0.114323
+cap "sky130_fd_sc_hvl__decap_8_3/VPWR" "sky130_fd_sc_hvl__inv_2_3/A" -0.046033
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "sky130_fd_sc_hvl__inv_2_3/Y" 0.182824
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "sky130_fd_sc_hvl__decap_8_3/VPWR" -58.0922
+cap "simple_analog_switch_2_0/in" "sky130_fd_sc_hvl__inv_2_5/A" -0.509004
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "sky130_fd_sc_hvl__inv_2_5/A" 69.4425
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "simple_analog_switch_2_0/in" -0.509004
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "sky130_fd_sc_hvl__nor2_1_1/B" 50.5576
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "sky130_fd_sc_hvl__inv_2_2/Y" 0.22842
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "simple_analog_switch_2_0/out" -0.962934
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "sky130_fd_sc_hvl__inv_2_0/Y" 0.154353
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "sky130_fd_sc_hvl__nor2_1_0/a_251_443#" 0.0464672
+cap "simple_analog_switch_2_2/vss" "sky130_fd_sc_hvl__inv_2_5/A" -1.67046
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "simple_analog_switch_2_2/vss" -1.67046
+cap "sky130_fd_sc_hvl__inv_2_3/Y" "sky130_fd_sc_hvl__decap_8_3/VPWR" 1.23182
+cap "sky130_fd_sc_hvl__inv_2_5/A" "dw_1088_n4220#" 0.490957
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "simple_analog_switch_2_0/in" -0.509004
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "dw_1088_n4220#" 0.490957
+cap "sky130_fd_sc_hvl__inv_2_5/Y" "sky130_fd_sc_hvl__inv_2_3/A" 2.53623
+cap "simple_analog_switch_2_2/in" "sky130_fd_sc_hvl__inv_2_5/A" 0.0131429
+cap "sky130_fd_sc_hvl__inv_2_5/A" "sky130_fd_sc_hvl__decap_8_3/VPWR" -4.21445
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "sky130_fd_sc_hvl__decap_8_3/VPWR" 271.943
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "simple_analog_switch_2_2/in" 0.167673
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "simple_analog_switch_2_2/vss" -1.67046
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "sky130_fd_sc_hvl__nor2_1_1/a_251_443#" 0.0152101
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "dw_1088_n4220#" 0.490957
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "sky130_fd_sc_hvl__decap_8_3/VPWR" 505.79
+cap "sky130_fd_sc_hvl__inv_2_5/A" "sky130_fd_sc_hvl__inv_2_2/Y" 2.77275
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "simple_analog_switch_2_2/in" 0.167673
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "sky130_fd_sc_hvl__inv_2_2/Y" 13.6161
+cap "sky130_fd_sc_hvl__inv_2_5/Y" "sky130_fd_sc_hvl__inv_2_3/Y" 3.2123
+cap "sky130_fd_sc_hvl__inv_2_5/A" "dvss" -0.389134
+cap "sky130_fd_sc_hvl__inv_2_5/Y" "sky130_fd_sc_hvl__inv_2_5/A" 11.2188
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "dvss" -0.389134
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "sky130_fd_sc_hvl__inv_2_5/Y" 29.6154
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "sky130_fd_sc_hvl__nor2_1_0/Y" 0.795935
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "sky130_fd_sc_hvl__inv_2_2/Y" 42.1339
+cap "sky130_fd_sc_hvl__inv_2_3/Y" "sky130_fd_sc_hvl__inv_2_3/A" 2.80678
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "sky130_fd_sc_hvl__inv_2_3/A" 4.91699
+cap "sky130_fd_sc_hvl__inv_2_5/A" "sky130_fd_sc_hvl__inv_2_3/A" 14.8256
+cap "sky130_fd_sc_hvl__decap_8_3/VNB" "sky130_fd_sc_hvl__inv_2_5/A" 31.9703
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "dvss" -0.389134
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "b" -0.754671
+cap "sky130_fd_sc_hvl__inv_2_5/Y" "sky130_fd_sc_hvl__nor2_1_1/B" 28.2653
+cap "sky130_fd_sc_hvl__nor2_1_1/A" "sky130_fd_sc_hvl__decap_8_3/VNB" 31.0185
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "sky130_fd_sc_hvl__nor2_1_0/Y" 0.541039
+cap "sky130_fd_sc_hvl__nor2_1_1/B" "sky130_fd_sc_hvl__inv_2_3/A" 0.615404
+cap "vdd1p8" "simple_analog_switch_2_2/vdd" -0.51949
+cap "simple_analog_switch_2_1/w_3126_333#" "simple_analog_switch_2_2/off" 9.93338
+cap "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_2/off" 90.1162
+cap "simple_analog_switch_2_1/XM4/a_n661_n500#" "sel" 81.0774
+cap "sel" "simple_analog_switch_2_1/off" 6.51792
+cap "simple_analog_switch_2_1/in" "simple_analog_switch_2_2/vdd" 0.915523
+cap "simple_analog_switch_2_1/in" "simple_analog_switch_2_1/w_3126_333#" 0.0669183
+cap "simple_analog_switch_2_1/w_3126_333#" "simple_analog_switch_2_2/vdd" 317.065
+cap "sel" "simple_analog_switch_2_2/XM4/a_n661_n500#" 0.12812
+cap "simple_analog_switch_2_2/off" "simple_analog_switch_2_2/in" 2.07083
+cap "simple_analog_switch_2_1/in" "simple_analog_switch_2_2/in" -2.49193e-17
+cap "simple_analog_switch_2_2/on" "simple_analog_switch_2_2/vdd" 0.180881
+cap "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_2/in" 426.554
+cap "simple_analog_switch_2_1/off" "simple_analog_switch_2_2/off" 8.75912
+cap "sel" "simple_analog_switch_2_2/off" 2.86984
+cap "simple_analog_switch_2_1/off" "simple_analog_switch_2_2/vdd" 66.9719
+cap "simple_analog_switch_2_1/XM4/a_n661_n500#" "simple_analog_switch_2_1/w_3126_333#" 178.726
+cap "simple_analog_switch_2_1/XM4/a_n661_n500#" "simple_analog_switch_2_2/vdd" 313.259
+cap "simple_analog_switch_2_1/w_3126_333#" "simple_analog_switch_2_1/off" 32.6255
+cap "simple_analog_switch_2_1/in" "sel" 0.022604
+cap "sel" "simple_analog_switch_2_1/w_3126_333#" -1.84296
+cap "sel" "simple_analog_switch_2_2/vdd" 233.247
+cap "simple_analog_switch_2_2/XM4/a_n661_n500#" "simple_analog_switch_2_2/vdd" 0.643354
+cap "simple_analog_switch_2_1/XM4/a_n661_n500#" "simple_analog_switch_2_2/in" 126.655
+cap "simple_analog_switch_2_1/off" "simple_analog_switch_2_2/in" 6.98882
+cap "sel" "simple_analog_switch_2_2/in" 16.2545
+cap "simple_analog_switch_2_2/vdd" "dvss" -0.141842
+cap "dvss" "sky130_fd_sc_hvl__nor2_1_0/Y" 44.6472
+cap "simple_analog_switch_2_2/in" "sky130_fd_sc_hvl__inv_2_2/A" 42.2227
+cap "dvss" "simple_analog_switch_2_2/off" -0.432137
+cap "vdd1p8" "sky130_fd_sc_hvl__inv_2_2/A" -4.36477
+cap "simple_analog_switch_2_2/on" "simple_analog_switch_2_2/vss" 221.679
+cap "simple_analog_switch_2_2/vdd" "sky130_fd_sc_hvl__inv_2_2/A" 132.164
+cap "dvss" "simple_analog_switch_2_1/in" 1.75047
+cap "vdd1p8" "simple_analog_switch_2_2/out" 307.978
+cap "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_2/out" -74.0471
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_2/on" -0.0421303
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_1/off" 58.4964
+cap "simple_analog_switch_2_2/out" "sky130_fd_sc_hvl__inv_2_0/VPB" 0.00270024
+cap "vdd1p8" "simple_analog_switch_2_2/on" 13.5037
+cap "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_2/on" 268.326
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "simple_analog_switch_2_2/vss" 67.8255
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_2/off" 42.5823
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_1/off" 0.0338391
+cap "simple_analog_switch_2_1/in" "simple_analog_switch_2_2/vss" 1.43213
+cap "vdd1p8" "simple_analog_switch_2_1/off" 6.91211
+cap "simple_analog_switch_2_2/in" "sky130_fd_sc_hvl__nor2_1_0/Y" 0.00435369
+cap "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_1/off" 4.64039
+cap "sky130_fd_sc_hvl__inv_2_2/A" "simple_analog_switch_2_2/out" 0.066437
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_2/off" 0.92723
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "vdd1p8" 40.5882
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "simple_analog_switch_2_2/vdd" 7.5806
+cap "dvss" "simple_analog_switch_2_2/vss" -12.8181
+cap "vdd1p8" "simple_analog_switch_2_2/off" 8.87618
+cap "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_2/off" 88.9022
+cap "sky130_fd_sc_hvl__inv_2_2/A" "simple_analog_switch_2_2/on" 5.32827
+cap "vdd1p8" "simple_analog_switch_2_1/in" 1.68205
+cap "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_1/in" -1.77636e-15
+cap "simple_analog_switch_2_2/out" "sky130_fd_sc_hvl__inv_2_3/VGND" 0.00344947
+cap "dvss" "simple_analog_switch_2_2/vdd" 61.3296
+cap "sky130_fd_sc_hvl__inv_2_2/A" "simple_analog_switch_2_1/off" 0.277613
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "sky130_fd_sc_hvl__inv_2_2/A" 0.751462
+cap "simple_analog_switch_2_2/out" "simple_analog_switch_2_1/off" 0.00200713
+cap "simple_analog_switch_2_2/out" "a" 0.0612111
+cap "sky130_fd_sc_hvl__inv_2_2/A" "simple_analog_switch_2_2/off" 4.80454
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "simple_analog_switch_2_2/out" 0.000487443
+cap "simple_analog_switch_2_2/out" "simple_analog_switch_2_2/off" 0.25643
+cap "simple_analog_switch_2_2/on" "a" 0.661942
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_2/vss" -0.0142946
+cap "simple_analog_switch_2_2/out" "simple_analog_switch_2_1/in" 0.0168138
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "simple_analog_switch_2_2/on" 2.76481
+cap "dvss" "sky130_fd_sc_hvl__inv_2_2/A" -4.03697
+cap "vdd1p8" "simple_analog_switch_2_2/vss" 0.540582
+cap "simple_analog_switch_2_2/on" "simple_analog_switch_2_2/off" 22.4638
+cap "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_2/vss" 205.821
+cap "simple_analog_switch_2_1/in" "simple_analog_switch_2_2/on" 0.422548
+cap "dvss" "simple_analog_switch_2_2/out" 250.3
+cap "simple_analog_switch_2_1/off" "a" 0.00441355
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_2/vdd" 0.223132
+cap "simple_analog_switch_2_2/off" "simple_analog_switch_2_1/off" 2.91971
+cap "dvss" "simple_analog_switch_2_2/on" -31.6941
+cap "vdd1p8" "simple_analog_switch_2_2/vdd" 106.586
+cap "simple_analog_switch_2_2/off" "a" -0.0851779
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "simple_analog_switch_2_2/off" 6.43931
+cap "simple_analog_switch_2_1/in" "simple_analog_switch_2_1/off" 7.10543e-15
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "simple_analog_switch_2_1/in" -2.84217e-14
+cap "simple_analog_switch_2_1/in" "simple_analog_switch_2_2/off" -0.00230409
+cap "sky130_fd_sc_hvl__inv_2_2/A" "simple_analog_switch_2_2/vss" -33.7922
+cap "simple_analog_switch_2_2/out" "simple_analog_switch_2_2/vss" 458.182
+cap "dvss" "simple_analog_switch_2_1/off" 0.0258185
+cap "simple_analog_switch_2_2/out" "sky130_fd_sc_hvl__nor2_1_0/a_251_443#" 0.0862766
+cap "dvss" "sky130_fd_sc_hvl__inv_2_1/A" 0.0200686
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_1/in" 12.8049
+cap "simple_analog_switch_2_1/in" "simple_analog_switch_2_2/on" -1.42109e-14
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "dvss" 2.17815
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "simple_analog_switch_2_2/off" -2.11508
+cap "dvss" "sky130_fd_sc_hvl__inv_2_3/VGND" -2.94233
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "sky130_fd_sc_hvl__inv_2_2/A" 12.2793
+cap "simple_analog_switch_2_2/out" "sky130_fd_sc_hvl__inv_2_3/VPWR" 94.8234
+cap "dvss" "simple_analog_switch_2_1/in" 1.0445
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_2/off" 6.44797
+cap "simple_analog_switch_2_1/off" "sky130_fd_sc_hvl__inv_2_3/VPWR" 2.25363
+cap "a" "sky130_fd_sc_hvl__inv_2_3/VPWR" 62.785
+cap "simple_analog_switch_2_2/on" "simple_analog_switch_2_2/off" 0.23817
+cap "simple_analog_switch_2_2/vss" "sky130_fd_sc_hvl__inv_2_2/A" -10.2379
+cap "sky130_fd_sc_hvl__inv_2_2/A" "simple_analog_switch_2_2/on" 0.210761
+cap "simple_analog_switch_2_2/out" "simple_analog_switch_2_1/off" 4.76904
+cap "a" "simple_analog_switch_2_2/out" 114.373
+cap "sky130_fd_sc_hvl__nor2_1_0/a_251_443#" "sky130_fd_sc_hvl__inv_2_3/VGND" -0.149383
+cap "sky130_fd_sc_hvl__inv_2_3/VPWR" "sky130_fd_sc_hvl__inv_2_1/A" 3.31854
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "simple_analog_switch_2_2/vss" -0.126433
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "simple_analog_switch_2_2/on" -0.0209123
+cap "dvss" "simple_analog_switch_2_2/off" -0.00414247
+cap "dvss" "sky130_fd_sc_hvl__inv_2_2/A" -0.194279
+cap "simple_analog_switch_2_2/out" "sky130_fd_sc_hvl__inv_2_1/A" 3.57613
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_2/on" 98.4801
+cap "vdd1p8" "simple_analog_switch_2_2/off" -0.00748053
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "sky130_fd_sc_hvl__inv_2_3/VPWR" 9.34105
+cap "a" "sky130_fd_sc_hvl__inv_2_1/A" 0.0224388
+cap "simple_analog_switch_2_1/off" "sky130_fd_sc_hvl__inv_2_1/A" 0.282613
+cap "sky130_fd_sc_hvl__inv_2_3/VPWR" "sky130_fd_sc_hvl__inv_2_3/VGND" -1.58703
+cap "simple_analog_switch_2_1/in" "sky130_fd_sc_hvl__inv_2_3/VPWR" 93.8703
+cap "dvss" "sky130_fd_sc_hvl__inv_2_2/Y" 0.232003
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "simple_analog_switch_2_2/out" 15.085
+cap "simple_analog_switch_2_2/out" "sky130_fd_sc_hvl__inv_2_3/VGND" 50.8265
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "simple_analog_switch_2_1/off" 10.9767
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "a" 0.287281
+cap "sky130_fd_sc_hvl__inv_2_2/A" "sky130_fd_sc_hvl__nor2_1_0/a_251_443#" 0.109444
+cap "simple_analog_switch_2_1/off" "sky130_fd_sc_hvl__inv_2_3/VGND" 31.4781
+cap "a" "sky130_fd_sc_hvl__inv_2_3/VGND" -2.14392
+cap "simple_analog_switch_2_2/out" "simple_analog_switch_2_1/in" 1.6549
+cap "dvss" "simple_analog_switch_2_2/vss" 24.5253
+cap "dvss" "simple_analog_switch_2_2/on" -3.12577
+cap "simple_analog_switch_2_1/in" "simple_analog_switch_2_1/off" -0.046385
+cap "a" "simple_analog_switch_2_1/in" 0.168245
+cap "simple_analog_switch_2_2/vss" "vdd1p8" 2.48225
+cap "simple_analog_switch_2_2/on" "vdd1p8" -0.0191242
+cap "sky130_fd_sc_hvl__inv_2_3/VPWR" "simple_analog_switch_2_2/off" 69.4629
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "sky130_fd_sc_hvl__nor2_1_0/a_251_443#" 0.171591
+cap "sky130_fd_sc_hvl__inv_2_2/A" "sky130_fd_sc_hvl__inv_2_3/VPWR" 110.454
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "sky130_fd_sc_hvl__inv_2_1/A" 3.55271e-15
+cap "sky130_fd_sc_hvl__inv_2_3/VGND" "sky130_fd_sc_hvl__inv_2_1/A" -6.01083
+cap "simple_analog_switch_2_2/out" "simple_analog_switch_2_2/off" 0.151685
+cap "simple_analog_switch_2_1/in" "sky130_fd_sc_hvl__inv_2_1/A" 0.16347
+cap "sky130_fd_sc_hvl__inv_2_2/A" "simple_analog_switch_2_2/out" 4.00852
+cap "a" "simple_analog_switch_2_2/off" -3.70519
+cap "simple_analog_switch_2_2/in" "sky130_fd_sc_hvl__inv_2_2/A" 11.2408
+cap "a" "sky130_fd_sc_hvl__inv_2_2/A" -1.85092
+cap "sky130_fd_sc_hvl__inv_2_2/A" "simple_analog_switch_2_1/off" 0.076961
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "sky130_fd_sc_hvl__inv_2_3/VGND" 6.27526
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "sky130_fd_sc_hvl__inv_2_3/VPWR" 9.96397
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "simple_analog_switch_2_1/in" 0.450945
+cap "simple_analog_switch_2_1/in" "sky130_fd_sc_hvl__inv_2_3/VGND" 3.47132
+cap "simple_analog_switch_2_2/vss" "sky130_fd_sc_hvl__inv_2_3/VPWR" -89.4619
+cap "simple_analog_switch_2_2/on" "sky130_fd_sc_hvl__inv_2_3/VPWR" 297.992
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "simple_analog_switch_2_2/out" 4.79352
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "a" 0.185416
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "simple_analog_switch_2_1/off" -2.52979
+cap "simple_analog_switch_2_2/off" "sky130_fd_sc_hvl__inv_2_1/A" 0.235127
+cap "sky130_fd_sc_hvl__inv_2_2/A" "sky130_fd_sc_hvl__inv_2_1/A" 7.39238
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_2/out" 63.4228
+cap "simple_analog_switch_2_2/out" "simple_analog_switch_2_2/on" 0.00373393
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_2/on" 0.104734
+cap "a" "simple_analog_switch_2_2/vss" 46.2251
+cap "simple_analog_switch_2_2/vss" "simple_analog_switch_2_1/off" 0.674159
+cap "a" "simple_analog_switch_2_2/on" -18.1497
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "simple_analog_switch_2_2/off" -0.0246469
+cap "simple_analog_switch_2_2/off" "sky130_fd_sc_hvl__inv_2_3/VGND" 4.41488
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "sky130_fd_sc_hvl__inv_2_2/A" 6.42043
+cap "dvss" "sky130_fd_sc_hvl__inv_2_3/VPWR" 13.9376
+cap "sky130_fd_sc_hvl__inv_2_2/A" "sky130_fd_sc_hvl__inv_2_3/VGND" 20.9749
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "sky130_fd_sc_hvl__inv_2_1/A" 14.252
+cap "simple_analog_switch_2_1/in" "simple_analog_switch_2_2/off" -0.0729324
+cap "sky130_fd_sc_hvl__inv_2_2/A" "simple_analog_switch_2_1/in" -0.00186582
+cap "vdd1p8" "sky130_fd_sc_hvl__inv_2_3/VPWR" 0.396691
+cap "dvss" "simple_analog_switch_2_2/out" 50.7577
+cap "simple_analog_switch_2_2/on" "sky130_fd_sc_hvl__inv_2_1/A" 0.67169
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "sky130_fd_sc_hvl__inv_2_2/Y" 46.0963
+cap "simple_analog_switch_2_2/out" "vdd1p8" -0.987787
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "sky130_fd_sc_hvl__inv_2_3/VGND" 86.843
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "simple_analog_switch_2_1/in" 0.293657
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "simple_analog_switch_2_2/vss" 3.56054
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "simple_analog_switch_2_2/on" 0.10772
+cap "simple_analog_switch_2_2/on" "sky130_fd_sc_hvl__inv_2_3/VGND" 1.99084
+cap "simple_analog_switch_2_2/vss" "sky130_fd_sc_hvl__inv_2_3/VGND" 20.0917
+cap "sky130_fd_sc_hvl__inv_2_2/A" "simple_analog_switch_2_2/off" 0.15794
+cap "sky130_fd_sc_hvl__inv_2_1/A" "sky130_fd_sc_hvl__inv_2_2/Y" 4.19
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "a" -0.187041
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "sky130_fd_sc_hvl__nor2_1_0/a_251_443#" 0.153863
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "sky130_fd_sc_hvl__inv_2_2/A" -0.766064
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "simple_analog_switch_2_1/in" -0.228583
+cap "sky130_fd_sc_hvl__inv_2_3/VPWR" "sky130_fd_sc_hvl__inv_2_3/VGND" -56.0452
+cap "simple_analog_switch_2_2/out" "sky130_fd_sc_hvl__inv_2_1/A" -1.21763
+cap "a" "sky130_fd_sc_hvl__inv_2_2/Y" -0.141749
+cap "sky130_fd_sc_hvl__inv_2_2/A" "sky130_fd_sc_hvl__inv_2_2/Y" 1.18492
+cap "sky130_fd_sc_hvl__inv_2_1/A" "sky130_fd_sc_hvl__inv_2_3/VGND" -0.894566
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "sky130_fd_sc_hvl__inv_2_2/Y" 7.50441
+cap "sky130_fd_sc_hvl__inv_2_5/Y" "sky130_fd_sc_hvl__inv_2_1/A" -0.66726
+cap "sky130_fd_sc_hvl__inv_2_3/VPWR" "sky130_fd_sc_hvl__inv_2_0/Y" 34.7136
+cap "simple_analog_switch_2_1/in" "sky130_fd_sc_hvl__inv_2_2/Y" -0.229337
+cap "sky130_fd_sc_hvl__inv_2_0/Y" "sky130_fd_sc_hvl__inv_2_1/A" 28.8965
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "simple_analog_switch_2_2/out" -0.328698
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "dw_1088_n1897#" -1.01904
+cap "dvss" "sky130_fd_sc_hvl__inv_2_1/A" -0.265049
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "sky130_fd_sc_hvl__inv_2_3/VGND" 15.4072
+cap "sky130_fd_sc_hvl__inv_2_3/VPWR" "sky130_fd_sc_hvl__inv_2_1/A" 543.834
+cap "sky130_fd_sc_hvl__inv_2_3/VPWR" "sky130_fd_sc_hvl__nor2_1_0/a_251_443#" -0.0510066
+cap "simple_analog_switch_2_2/out" "sky130_fd_sc_hvl__inv_2_2/Y" -0.399798
+cap "sky130_fd_sc_hvl__inv_2_2/Y" "dw_1088_n1897#" -1.19309
+cap "sky130_fd_sc_hvl__inv_2_1/A" "sky130_fd_sc_hvl__inv_2_5/A" -0.234139
+cap "sky130_fd_sc_hvl__inv_2_0/Y" "sky130_fd_sc_hvl__nor2_1_0/Y" 48.7426
+cap "sky130_fd_sc_hvl__inv_2_3/VGND" "sky130_fd_sc_hvl__inv_2_2/Y" 1.35399
+cap "sky130_fd_sc_hvl__inv_2_1/A" "sky130_fd_sc_hvl__nor2_1_0/a_251_443#" 0.709976
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "dvss" -0.146672
+cap "sky130_fd_sc_hvl__inv_2_3/VPWR" "sky130_fd_sc_hvl__inv_2_2/A" -0.174319
+cap "sky130_fd_sc_hvl__inv_2_3/VPWR" "sky130_fd_sc_hvl__nor2_1_0/Y" 259.631
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "sky130_fd_sc_hvl__inv_2_5/A" -0.0205348
+cap "a" "sky130_fd_sc_hvl__inv_2_1/A" -0.426105
+cap "dvss" "sky130_fd_sc_hvl__inv_2_2/Y" -0.0929668
+cap "sky130_fd_sc_hvl__inv_2_2/A" "sky130_fd_sc_hvl__inv_2_1/A" 29.0131
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "sky130_fd_sc_hvl__inv_2_1/A" 40.7685
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "sky130_fd_sc_hvl__nor2_1_0/a_251_443#" 0.145529
+cap "simple_analog_switch_2_1/in" "sky130_fd_sc_hvl__inv_2_1/A" -0.687153
+cap "sky130_fd_sc_hvl__inv_2_3/VPWR" "sky130_fd_sc_hvl__inv_2_2/Y" 10.2826
+cap "sky130_fd_sc_hvl__inv_2_5/A" "sky130_fd_sc_hvl__inv_2_2/Y" -0.368384
+cap "sky130_fd_sc_hvl__inv_2_0/Y" "sky130_fd_sc_hvl__inv_2_3/VGND" 31.5882
+cap "simple_analog_switch_2_1/in" "simple_analog_switch_2_1/w_3126_333#" 311.169
+cap "simple_analog_switch_2_1/off" "simple_analog_switch_2_1/w_3126_333#" 30.9596
+cap "simple_analog_switch_2_1/on" "simple_analog_switch_2_2/vdd" 0.0281201
+cap "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_1/in" 858.58
+cap "simple_analog_switch_2_1/off" "simple_analog_switch_2_2/vdd" 230.155
+cap "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_2/in" 394.671
+cap "simple_analog_switch_2_1/XM4/a_n661_n500#" "simple_analog_switch_2_2/in" 162.076
+cap "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_1/w_3126_333#" -3.04106
+cap "simple_analog_switch_2_1/XM4/a_n661_n500#" "simple_analog_switch_2_1/w_3126_333#" 187.086
+cap "sel" "simple_analog_switch_2_1/in" 0.022604
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_1/in" 267.582
+cap "vdd1p8" "simple_analog_switch_2_2/vdd" 0.0122593
+cap "simple_analog_switch_2_1/off" "simple_analog_switch_2_2/in" 13.8242
+cap "simple_analog_switch_2_1/XM4/a_n661_n500#" "simple_analog_switch_2_2/vdd" 406.143
+cap "simple_analog_switch_2_1/off" "simple_analog_switch_2_1/in" -3.86275
+cap "simple_analog_switch_2_1/off" "simple_analog_switch_2_1/out" -1.13687e-13
+cap "simple_analog_switch_2_1/vss" "simple_analog_switch_2_2/vdd" 288.909
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_2/vdd" 0.13043
+cap "simple_analog_switch_2_1/off" "a" -0.0516197
+cap "simple_analog_switch_2_1/vss" "vdd1p8" -72.3627
+cap "simple_analog_switch_2_2/vdd" "vdd1p8" 25.8986
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "simple_analog_switch_2_2/vdd" 423.551
+cap "simple_analog_switch_2_1/vss" "sky130_fd_sc_hvl__nor2_1_0/Y" 178.615
+cap "simple_analog_switch_2_2/in" "sky130_fd_sc_hvl__nor2_1_0/Y" -0.0421099
+cap "dvss" "simple_analog_switch_2_1/vss" -105.807
+cap "dvss" "simple_analog_switch_2_2/vdd" 9.86318
+cap "simple_analog_switch_2_1/in" "simple_analog_switch_2_1/vss" 342.941
+cap "simple_analog_switch_2_1/in" "simple_analog_switch_2_2/vdd" 312.884
+cap "simple_analog_switch_2_1/vss" "simple_analog_switch_2_1/out" 213.74
+cap "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_1/out" 1.40083
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "vdd1p8" 69.1065
+cap "simple_analog_switch_2_1/off" "simple_analog_switch_2_1/vss" 59.436
+cap "simple_analog_switch_2_1/off" "simple_analog_switch_2_2/vdd" 176
+cap "dvss" "sky130_fd_sc_hvl__nor2_1_0/Y" 41.9359
+cap "simple_analog_switch_2_1/in" "vdd1p8" 686.391
+cap "simple_analog_switch_2_1/in" "sky130_fd_sc_hvl__nor2_1_0/Y" -3.08205
+cap "simple_analog_switch_2_2/in" "simple_analog_switch_2_1/off" 0.708662
+cap "simple_analog_switch_2_1/out" "vdd1p8" 373.736
+cap "simple_analog_switch_2_1/in" "dvss" 554.358
+cap "dvss" "simple_analog_switch_2_1/out" 318.284
+cap "simple_analog_switch_2_1/in" "simple_analog_switch_2_1/out" -2.27374e-12
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "a" 0.640893
+cap "simple_analog_switch_2_1/off" "vdd1p8" 24.1372
+cap "simple_analog_switch_2_1/off" "sky130_fd_sc_hvl__nor2_1_0/Y" 12.0473
+cap "simple_analog_switch_2_1/off" "dvss" -0.226633
+cap "vdd1p8" "simple_analog_switch_2_1/out" -1.24637
+cap "dvss" "simple_analog_switch_2_1/out" 62.5179
+cap "simple_analog_switch_2_1/off" "vdd1p8" -0.00289363
+cap "simple_analog_switch_2_1/off" "dvss" -1.11022e-16
+cap "simple_analog_switch_2_2/vdd" "vdd1p8" 0.129943
+cap "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_1/out" 101.967
+cap "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_1/off" 7.86277
+cap "simple_analog_switch_2_2/w_3126_333#" "simple_analog_switch_2_1/out" 61.5424
+cap "simple_analog_switch_2_1/vss" "simple_analog_switch_2_1/in" -81.2958
+cap "simple_analog_switch_2_2/vdd" "dvss" 7.18214
+cap "simple_analog_switch_2_1/off" "simple_analog_switch_2_2/w_3126_333#" 19.5369
+cap "simple_analog_switch_2_2/vdd" "sky130_fd_sc_hvl__nor2_1_0/A" 0.0181743
+cap "dvss" "simple_analog_switch_2_2/w_3126_333#" -5.87198
+cap "simple_analog_switch_2_2/w_3126_333#" "sky130_fd_sc_hvl__nor2_1_0/A" 0.673542
+cap "simple_analog_switch_2_1/vss" "sky130_fd_sc_hvl__nor2_1_0/Y" 80.4645
+cap "a" "simple_analog_switch_2_1/in" 144.634
+cap "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_2/w_3126_333#" 89.7834
+cap "a" "sky130_fd_sc_hvl__nor2_1_0/Y" -7.20009
+cap "simple_analog_switch_2_1/vss" "simple_analog_switch_2_1/out" -4.0232
+cap "simple_analog_switch_2_1/vss" "vdd1p8" 0.98577
+cap "dvss" "simple_analog_switch_2_1/vss" -12.84
+cap "a" "simple_analog_switch_2_1/out" 135.445
+cap "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_1/vss" 254.858
+cap "simple_analog_switch_2_1/off" "a" -1.11022e-16
+cap "simple_analog_switch_2_1/in" "sky130_fd_sc_hvl__nor2_1_0/Y" -1.32556
+cap "simple_analog_switch_2_1/vss" "simple_analog_switch_2_2/w_3126_333#" 29.9668
+cap "simple_analog_switch_2_2/vdd" "a" 39.9698
+cap "a" "simple_analog_switch_2_2/w_3126_333#" -3.84065
+cap "simple_analog_switch_2_1/in" "simple_analog_switch_2_1/out" 1.0396
+cap "vdd1p8" "simple_analog_switch_2_1/in" -2.66088
+cap "simple_analog_switch_2_1/off" "simple_analog_switch_2_1/in" 0.00102577
+cap "simple_analog_switch_2_1/in" "sky130_fd_sc_hvl__inv_2_2/A" -0.153592
+cap "dvss" "simple_analog_switch_2_1/in" 117.236
+cap "simple_analog_switch_2_1/in" "sky130_fd_sc_hvl__nor2_1_0/A" 0.00128995
+cap "simple_analog_switch_2_1/out" "sky130_fd_sc_hvl__nor2_1_0/Y" 0.275975
+cap "vdd1p8" "sky130_fd_sc_hvl__nor2_1_0/Y" -0.00966322
+cap "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_1/in" 193.457
+cap "simple_analog_switch_2_1/off" "sky130_fd_sc_hvl__nor2_1_0/Y" 0.135637
+cap "dvss" "sky130_fd_sc_hvl__nor2_1_0/Y" 0.931737
+cap "simple_analog_switch_2_2/w_3126_333#" "simple_analog_switch_2_1/in" 5.89259
+cap "simple_analog_switch_2_2/vdd" "sky130_fd_sc_hvl__nor2_1_0/Y" 259.909
+cap "a" "simple_analog_switch_2_1/vss" -7.16471
+cap "simple_analog_switch_2_2/w_3126_333#" "sky130_fd_sc_hvl__nor2_1_0/Y" 10.922
+cap "simple_analog_switch_2_2/w_3126_333#" "simple_analog_switch_2_1/vss" 0.25222
+cap "dw_1088_n1897#" "sky130_fd_sc_hvl__inv_2_0/Y" 0.0768736
+cap "simple_analog_switch_2_2/w_3126_333#" "sky130_fd_sc_hvl__inv_2_2/Y" 0.0222315
+cap "simple_analog_switch_2_2/w_3126_333#" "a" 0.0252369
+cap "simple_analog_switch_2_2/w_3126_333#" "sky130_fd_sc_hvl__inv_2_0/Y" 238.154
+cap "sky130_fd_sc_hvl__nor2_1_0/A" "sky130_fd_sc_hvl__inv_2_2/VPWR" 401.758
+cap "simple_analog_switch_2_2/w_3126_333#" "dvss" 0.0143676
+cap "simple_analog_switch_2_2/w_3126_333#" "simple_analog_switch_2_1/XM15/a_n129_n588#" 0.0735445
+cap "simple_analog_switch_2_2/w_3126_333#" "sky130_fd_sc_hvl__nor2_1_0/A" 19.0872
+cap "sky130_fd_sc_hvl__nor2_1_0/Y" "sky130_fd_sc_hvl__inv_2_2/VPWR" 178.909
+cap "simple_analog_switch_2_2/w_3126_333#" "simple_analog_switch_2_1/out" 0.332444
+cap "simple_analog_switch_2_2/w_3126_333#" "sky130_fd_sc_hvl__inv_2_2/VPWR" -25.0874
+cap "sky130_fd_sc_hvl__inv_2_0/Y" "sky130_fd_sc_hvl__inv_2_2/VPWR" 86.0875
+cap "simple_analog_switch_2_2/w_3126_333#" "dw_1088_n1897#" 0.485042
+cap "simple_analog_switch_2_2/w_3126_333#" "sky130_fd_sc_hvl__nor2_1_0/Y" 78.3618
+cap "simple_analog_switch_2_2/w_3126_333#" "simple_analog_switch_2_1/in" 0.0397892
+cap "simple_analog_switch_2_1/in" "simple_analog_switch_2_1/off" 0.285948
+cap "simple_analog_switch_2_1/off" "simple_analog_switch_2_1/on" 11.4842
+cap "w_2896_n3625#" "simple_analog_switch_2_1/off" -0.149267
+cap "vdd1p8" "simple_analog_switch_2_1/off" -5.09493
+cap "simple_analog_switch_2_1/out" "simple_analog_switch_2_1/off" 0.0959436
+cap "simple_analog_switch_2_1/vdd" "simple_analog_switch_2_1/off" 44.3548
+cap "simple_analog_switch_2_1/in" "sky130_fd_sc_hvl__decap_8_2/VPWR" 8.88178e-16
+cap "simple_analog_switch_2_1/off" "sky130_fd_sc_hvl__decap_8_2/VPWR" 30.033
+cap "sky130_fd_sc_hvl__decap_8_2/VNB" "sky130_fd_sc_hvl__decap_8_2/VPWR" 2.22045e-16
+merge "sky130_fd_sc_hvl__inv_2_2/A" "sky130_fd_sc_hvl__nor2_1_1/A" -1145.42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -17978 -968 0 0 -67030 -2841 0 0 0 0 0 0 0 0
+merge "sky130_fd_sc_hvl__nor2_1_1/A" "sel"
+merge "simple_analog_switch_2_2/on" "sky130_fd_sc_hvl__inv_2_5/Y" -536.745 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7518 -442 -1367 -160 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_sc_hvl__inv_2_5/Y" "li_5043_n5716#"
+merge "sky130_fd_sc_hvl__decap_8_2/VGND" "sky130_fd_sc_hvl__decap_8_2/VNB" -4244.09 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -544 -644 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -544 -644 -620520 -22964 0 0 -1768000 -9240 0 0 0 0 0 0
+merge "sky130_fd_sc_hvl__decap_8_2/VNB" "sky130_fd_sc_hvl__inv_2_0/VGND"
+merge "sky130_fd_sc_hvl__inv_2_0/VGND" "sky130_fd_sc_hvl__inv_2_0/VNB"
+merge "sky130_fd_sc_hvl__inv_2_0/VNB" "sky130_fd_sc_hvl__decap_8_1/VGND"
+merge "sky130_fd_sc_hvl__decap_8_1/VGND" "sky130_fd_sc_hvl__decap_8_1/VNB"
+merge "sky130_fd_sc_hvl__decap_8_1/VNB" "sky130_fd_sc_hvl__nor2_1_0/VGND"
+merge "sky130_fd_sc_hvl__nor2_1_0/VGND" "sky130_fd_sc_hvl__nor2_1_0/VNB"
+merge "sky130_fd_sc_hvl__nor2_1_0/VNB" "sky130_fd_sc_hvl__inv_2_2/VGND"
+merge "sky130_fd_sc_hvl__inv_2_2/VGND" "sky130_fd_sc_hvl__inv_2_2/VNB"
+merge "sky130_fd_sc_hvl__inv_2_2/VNB" "sky130_fd_sc_hvl__inv_2_1/VGND"
+merge "sky130_fd_sc_hvl__inv_2_1/VGND" "sky130_fd_sc_hvl__inv_2_1/VNB"
+merge "sky130_fd_sc_hvl__inv_2_1/VNB" "sky130_fd_sc_hvl__inv_2_5/VGND"
+merge "sky130_fd_sc_hvl__inv_2_5/VGND" "sky130_fd_sc_hvl__inv_2_5/VNB"
+merge "sky130_fd_sc_hvl__inv_2_5/VNB" "sky130_fd_sc_hvl__nor2_1_1/VGND"
+merge "sky130_fd_sc_hvl__nor2_1_1/VGND" "sky130_fd_sc_hvl__nor2_1_1/VNB"
+merge "sky130_fd_sc_hvl__nor2_1_1/VNB" "sky130_fd_sc_hvl__inv_2_3/VGND"
+merge "sky130_fd_sc_hvl__inv_2_3/VGND" "sky130_fd_sc_hvl__inv_2_3/VNB"
+merge "sky130_fd_sc_hvl__inv_2_3/VNB" "sky130_fd_sc_hvl__decap_8_0/VGND"
+merge "sky130_fd_sc_hvl__decap_8_0/VGND" "sky130_fd_sc_hvl__decap_8_0/VNB"
+merge "sky130_fd_sc_hvl__decap_8_0/VNB" "sky130_fd_sc_hvl__decap_8_3/VGND"
+merge "sky130_fd_sc_hvl__decap_8_3/VGND" "SUB"
+merge "SUB" "sky130_fd_sc_hvl__decap_8_3/VNB"
+merge "sky130_fd_sc_hvl__decap_8_3/VNB" "dvss"
+merge "sky130_fd_sc_hvl__decap_8_2/VPWR" "sky130_fd_sc_hvl__inv_2_0/VPWR" -24033.9 0 0 -1287026 -40240 -2300000 -56888 0 0 0 0 0 0 -544 -712 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -544 -712 -897882 -32464 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_sc_hvl__inv_2_0/VPWR" "sky130_fd_sc_hvl__decap_8_2/VPB"
+merge "sky130_fd_sc_hvl__decap_8_2/VPB" "dw_1088_n1897#"
+merge "dw_1088_n1897#" "sky130_fd_sc_hvl__decap_8_1/VPWR"
+merge "sky130_fd_sc_hvl__decap_8_1/VPWR" "sky130_fd_sc_hvl__inv_2_0/VPB"
+merge "sky130_fd_sc_hvl__inv_2_0/VPB" "sky130_fd_sc_hvl__decap_8_1/VPB"
+merge "sky130_fd_sc_hvl__decap_8_1/VPB" "simple_analog_switch_2_1/vdd"
+merge "simple_analog_switch_2_1/vdd" "sky130_fd_sc_hvl__nor2_1_0/VPWR"
+merge "sky130_fd_sc_hvl__nor2_1_0/VPWR" "dw_1088_n4220#"
+merge "dw_1088_n4220#" "sky130_fd_sc_hvl__inv_2_2/VPWR"
+merge "sky130_fd_sc_hvl__inv_2_2/VPWR" "sky130_fd_sc_hvl__inv_2_1/VPWR"
+merge "sky130_fd_sc_hvl__inv_2_1/VPWR" "sky130_fd_sc_hvl__nor2_1_0/VPB"
+merge "sky130_fd_sc_hvl__nor2_1_0/VPB" "sky130_fd_sc_hvl__inv_2_2/VPB"
+merge "sky130_fd_sc_hvl__inv_2_2/VPB" "sky130_fd_sc_hvl__inv_2_1/VPB"
+merge "sky130_fd_sc_hvl__inv_2_1/VPB" "sky130_fd_sc_hvl__inv_2_5/VPWR"
+merge "sky130_fd_sc_hvl__inv_2_5/VPWR" "sky130_fd_sc_hvl__nor2_1_1/VPWR"
+merge "sky130_fd_sc_hvl__nor2_1_1/VPWR" "sky130_fd_sc_hvl__inv_2_3/VPWR"
+merge "sky130_fd_sc_hvl__inv_2_3/VPWR" "sky130_fd_sc_hvl__decap_8_0/VPWR"
+merge "sky130_fd_sc_hvl__decap_8_0/VPWR" "sky130_fd_sc_hvl__decap_8_3/VPWR"
+merge "sky130_fd_sc_hvl__decap_8_3/VPWR" "sky130_fd_sc_hvl__inv_2_5/VPB"
+merge "sky130_fd_sc_hvl__inv_2_5/VPB" "sky130_fd_sc_hvl__nor2_1_1/VPB"
+merge "sky130_fd_sc_hvl__nor2_1_1/VPB" "sky130_fd_sc_hvl__inv_2_3/VPB"
+merge "sky130_fd_sc_hvl__inv_2_3/VPB" "sky130_fd_sc_hvl__decap_8_0/VPB"
+merge "sky130_fd_sc_hvl__decap_8_0/VPB" "sky130_fd_sc_hvl__decap_8_3/VPB"
+merge "sky130_fd_sc_hvl__decap_8_3/VPB" "simple_analog_switch_2_2/vdd"
+merge "simple_analog_switch_2_2/vdd" "simple_analog_switch_2_0/vdd"
+merge "simple_analog_switch_2_0/vdd" "vdd3p3"
+merge "vdd3p3" "dw_1088_n8759#"
+merge "dw_1088_n8759#" "dw_1088_n6506#"
+merge "simple_analog_switch_2_1/on" "sky130_fd_sc_hvl__inv_2_0/A" -774.896 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9029 -634 -1204 -142 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_sc_hvl__inv_2_0/A" "sky130_fd_sc_hvl__nor2_1_0/Y"
+merge "sky130_fd_sc_hvl__nor2_1_0/Y" "li_5169_n3987#"
+merge "sky130_fd_sc_hvl__inv_2_3/Y" "simple_analog_switch_2_0/off" -446.989 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7518 -442 -1400 -150 0 0 0 0 0 0 0 0 0 0
+merge "simple_analog_switch_2_0/off" "li_5043_n6002#"
+merge "simple_analog_switch_2_1/in" "b" -503.647 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36826 -1220 0 0 0 0 0 0 0 0
+merge "simple_analog_switch_2_2/off" "sky130_fd_sc_hvl__inv_2_1/Y" -582.993 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16441 -924 -1406 -150 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_sc_hvl__inv_2_1/Y" "sky130_fd_sc_hvl__inv_2_5/A"
+merge "sky130_fd_sc_hvl__inv_2_5/A" "li_5043_n5228#"
+merge "simple_analog_switch_2_1/out" "simple_analog_switch_2_2/out" -1305.98 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9072 -2634 0 0 0 0 0 0 0 0
+merge "simple_analog_switch_2_2/out" "simple_analog_switch_2_0/out"
+merge "simple_analog_switch_2_0/out" "vo"
+merge "simple_analog_switch_2_1/vss" "simple_analog_switch_2_1/w_3126_333#" -4464.73 -5679576 -16602 0 0 0 0 0 0 0 0 0 0 0 0 0 -68 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -68 -325704 -11968 0 0 -87200 -836 0 0 0 0 0 0
+merge "simple_analog_switch_2_1/w_3126_333#" "w_2896_n3625#"
+merge "w_2896_n3625#" "simple_analog_switch_2_2/vss"
+merge "simple_analog_switch_2_2/vss" "simple_analog_switch_2_2/w_3126_333#"
+merge "simple_analog_switch_2_2/w_3126_333#" "w_2896_n5915#"
+merge "w_2896_n5915#" "simple_analog_switch_2_0/vss"
+merge "simple_analog_switch_2_0/vss" "simple_analog_switch_2_0/w_3126_333#"
+merge "simple_analog_switch_2_0/w_3126_333#" "vss"
+merge "vss" "w_2896_n8205#"
+merge "simple_analog_switch_2_2/in" "cm" -1403.84 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -21809 -972 -77700 -794 0 0 0 0 0 0
+merge "sky130_fd_sc_hvl__nor2_1_0/B" "sky130_fd_sc_hvl__inv_2_2/Y" -256.108 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -11313 -690 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_sc_hvl__inv_2_2/Y" "li_5043_n4562#"
+merge "sky130_fd_sc_hvl__nor2_1_1/Y" "sky130_fd_sc_hvl__inv_2_3/A" -740.123 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16041 -910 -1040 -132 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_sc_hvl__inv_2_3/A" "simple_analog_switch_2_0/on"
+merge "simple_analog_switch_2_0/on" "li_5169_n6766#"
+merge "sky130_fd_sc_hvl__nor2_1_0/A" "sky130_fd_sc_hvl__inv_2_1/A" -1284.69 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -21292 -1198 -15160 -498 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_sc_hvl__inv_2_1/A" "sky130_fd_sc_hvl__nor2_1_1/B"
+merge "sky130_fd_sc_hvl__nor2_1_1/B" "selcm"
+merge "simple_analog_switch_2_1/off" "sky130_fd_sc_hvl__inv_2_0/Y" -446.208 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7339 -440 -4808 -328 -3782 -170 0 0 0 0 0 0 0 0
+merge "sky130_fd_sc_hvl__inv_2_0/Y" "li_5049_n3600#"
+merge "simple_analog_switch_2_0/in" "a" -622.641 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -71690 -1216 -543960 -6224 0 0 0 0 0 0

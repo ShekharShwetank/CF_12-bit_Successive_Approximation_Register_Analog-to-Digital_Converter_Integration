@@ -1,0 +1,343 @@
+timestamp 1611405103
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use simple_analog_switch simple_analog_switch_1 1 0 -14 0 1 880
+use simple_analog_switch simple_analog_switch_0 1 0 -14 0 1 -858
+port "DVSS" 9 3105 -1078 3305 -878 m3
+port "DVDD" 7 2539 -1067 2739 -867 m3
+port "VP2" 4 4678 -274 4878 -74 m2
+port "VIN" 10 4245 712 4441 904 m3
+port "VP1" 5 4676 1704 4876 1904 m2
+port "AVSS" 8 1938 -1037 2138 -891 m3
+port "AVDD" 6 1375 -1043 1575 -843 m3
+port "HOLDB" 3 1823 622 2023 745 m1
+port "HOLD" 2 1821 824 2021 944 m1
+node "DVSS" 1 1597.4 3105 -1078 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2876800 15184 0 0 0 0 0 0
+node "DVDD" 0 463.742 2539 -1067 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 975896 5700 0 0 0 0 0 0
+node "m3_1864_n2876#" 0 248.861 1864 -2876 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 296908 2288 0 0 0 0 0 0
+node "m3_2464_n194#" 1 808.058 2464 -194 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1803736 9860 0 0 0 0 0 0
+node "VP2" 0 133.639 4678 -274 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 40000 800 0 0 0 0 0 0 0 0
+node "VIN" 2 1165.44 4245 712 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 44892 1210 796544 8520 0 0 0 0 0 0
+node "VP1" 0 126.819 4676 1704 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 40000 800 0 0 0 0 0 0 0 0
+node "m2_4245_1738#" 0 37.4473 4245 1738 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 20181 704 0 0 0 0 0 0 0 0
+node "AVSS" 2 1805.94 1938 -1037 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 192400 2562 192400 2562 2398348 12848 0 0 0 0 0 0
+node "AVDD" 2 3330.89 1375 -1043 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 236712 2780 236712 2780 2866396 15200 0 0 0 0 0 0
+node "HOLDB" 20 1261.83 1823 622 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 199782 9592 83104 4144 0 0 0 0 0 0 0 0
+node "HOLD" 21 1017.77 1821 824 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 210934 10134 84874 4212 0 0 0 0 0 0 0 0
+node "w_633_n1477#" 5128 6695.56 633 -1477 nw 0 0 0 0 2231853 8228 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_3017_n525#" 7937 0 3017 -525 pw 1553472 5204 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_3017_1213#" 7937 0 3017 1213 pw 1553472 5204 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_634_2450#" 7100 4854.89 634 2450 nw 0 0 0 0 1618296 7886 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dw_673_603#" 44986 5245.56 673 603 dnw 0 0 1706473 9256 853056 9270 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "SUB" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "DVSS" "w_634_2450#" 110.28
+cap "w_634_2450#" "VIN" 31.6846
+cap "DVSS" "AVDD" 2.10369
+cap "w_3017_1213#" "HOLDB" 1.16687
+cap "DVSS" "AVSS" 26.0604
+cap "DVDD" "AVDD" 36.0771
+cap "VP1" "m2_4245_1738#" 22.8005
+cap "DVDD" "AVSS" 358.77
+cap "DVSS" "HOLDB" 7.5319
+cap "w_3017_1213#" "HOLD" 14.6694
+cap "DVDD" "HOLDB" 2.54352
+cap "w_3017_1213#" "m2_4245_1738#" 56.3021
+cap "w_3017_n525#" "AVDD" 0.914177
+cap "AVDD" "dw_673_603#" 39.1339
+cap "AVSS" "w_3017_n525#" 7.67624
+cap "AVSS" "dw_673_603#" 30.3798
+cap "w_3017_1213#" "m3_2464_n194#" 6.7106
+cap "w_3017_1213#" "VP2" 0.116919
+cap "DVSS" "HOLD" 75.6974
+cap "VIN" "HOLD" 0.9833
+cap "DVSS" "m2_4245_1738#" 1.09318
+cap "HOLDB" "w_3017_n525#" 1.17753
+cap "HOLDB" "dw_673_603#" 137.607
+cap "DVSS" "m3_2464_n194#" 1188.2
+cap "m2_4245_1738#" "VIN" 159.639
+cap "w_3017_1213#" "VP1" 18.7501
+cap "VP2" "DVSS" 0.647529
+cap "m3_2464_n194#" "VIN" 0.390957
+cap "DVDD" "m3_2464_n194#" 98.8322
+cap "VP2" "VIN" 14.1754
+cap "m3_1864_n2876#" "AVDD" 195.234
+cap "m3_1864_n2876#" "AVSS" 58.557
+cap "AVDD" "w_633_n1477#" 165.078
+cap "w_3017_n525#" "HOLD" 6.77765
+cap "dw_673_603#" "HOLD" 232.092
+cap "AVSS" "w_633_n1477#" 187.303
+cap "VP1" "DVSS" 0.143429
+cap "VP1" "VIN" 11.5093
+cap "m2_4245_1738#" "w_3017_n525#" 0.147732
+cap "m2_4245_1738#" "dw_673_603#" 0.251545
+cap "w_3017_n525#" "m3_2464_n194#" 4.31706
+cap "m3_2464_n194#" "dw_673_603#" 21.482
+cap "VP2" "dw_673_603#" 2.39997
+cap "VP2" "w_3017_n525#" 32.3842
+cap "HOLDB" "w_633_n1477#" 2.32283
+cap "w_3017_1213#" "DVSS" 214.831
+cap "w_634_2450#" "AVDD" 122.93
+cap "w_634_2450#" "AVSS" 80.793
+cap "w_3017_1213#" "VIN" 223.531
+cap "VP1" "w_3017_n525#" 0.127699
+cap "VP1" "dw_673_603#" 2.34698
+cap "w_633_n1477#" "HOLD" 0.0836596
+cap "AVSS" "AVDD" 1678.37
+cap "HOLDB" "w_634_2450#" 81.2594
+cap "DVSS" "VIN" 351.071
+cap "DVSS" "DVDD" 641.858
+cap "HOLDB" "AVDD" 400.775
+cap "HOLDB" "AVSS" 197.354
+cap "w_634_2450#" "HOLD" 356.837
+cap "DVSS" "w_3017_n525#" 214.831
+cap "DVSS" "dw_673_603#" 44.4157
+cap "AVDD" "HOLD" 260.212
+cap "AVSS" "HOLD" 257.199
+cap "w_634_2450#" "m3_2464_n194#" 76.0446
+cap "dw_673_603#" "VIN" 51.8943
+cap "w_3017_n525#" "VIN" 238.893
+cap "DVDD" "w_3017_n525#" 0.817131
+cap "m3_2464_n194#" "AVDD" 9.68409
+cap "AVSS" "m3_2464_n194#" 1210.01
+cap "HOLDB" "HOLD" 2976.09
+cap "HOLDB" "m3_2464_n194#" 145.578
+cap "DVSS" "w_633_n1477#" 156.26
+cap "m3_1864_n2876#" "DVDD" 192.61
+cap "w_633_n1477#" "VIN" 28.9793
+cap "DVDD" "w_633_n1477#" 120.225
+cap "m3_2464_n194#" "HOLD" 157.833
+cap "w_3017_1213#" "AVDD" 0.91851
+cap "w_3017_1213#" "AVSS" 6.50884
+cap "m2_4245_1738#" "m3_2464_n194#" 0.249486
+cap "simple_analog_switch_0/XM12/a_n187_n200#" "simple_analog_switch_0/vdd" 0.170975
+cap "DVDD" "simple_analog_switch_0/vdd" 0.00232526
+cap "simple_analog_switch_1/vss" "simple_analog_switch_0/XM12/a_n187_n200#" 0.150156
+cap "simple_analog_switch_1/vss" "simple_analog_switch_0/vdd" 311.828
+cap "simple_analog_switch_0/XM14/a_n187_n200#" "simple_analog_switch_0/vdd" 300.923
+cap "simple_analog_switch_1/vss" "simple_analog_switch_0/XM14/a_n187_n200#" 93.971
+cap "simple_analog_switch_0/on" "simple_analog_switch_0/vdd" 10.7447
+cap "simple_analog_switch_1/vss" "simple_analog_switch_0/on" -1.82425
+cap "m3_1864_n2876#" "simple_analog_switch_0/vdd" 0.111204
+cap "simple_analog_switch_0/off" "simple_analog_switch_0/vdd" 212.807
+cap "simple_analog_switch_1/vss" "simple_analog_switch_0/off" 80.633
+cap "DVSS" "simple_analog_switch_0/in" 1.47448
+cap "simple_analog_switch_1/vss" "simple_analog_switch_0/on" -3.77587
+cap "simple_analog_switch_1/vss" "simple_analog_switch_0/off" 188.747
+cap "simple_analog_switch_0/out" "simple_analog_switch_0/vdd" -0.101832
+cap "simple_analog_switch_0/in" "DVDD" 0.401404
+cap "m3_2464_n194#" "simple_analog_switch_0/out" 222.875
+cap "DVSS" "simple_analog_switch_0/vdd" 65.0946
+cap "m3_1864_n2876#" "simple_analog_switch_0/vdd" 0.288307
+cap "simple_analog_switch_1/vss" "simple_analog_switch_0/in" 1.04592
+cap "simple_analog_switch_0/in" "simple_analog_switch_0/off" 0.00534751
+cap "simple_analog_switch_0/vdd" "DVDD" 91.9842
+cap "simple_analog_switch_0/out" "DVSS" 201.848
+cap "simple_analog_switch_0/off" "simple_analog_switch_0/vdd" 42.3585
+cap "simple_analog_switch_1/vss" "simple_analog_switch_0/vdd" 265.853
+cap "simple_analog_switch_0/on" "simple_analog_switch_0/vdd" 3.79735
+cap "m3_2464_n194#" "simple_analog_switch_1/vss" -0.263995
+cap "m3_2464_n194#" "simple_analog_switch_0/off" 13.422
+cap "m3_2464_n194#" "simple_analog_switch_0/on" 6.24133
+cap "simple_analog_switch_0/out" "DVDD" 18.5835
+cap "simple_analog_switch_1/vss" "simple_analog_switch_0/out" 203.834
+cap "simple_analog_switch_1/vss" "DVSS" 63.4427
+cap "m3_2464_n194#" "simple_analog_switch_0/in" 1.14468
+cap "DVSS" "simple_analog_switch_0/off" 154.736
+cap "simple_analog_switch_0/on" "DVSS" 1.52339
+cap "simple_analog_switch_0/off" "DVDD" 74.9678
+cap "simple_analog_switch_1/vss" "DVDD" 122.906
+cap "m3_2464_n194#" "simple_analog_switch_0/vdd" 5.74788
+cap "simple_analog_switch_0/on" "DVDD" 8.46346
+cap "simple_analog_switch_0/off" "simple_analog_switch_0/vdd" 36.1118
+cap "DVSS" "simple_analog_switch_0/out" 110.349
+cap "simple_analog_switch_0/out" "simple_analog_switch_0/w_3031_333#" -30.4095
+cap "simple_analog_switch_0/in" "simple_analog_switch_0/out" 202.311
+cap "simple_analog_switch_0/off" "DVSS" 57.4634
+cap "simple_analog_switch_0/off" "simple_analog_switch_0/w_3031_333#" -1.13687e-13
+cap "simple_analog_switch_0/vdd" "DVSS" 47.9007
+cap "simple_analog_switch_0/off" "simple_analog_switch_0/in" 103.27
+cap "simple_analog_switch_0/vdd" "simple_analog_switch_0/in" 105.902
+cap "simple_analog_switch_0/vdd" "simple_analog_switch_0/w_3031_333#" 54.9793
+cap "m3_2464_n194#" "simple_analog_switch_0/out" 0.0405358
+cap "DVSS" "simple_analog_switch_0/w_3031_333#" 15.764
+cap "simple_analog_switch_0/in" "DVSS" 1.00327
+cap "simple_analog_switch_0/in" "simple_analog_switch_0/w_3031_333#" 33.1761
+cap "simple_analog_switch_0/on" "simple_analog_switch_0/vdd" 3.81924
+cap "simple_analog_switch_0/on" "DVSS" 2.37367
+cap "simple_analog_switch_0/on" "simple_analog_switch_0/in" 2.49684
+cap "simple_analog_switch_0/off" "simple_analog_switch_0/out" 0.168367
+cap "simple_analog_switch_0/vdd" "simple_analog_switch_0/out" -4.31836
+cap "dw_673_603#" "simple_analog_switch_0/out" 48.7439
+cap "simple_analog_switch_1/on" "simple_analog_switch_1/vdd" 672.305
+cap "simple_analog_switch_1/vss" "simple_analog_switch_0/XM14/a_n187_n200#" 7.6368
+cap "simple_analog_switch_0/XM12/a_n187_n200#" "simple_analog_switch_1/vss" 97.9249
+cap "DVSS" "simple_analog_switch_1/vdd" -0.61702
+cap "simple_analog_switch_1/on" "simple_analog_switch_1/off" 5.73383
+cap "simple_analog_switch_1/on" "simple_analog_switch_1/vss" 49.0293
+cap "simple_analog_switch_1/off" "simple_analog_switch_1/vdd" 236.648
+cap "simple_analog_switch_1/vss" "simple_analog_switch_1/vdd" 282.839
+cap "simple_analog_switch_0/XM14/a_n187_n200#" "m3_2464_n194#" 0.0248409
+cap "simple_analog_switch_1/off" "simple_analog_switch_1/vss" 257.585
+cap "simple_analog_switch_1/on" "m3_2464_n194#" 0.0742204
+cap "simple_analog_switch_1/vdd" "m3_2464_n194#" -1.35648
+cap "simple_analog_switch_0/XM12/a_n187_n200#" "simple_analog_switch_1/vdd" 308.926
+cap "simple_analog_switch_0/XM14/a_n187_n200#" "simple_analog_switch_1/vdd" 26.2818
+cap "DVSS" "simple_analog_switch_0/XM14/a_n187_n200#" 0.0073847
+cap "simple_analog_switch_1/out" "simple_analog_switch_1/vss" 209.535
+cap "DVSS" "simple_analog_switch_0/out" 0.0387359
+cap "simple_analog_switch_1/on" "m3_2464_n194#" 233.951
+cap "simple_analog_switch_1/on" "DVDD" -2.53188
+cap "simple_analog_switch_1/out" "m3_2464_n194#" 319.592
+cap "simple_analog_switch_1/vss" "simple_analog_switch_1/vdd" 364.848
+cap "simple_analog_switch_1/out" "DVDD" 0.0551665
+cap "m3_2464_n194#" "simple_analog_switch_1/vdd" 279.63
+cap "simple_analog_switch_1/off" "simple_analog_switch_0/out" 0.0746214
+cap "DVDD" "simple_analog_switch_1/vdd" 0.0659459
+cap "simple_analog_switch_1/on" "DVSS" 141.892
+cap "DVSS" "simple_analog_switch_1/out" 215.804
+cap "m3_2464_n194#" "simple_analog_switch_1/vss" 109.626
+cap "DVSS" "simple_analog_switch_1/vdd" 102.117
+cap "simple_analog_switch_1/on" "simple_analog_switch_1/off" 11.0236
+cap "simple_analog_switch_1/out" "simple_analog_switch_1/off" 0.860513
+cap "DVSS" "simple_analog_switch_1/vss" 109.068
+cap "simple_analog_switch_1/off" "simple_analog_switch_1/vdd" 136.583
+cap "simple_analog_switch_0/out" "simple_analog_switch_1/vdd" -7.10543e-14
+cap "simple_analog_switch_1/off" "simple_analog_switch_1/vss" 179.055
+cap "simple_analog_switch_1/on" "simple_analog_switch_1/out" 0.0315223
+cap "simple_analog_switch_0/out" "simple_analog_switch_1/vss" 10.2374
+cap "simple_analog_switch_1/off" "m3_2464_n194#" -19.5094
+cap "simple_analog_switch_0/out" "m3_2464_n194#" 0.25299
+cap "simple_analog_switch_1/on" "simple_analog_switch_1/vdd" 378.674
+cap "simple_analog_switch_1/out" "simple_analog_switch_1/vdd" 0.0774895
+cap "simple_analog_switch_1/on" "simple_analog_switch_1/vss" 112.294
+cap "DVSS" "simple_analog_switch_1/off" 54.5559
+cap "simple_analog_switch_1/off" "simple_analog_switch_0/on" 23.2997
+cap "simple_analog_switch_0/w_3031_333#" "simple_analog_switch_0/off" 0.541678
+cap "simple_analog_switch_1/out" "simple_analog_switch_0/on" 93.786
+cap "simple_analog_switch_1/vdd" "simple_analog_switch_0/out" 8.89773
+cap "simple_analog_switch_1/vdd" "simple_analog_switch_1/out" 207.967
+cap "simple_analog_switch_0/off" "DVSS" 4.71362
+cap "simple_analog_switch_0/w_3031_333#" "simple_analog_switch_0/out" -1.50041
+cap "simple_analog_switch_0/w_3031_333#" "simple_analog_switch_1/out" 65.3602
+cap "m3_2464_n194#" "simple_analog_switch_0/out" 0.0810715
+cap "DVSS" "simple_analog_switch_0/out" 1.86092
+cap "simple_analog_switch_1/out" "m3_2464_n194#" -0.170377
+cap "simple_analog_switch_1/vdd" "simple_analog_switch_1/in" 0.189467
+cap "simple_analog_switch_1/out" "DVSS" 122.324
+cap "simple_analog_switch_1/vdd" "simple_analog_switch_0/on" 45.356
+cap "simple_analog_switch_0/w_3031_333#" "simple_analog_switch_1/in" 0.0532512
+cap "simple_analog_switch_0/off" "simple_analog_switch_1/off" 0.94082
+cap "simple_analog_switch_0/w_3031_333#" "simple_analog_switch_0/on" 6.65553
+cap "simple_analog_switch_0/off" "simple_analog_switch_1/out" 14.3673
+cap "m3_2464_n194#" "simple_analog_switch_0/on" 0.0257312
+cap "simple_analog_switch_1/vdd" "simple_analog_switch_0/w_3031_333#" 145.272
+cap "DVSS" "simple_analog_switch_0/on" 57.992
+cap "simple_analog_switch_1/out" "simple_analog_switch_1/off" 0.158353
+cap "simple_analog_switch_1/out" "simple_analog_switch_0/out" 17.1841
+cap "simple_analog_switch_1/vdd" "DVSS" 89.6896
+cap "simple_analog_switch_0/w_3031_333#" "DVSS" 59.6378
+cap "simple_analog_switch_1/vdd" "simple_analog_switch_0/off" 2.40645
+cap "simple_analog_switch_1/on" "simple_analog_switch_0/on" 1.39983
+cap "simple_analog_switch_0/out" "dw_673_603#" 23.3663
+cap "simple_analog_switch_1/on" "simple_analog_switch_1/vss" 39.1755
+cap "simple_analog_switch_1/XM14/a_n187_n200#" "simple_analog_switch_1/on" 3.8873
+cap "simple_analog_switch_1/XM14/a_n187_n200#" "simple_analog_switch_1/vss" 101.584
+cap "simple_analog_switch_1/XM12/a_n187_n200#" "simple_analog_switch_1/vss" 98.075
+cap "m3_2464_n194#" "simple_analog_switch_1/vdd" -1.36139
+cap "simple_analog_switch_1/vdd" "simple_analog_switch_1/off" 441.422
+cap "simple_analog_switch_1/vdd" "DVSS" -0.624769
+cap "simple_analog_switch_1/on" "m3_2464_n194#" 0.0742204
+cap "simple_analog_switch_1/on" "simple_analog_switch_1/off" 33.7067
+cap "simple_analog_switch_1/XM14/a_n187_n200#" "m3_2464_n194#" 0.0248409
+cap "simple_analog_switch_1/off" "simple_analog_switch_1/vss" 70.5062
+cap "simple_analog_switch_1/XM14/a_n187_n200#" "simple_analog_switch_1/off" 76.8547
+cap "simple_analog_switch_1/XM14/a_n187_n200#" "DVSS" 0.0073847
+cap "simple_analog_switch_1/XM12/a_n187_n200#" "simple_analog_switch_1/off" 62.1338
+cap "simple_analog_switch_1/vdd" "simple_analog_switch_1/vss" 65.1737
+cap "simple_analog_switch_1/XM14/a_n187_n200#" "simple_analog_switch_1/vdd" 309.215
+cap "simple_analog_switch_1/on" "simple_analog_switch_1/vdd" 682.519
+cap "simple_analog_switch_1/XM12/a_n187_n200#" "simple_analog_switch_1/vdd" 292.183
+cap "simple_analog_switch_1/off" "simple_analog_switch_0/XM12/a_n287_n297#" 1.72028
+cap "m3_2464_n194#" "simple_analog_switch_1/in" 324.716
+cap "simple_analog_switch_1/on" "simple_analog_switch_1/out" 0.0315223
+cap "DVSS" "simple_analog_switch_1/off" 210.497
+cap "DVSS" "simple_analog_switch_1/on" 143.856
+cap "simple_analog_switch_1/vss" "simple_analog_switch_1/off" 148.244
+cap "DVSS" "simple_analog_switch_1/out" 195.169
+cap "simple_analog_switch_1/vss" "simple_analog_switch_1/on" 101.672
+cap "simple_analog_switch_1/vss" "simple_analog_switch_1/out" 207.074
+cap "simple_analog_switch_1/off" "m3_2464_n194#" 162.366
+cap "simple_analog_switch_1/on" "m3_2464_n194#" 256.272
+cap "simple_analog_switch_1/out" "m3_2464_n194#" 290.797
+cap "simple_analog_switch_1/vss" "DVSS" 10.647
+cap "simple_analog_switch_1/vss" "m3_2464_n194#" -4.03539
+cap "w_3017_n525#" "simple_analog_switch_1/off" 1.89285
+cap "simple_analog_switch_1/vdd" "simple_analog_switch_1/in" 0.0612864
+cap "simple_analog_switch_1/off" "simple_analog_switch_0/XM12/a_n287_n297#" 1.07692
+cap "simple_analog_switch_1/on" "simple_analog_switch_1/vdd" 349.052
+cap "simple_analog_switch_1/off" "simple_analog_switch_1/vdd" 38.3011
+cap "DVSS" "simple_analog_switch_1/vdd" 58.9771
+cap "simple_analog_switch_1/vss" "simple_analog_switch_1/vdd" 176.46
+cap "simple_analog_switch_1/vdd" "m3_2464_n194#" 226.151
+cap "simple_analog_switch_1/off" "simple_analog_switch_1/in" 0.252444
+cap "DVSS" "simple_analog_switch_1/in" 217.278
+cap "simple_analog_switch_1/vss" "simple_analog_switch_1/in" 210.547
+cap "simple_analog_switch_1/off" "simple_analog_switch_0/XM5/a_n50_n288#" 0.468158
+cap "simple_analog_switch_1/off" "simple_analog_switch_1/on" 16.2901
+cap "simple_analog_switch_1/off" "simple_analog_switch_1/out" 0.872887
+cap "simple_analog_switch_1/w_3031_333#" "simple_analog_switch_1/vdd" 48.817
+cap "simple_analog_switch_1/w_3031_333#" "simple_analog_switch_1/out" -42.9221
+cap "simple_analog_switch_1/off" "DVSS" 61.71
+cap "simple_analog_switch_1/off" "simple_analog_switch_1/vdd" 42.1063
+cap "simple_analog_switch_1/w_3031_333#" "simple_analog_switch_1/in" -74.487
+cap "simple_analog_switch_1/off" "simple_analog_switch_1/out" 118.75
+cap "w_3017_n525#" "simple_analog_switch_1/w_3031_333#" 0.54933
+cap "DVSS" "simple_analog_switch_1/vdd" 44.9935
+cap "simple_analog_switch_1/off" "simple_analog_switch_1/on" 2.84217e-14
+cap "simple_analog_switch_1/out" "m3_2464_n194#" -0.0731221
+cap "simple_analog_switch_1/on" "m3_2464_n194#" 0.0257312
+cap "simple_analog_switch_1/out" "DVSS" 111.969
+cap "simple_analog_switch_1/on" "DVSS" 60.8204
+cap "simple_analog_switch_1/off" "simple_analog_switch_1/in" 0.347244
+cap "w_3017_n525#" "simple_analog_switch_1/off" 5.77132
+cap "simple_analog_switch_1/in" "m3_2464_n194#" -0.223636
+cap "simple_analog_switch_1/out" "simple_analog_switch_1/vdd" 124.866
+cap "simple_analog_switch_1/in" "DVSS" 122.986
+cap "simple_analog_switch_1/on" "simple_analog_switch_1/vdd" 37.3517
+cap "simple_analog_switch_0/on" "simple_analog_switch_1/off" 23.3372
+cap "simple_analog_switch_1/on" "simple_analog_switch_1/out" 95.4639
+cap "simple_analog_switch_1/in" "simple_analog_switch_1/vdd" 4.10848
+cap "simple_analog_switch_1/off" "simple_analog_switch_0/XM3/a_n50_n288#" 0.688468
+cap "simple_analog_switch_1/in" "simple_analog_switch_1/out" 54.8031
+cap "w_3017_n525#" "simple_analog_switch_1/out" 0.0116744
+cap "w_3017_n525#" "simple_analog_switch_1/on" 0.868476
+cap "simple_analog_switch_1/w_3031_333#" "DVSS" -13.0116
+cap "w_3017_n525#" "simple_analog_switch_1/in" -0.275431
+cap "simple_analog_switch_0/XM5/a_n50_n288#" "simple_analog_switch_1/off" 0.22031
+cap "simple_analog_switch_0/on" "simple_analog_switch_1/on" 1.44748
+cap "dw_673_603#" "simple_analog_switch_1/in" 71.1378
+cap "simple_analog_switch_1/vss" "simple_analog_switch_1/vdd" 7.10543e-15
+merge "simple_analog_switch_1/in" "m2_4245_1738#" -135.207 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -26581 -1168 0 0 0 0 0 0 0 0
+merge "m2_4245_1738#" "VP1"
+merge "simple_analog_switch_1/out" "simple_analog_switch_1/XM3/a_50_n200#" -501.458 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -44892 -1210 0 0 0 0 0 0 0 0
+merge "simple_analog_switch_1/XM3/a_50_n200#" "simple_analog_switch_0/in"
+merge "simple_analog_switch_0/in" "VIN"
+merge "simple_analog_switch_1/off" "simple_analog_switch_0/off" -1321.8 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2981 -304 0 0 0 0 0 0 0 0 0 0
+merge "simple_analog_switch_0/off" "HOLD"
+merge "simple_analog_switch_0/vdd" "w_634_2450#" -10019.5 0 0 -437773 -20254 -847764 -35468 0 0 0 0 0 0 -240648 -6504 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -433320 -3388 -115778 -2170 0 0 0 0 0 0 0 0 0 0
+merge "w_634_2450#" "AVDD"
+merge "AVDD" "w_633_n1477#"
+merge "w_633_n1477#" "simple_analog_switch_1/vdd"
+merge "simple_analog_switch_1/vdd" "dw_673_603#"
+merge "simple_analog_switch_1/w_3031_333#" "simple_analog_switch_1/vss" -2315.09 -3106944 -10408 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -116400 -2182 0 0 0 0 0 0 0 0 0 0
+merge "simple_analog_switch_1/vss" "w_3017_1213#"
+merge "w_3017_1213#" "simple_analog_switch_0/w_3031_333#"
+merge "simple_analog_switch_0/w_3031_333#" "simple_analog_switch_0/vss"
+merge "simple_analog_switch_0/vss" "AVSS"
+merge "AVSS" "w_3017_n525#"
+merge "simple_analog_switch_1/on" "simple_analog_switch_0/on" -1572.94 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1300 -300 0 0 0 0 0 0 0 0 0 0
+merge "simple_analog_switch_0/on" "HOLDB"
+merge "simple_analog_switch_0/out" "VP2" -104.116 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6000 -460 0 0 0 0 0 0 0 0

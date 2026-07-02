@@ -1,0 +1,16 @@
+** sch_path: /tools/home/mitch/ci2511/slot-22/ci-Nov-25-tc-3/xschem/res_div.sch
+.subckt res_div vsub vdda vssa vref
+*.PININFO vsub:B vdda:B vssa:B vref:O
+XR1[5] vssa res[0] vsub sky130_fd_pr__res_high_po_1p41 L=60.12 mult=1 m=1
+XR1[4] res[0] res[1] vsub sky130_fd_pr__res_high_po_1p41 L=60.12 mult=1 m=1
+XR1[3] res[1] res[2] vsub sky130_fd_pr__res_high_po_1p41 L=60.12 mult=1 m=1
+XR1[2] res[2] res[3] vsub sky130_fd_pr__res_high_po_1p41 L=60.12 mult=1 m=1
+XR1[1] res[3] res[4] vsub sky130_fd_pr__res_high_po_1p41 L=60.12 mult=1 m=1
+XR1[0] res[4] vref vsub sky130_fd_pr__res_high_po_1p41 L=60.12 mult=1 m=1
+XR2[5] vref res[5] vsub sky130_fd_pr__res_high_po_1p41 L=60.12 mult=1 m=1
+XR2[4] res[5] res[6] vsub sky130_fd_pr__res_high_po_1p41 L=60.12 mult=1 m=1
+XR2[3] res[6] res[7] vsub sky130_fd_pr__res_high_po_1p41 L=60.12 mult=1 m=1
+XR2[2] res[7] res[8] vsub sky130_fd_pr__res_high_po_1p41 L=60.12 mult=1 m=1
+XR2[1] res[8] res[9] vsub sky130_fd_pr__res_high_po_1p41 L=60.12 mult=1 m=1
+XR2[0] res[9] vdda vsub sky130_fd_pr__res_high_po_1p41 L=60.12 mult=1 m=1
+.ends

@@ -1,0 +1,56 @@
+timestamp 1611405103
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+parameters sky130_fd_pr__nfet_g5v0d10v5 l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters sky130_fd_pr__nfet_20v0 l=l w=w a1=as a2=ad p1=ps p2=pd
+parameters sky130_fd_pr__nfet_g5v0d16v0 l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters sky130_fd_pr__pfet_g5v0d10v5 l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters sky130_fd_pr__pfet_20v0 l=l w=w a1=as a2=ad p1=ps p2=pd
+parameters sky130_fd_pr__pfet_g5v0d16v0 l=l w=w a1=as p1=ps a2=ad p2=pd
+port "VGND" 2 0 51 480 125 m1
+port "Y" 8 415 612 449 646 li
+port "Y" 8 415 538 449 572 li
+port "Y" 8 415 464 449 498 li
+port "Y" 8 415 390 449 424 li
+port "Y" 8 415 316 449 350 li
+port "VPWR" 4 0 689 480 763 m1
+port "B" 7 319 390 353 424 li
+port "A" 6 223 390 257 424 li
+port "A" 6 127 390 161 424 li
+port "A" 6 31 390 65 424 li
+port "VPB" 5 0 791 480 814 m1
+port "VNB" 3 0 0 480 23 m1
+node "VGND" 976 530.31 0 51 m1 0 0 0 0 0 0 0 0 0 0 0 0 17100 828 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 56480 1344 35520 1108 0 0 0 0 0 0 0 0 0 0
+node "Y" 1515 136.518 415 316 li 0 0 0 0 0 0 0 0 0 0 0 0 8400 412 17100 714 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 41618 1734 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_251_443#" 1364 0 251 443 mvpdif 0 0 0 0 0 0 0 0 0 0 0 0 0 0 12600 684 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "VPWR" 1021 76.5543 0 689 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 17100 714 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 97194 1250 35520 1108 0 0 0 0 0 0 0 0 0 0
+node "B" 345 253.146 319 390 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 68800 1576 0 0 4554 270 0 0 0 0 0 0 0 0 0 0 0 0
+node "A" 379 281.948 31 390 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 70676 1604 0 0 16422 614 0 0 0 0 0 0 0 0 0 0 0 0
+node "VPB" 2909 1158.97 0 791 m1 0 0 0 0 318240 2264 0 0 0 0 0 0 16320 1028 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16320 1028 22080 1052 0 0 0 0 0 0 0 0 0 0
+substrate "VNB" 0 0 0 0 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16320 1028 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16320 1028 22080 1052 0 0 0 0 0 0 0 0 0 0
+cap "VPB" "B" 76.5558
+cap "VPB" "A" 85.5142
+cap "VPB" "VGND" 4.82982
+cap "VPWR" "Y" 130.117
+cap "a_251_443#" "Y" 0.429634
+cap "VPWR" "a_251_443#" 17.1882
+cap "A" "Y" 31.3754
+cap "Y" "B" 127.305
+cap "VPWR" "B" 98.9444
+cap "VPWR" "A" 182.414
+cap "a_251_443#" "A" 0.15527
+cap "A" "B" 114.352
+cap "VGND" "Y" 200.434
+cap "VPWR" "VGND" 44.6145
+cap "VGND" "a_251_443#" 0.149383
+cap "VPB" "Y" 45.7988
+cap "VPB" "VPWR" 453.789
+cap "VGND" "B" 46.4437
+cap "VGND" "A" 101.57
+device msubckt sky130_fd_pr__nfet_g5v0d10v5 293 107 294 108 l=100 w=150 "VNB" "B" 200 0 "Y" 150 4200,206 "VGND" 150 8550,414
+device msubckt sky130_fd_pr__nfet_g5v0d10v5 137 107 138 108 l=100 w=150 "VNB" "A" 200 0 "VGND" 150 8550,414 "Y" 150 4200,206
+device msubckt sky130_fd_pr__pfet_g5v0d10v5 293 443 294 444 l=100 w=300 "VPB" "B" 200 0 "a_251_443#" 300 6300,342 "Y" 300 17100,714
+device msubckt sky130_fd_pr__pfet_g5v0d10v5 151 443 152 444 l=100 w=300 "VPB" "A" 200 0 "VPWR" 300 17100,714 "a_251_443#" 300 6300,342

@@ -21,8 +21,10 @@
     // Assume default net type to be wire because GL netlists don't have the wire definitions
     `default_nettype wire
     `include "gl/user_project_wrapper.v"
-    `include "gl/user_proj_example.v"
 `else
     `include "user_project_wrapper.v"
-    `include "user_proj_example.v"
+    `include "../../ip/ADC_TOP/rtl/adc_analog_stubs.v"
+    `include "../../ip/ADC_TOP/rtl/adc_sim_stubs.v"
+    `include "../../ip/ADC_TOP/rtl/ADC_TOP.pnl.v"
+    `include "../../ip/ADC_TOP/rtl/sky130_ef_ip__adc3v_12bit.v"
 `endif

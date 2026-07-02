@@ -1,0 +1,48 @@
+* NGSPICE file created from res_div.ext - technology: sky130A
+
+.subckt res_poly a_n141_n6432# a_n141_5996# SUB
+X0 a_n141_5996# a_n141_n6432# SUB sky130_fd_pr__res_high_po_1p41 l=60.12
+C0 a_n141_n6432# SUB 0.83855f
+C1 a_n141_5996# SUB 0.83855f
+.ends
+
+.subckt res_div vsub vdda vref vssa
+Xres_poly_0[0] m1_383_117# vdda vsub res_poly
+Xres_poly_0[1] m1_383_117# m1_713_12708# vsub res_poly
+Xres_poly_0[2] m1_1043_117# m1_713_12708# vsub res_poly
+Xres_poly_0[3] m1_1043_117# m1_1373_12708# vsub res_poly
+Xres_poly_0[4] m1_1703_117# m1_1373_12708# vsub res_poly
+Xres_poly_0[5] m1_1703_117# vref vsub res_poly
+Xres_poly_0[6] m1_2363_117# vref vsub res_poly
+Xres_poly_0[7] m1_2363_117# m1_2693_12708# vsub res_poly
+Xres_poly_0[8] m1_3023_117# m1_2693_12708# vsub res_poly
+Xres_poly_0[9] m1_3023_117# m1_3353_12708# vsub res_poly
+Xres_poly_0[10] m1_3683_117# m1_3353_12708# vsub res_poly
+Xres_poly_0[11] m1_3683_117# vssa vsub res_poly
+C0 vref m1_3353_12708# 0.00249f
+C1 vref vdda 0.01348f
+C2 m1_1373_12708# vref 0.02753f
+C3 m1_2693_12708# vssa 0.00307f
+C4 vref m1_713_12708# 0.00223f
+C5 vref vssa 0.01387f
+C6 m1_1373_12708# vdda 0.00307f
+C7 vref m1_2693_12708# 0.03355f
+C8 m1_713_12708# vdda 0.06307f
+C9 m1_1373_12708# m1_713_12708# 0.01124f
+C10 m1_3353_12708# vssa 0.06307f
+C11 m1_3353_12708# m1_2693_12708# 0.01124f
+C12 vssa vsub 1.33868f
+C13 vdda vsub 1.3338f
+C14 m1_3683_117# vsub 1.7509f
+C15 m1_3353_12708# vsub 1.74705f
+C16 m1_3023_117# vsub 1.68724f
+C17 m1_2693_12708# vsub 1.75029f
+C18 m1_2363_117# vsub 1.6913f
+C19 vref vsub 1.94482f
+C20 m1_1703_117# vsub 1.68725f
+C21 m1_1373_12708# vsub 1.75029f
+C22 m1_1043_117# vsub 1.68724f
+C23 m1_713_12708# vsub 1.74705f
+C24 m1_383_117# vsub 1.75601f
+.ends
+

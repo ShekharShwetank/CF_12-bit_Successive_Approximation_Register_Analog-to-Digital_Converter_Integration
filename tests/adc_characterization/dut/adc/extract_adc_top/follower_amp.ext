@@ -1,0 +1,2421 @@
+timestamp 1611405103
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use amp_via_2cut amp_via_2cut_361 0 1 10993 1 0 -14434
+use amp_via_2cut amp_via_2cut_327 0 1 10326 1 0 -12868
+use amp_via_2cut amp_via_2cut_344 0 1 10799 1 0 -13711
+use amp_via_2cut amp_via_2cut_329 0 1 10481 1 0 -12777
+use amp_via_2cut amp_via_2cut_357 0 1 11623 1 0 -13638
+use sky130_fd_pr__pfet_g5v0d10v5_KLWMS5 XM6 1 0 3483 0 1 3332
+use sky130_fd_pr__nfet_g5v0d10v5_XJGQ2Y XM7 1 0 3567 0 1 2481
+use sky130_fd_pr__nfet_05v0_nvt_BH6ZTK XM9 1 0 2899 0 1 2481
+use amp_via_2cut amp_via_2cut_343 0 1 10289 1 0 -13710
+use sky130_fd_pr__nfet_g5v0d10v5_H7BQ24 XM22 1 0 3409 0 1 1684
+use amp_via_2cut amp_via_2cut_351 0 1 10860 1 0 -14584
+use amp_via_2cut amp_via_2cut_330 0 1 10165 1 0 -12777
+use amp_via_2cut amp_via_2cut_369 0 1 10564 1 0 -14433
+use amp_via_2cut amp_via_2cut_333 0 1 11539 1 0 -12869
+use amp_via_2cut amp_via_2cut_334 0 1 11226 1 0 -12868
+use amp_via_2cut amp_via_2cut_40 0 1 10900 -1 0 20224
+use amp_via_2cut amp_via_2cut_335 0 1 10639 1 0 -12869
+use sky130_fd_pr__nfet_g5v0d10v5_UNEQFS XM24 1 0 2742 0 1 1685
+use amp_via_2cut amp_via_2cut_41 0 1 10742 -1 0 20312
+use amp_via_2cut amp_via_2cut_4 0 1 10584 -1 0 20224
+use amp_via_2cut amp_via_2cut_362 0 1 11152 1 0 -14508
+use amp_via_2cut amp_via_2cut_363 0 1 11309 1 0 -14434
+use amp_via_2cut amp_via_2cut_337 0 1 11065 1 0 -12777
+use amp_via_2cut amp_via_2cut_364 0 1 11467 1 0 -14508
+use amp_via_2cut amp_via_2cut_365 0 1 11625 1 0 -14434
+use amp_via_2cut amp_via_2cut_5 0 1 10426 -1 0 20312
+use amp_via_2cut amp_via_2cut_12 0 1 10268 -1 0 20224
+use amp_via_2cut amp_via_2cut_359 1 0 -13383 0 -1 -6391
+use amp_via_2cut amp_via_2cut_15 0 1 11690 -1 0 20917
+use amp_via_2cut amp_via_2cut_14 0 1 11532 -1 0 20829
+use amp_via_2cut amp_via_2cut_20 0 1 11374 -1 0 20917
+use amp_via_2cut amp_via_2cut_38 0 1 11216 -1 0 20224
+use amp_via_2cut amp_via_2cut_39 0 1 11058 -1 0 20312
+use amp_via_2cut amp_via_2cut_16 0 1 10900 -1 0 20829
+use amp_via_2cut amp_via_2cut_17 0 1 10742 -1 0 20917
+use amp_via_2cut amp_via_2cut_34 0 1 10584 -1 0 20829
+use amp_via_2cut amp_via_2cut_31 0 1 10426 -1 0 20917
+use amp_via_2cut amp_via_2cut_32 0 1 10268 -1 0 20829
+use amp_via_2cut amp_via_2cut_35 0 1 11690 -1 0 20312
+use amp_via_2cut amp_via_2cut_36 0 1 11532 -1 0 20224
+use amp_via_2cut amp_via_2cut_37 0 1 11374 -1 0 20312
+use amp_via_2cut amp_via_2cut_336 0 1 11381 1 0 -12777
+use amp_via_2cut amp_via_2cut_18 0 1 11216 -1 0 20829
+use amp_via_2cut amp_via_2cut_19 0 1 11058 -1 0 20917
+use amp_via_2cut amp_via_2cut_331 0 1 10798 1 0 -12777
+use amp_via_2cut amp_via_2cut_342 0 1 11037 1 0 -13637
+use amp_via_2cut amp_via_2cut_358 0 1 11468 1 0 -13707
+use amp_via_2cut amp_via_2cut_355 0 1 11307 1 0 -13638
+use amp_via_2cut amp_via_2cut_338 0 1 11698 1 0 -12777
+use amp_via_2cut amp_via_2cut_324 0 1 10554 1 0 -13634
+use amp_via_2cut amp_via_2cut_25 0 1 9478 -1 0 20917
+use amp_via_2cut amp_via_2cut_8 0 1 9636 -1 0 20224
+use sky130_fd_pr__pfet_g5v0d10v5_KLJMY6 XM25 1 0 862 0 1 3332
+use amp_via_2cut amp_via_2cut_28 0 1 9794 -1 0 20917
+use amp_via_2cut amp_via_2cut_30 0 1 9636 -1 0 20829
+use sky130_fd_pr__nfet_g5v0d10v5_FJGQFC XM1 1 0 1801 0 1 2481
+use sky130_fd_pr__nfet_g5v0d10v5_CNP982 XM13 1 0 1891 0 1 1687
+use sky130_fd_pr__diode_pw2nd_05v5_FT76RJ XXD2 1 0 771 0 1 1812
+use sky130_fd_pr__diode_pw2nd_05v5_FT76RJ XXD1 1 0 771 0 1 1552
+use sky130_fd_pr__nfet_g5v0d10v5_UNEQFS sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0 1 0 1411 0 1 1690
+use sky130_fd_pr__nfet_g5v0d10v5_UNEQFS XM29 1 0 1292 0 1 2481
+use amp_via_2cut amp_via_2cut_26 0 1 9162 -1 0 20917
+use sky130_fd_pr__nfet_g5v0d10v5_UNEQFS XM30 1 0 862 0 1 2481
+use amp_via_2cut amp_via_2cut_368 0 -1 -7295 -1 0 18941
+use amp_via_2cut amp_via_2cut_323 0 -1 -7377 -1 0 18761
+use amp_via_2cut amp_via_2cut_366 0 1 9703 1 0 -14507
+use amp_via_2cut amp_via_2cut_24 0 1 8999 1 0 -12777
+use amp_via_2cut amp_via_2cut_316 0 1 8842 1 0 -12869
+use amp_via_2cut amp_via_2cut_317 0 1 8683 1 0 -12777
+use amp_via_2cut amp_via_2cut_321 0 1 9266 1 0 -12777
+use amp_via_2cut amp_via_2cut_332 0 1 9424 1 0 -12868
+use amp_via_2cut amp_via_2cut_322 0 1 9899 1 0 -12777
+use amp_via_2cut amp_via_2cut_320 0 1 9582 1 0 -12777
+use amp_via_2cut amp_via_2cut_339 0 1 9272 1 0 -13636
+use amp_via_2cut amp_via_2cut_346 0 1 9861 1 0 -14433
+use amp_via_2cut amp_via_2cut_319 0 1 9112 1 0 -13712
+use amp_via_2cut amp_via_2cut_325 0 1 8842 1 0 -13638
+use amp_via_2cut amp_via_2cut_326 0 1 8683 1 0 -13711
+use amp_via_2cut amp_via_2cut_340 0 1 9410 1 0 -14515
+use amp_via_2cut amp_via_2cut_354 0 1 9702 1 0 -13711
+use amp_via_2cut amp_via_2cut_345 0 1 9541 1 0 -13636
+use amp_via_2cut amp_via_2cut_341 0 1 9862 1 0 -13636
+use amp_via_2cut amp_via_2cut_318 0 1 9737 1 0 -12869
+use amp_via_2cut amp_via_2cut_27 0 1 9320 -1 0 20829
+use amp_via_2cut amp_via_2cut_328 1 0 -15262 0 -1 -4823
+use amp_via_2cut amp_via_2cut_367 1 0 -15426 0 -1 -6632
+use amp_via_2cut amp_via_2cut_350 1 0 -15591 0 -1 -6473
+use amp_via_2cut amp_via_2cut_360 1 0 -14703 0 -1 -6633
+use amp_via_2cut amp_via_2cut_2 0 1 9004 -1 0 20829
+use amp_via_2cut amp_via_2cut_3 0 1 8846 -1 0 20917
+use amp_via_2cut amp_via_2cut_0 0 1 8530 -1 0 20917
+use amp_via_2cut amp_via_2cut_1 0 1 8688 -1 0 20829
+use amp_via_2cut amp_via_2cut_11 0 1 9794 -1 0 20312
+use amp_via_2cut amp_via_2cut_9 0 1 9478 -1 0 20312
+use amp_via_2cut amp_via_2cut_6 0 1 9320 -1 0 20224
+use amp_via_2cut amp_via_2cut_7 0 1 9162 -1 0 20312
+use amp_via_2cut amp_via_2cut_21 0 1 9004 -1 0 20224
+use amp_via_2cut amp_via_2cut_315 0 1 8688 -1 0 20224
+use amp_via_2cut amp_via_2cut_22 0 1 8846 -1 0 20312
+use amp_via_2cut amp_via_2cut_23 0 1 8530 -1 0 20312
+use amp_via_2cut amp_via_2cut_10 0 1 9952 -1 0 20224
+use amp_via_2cut amp_via_2cut_29 0 1 9952 -1 0 20829
+use amp_via_2cut amp_via_2cut_111 0 1 9952 -1 0 22573
+use amp_via_2cut amp_via_2cut_115 0 1 9794 -1 0 22661
+use amp_via_2cut amp_via_2cut_158 0 1 9478 -1 0 23097
+use amp_via_2cut amp_via_2cut_53 0 1 9636 -1 0 21265
+use amp_via_2cut amp_via_2cut_129 0 1 9636 -1 0 23009
+use amp_via_2cut amp_via_2cut_128 0 1 9320 -1 0 23009
+use amp_via_2cut amp_via_2cut_55 0 1 9320 -1 0 21265
+use amp_via_2cut amp_via_2cut_152 0 1 9952 -1 0 23445
+use amp_via_2cut amp_via_2cut_114 0 1 9478 -1 0 22661
+use amp_via_2cut amp_via_2cut_51 0 1 9952 -1 0 21265
+use amp_via_2cut amp_via_2cut_50 0 1 9794 -1 0 21353
+use amp_via_2cut amp_via_2cut_75 0 1 9952 -1 0 22137
+use amp_via_2cut amp_via_2cut_77 0 1 9636 -1 0 22137
+use amp_via_2cut amp_via_2cut_91 0 1 9478 -1 0 21789
+use amp_via_2cut amp_via_2cut_74 0 1 9794 -1 0 22225
+use amp_via_2cut amp_via_2cut_140 0 1 9794 -1 0 23533
+use amp_via_2cut amp_via_2cut_157 0 1 9794 -1 0 23097
+use amp_via_2cut amp_via_2cut_178 0 1 9952 -1 0 23881
+use amp_via_2cut amp_via_2cut_176 0 1 9636 -1 0 23881
+use amp_via_2cut amp_via_2cut_173 0 1 9320 -1 0 23881
+use amp_via_2cut amp_via_2cut_79 0 1 9320 -1 0 22137
+use amp_via_2cut amp_via_2cut_141 0 1 9478 -1 0 23533
+use amp_via_2cut amp_via_2cut_92 0 1 9952 -1 0 21701
+use amp_via_2cut amp_via_2cut_93 0 1 9794 -1 0 21789
+use amp_via_2cut amp_via_2cut_90 0 1 9636 -1 0 21701
+use amp_via_2cut amp_via_2cut_110 0 1 9636 -1 0 22573
+use amp_via_2cut amp_via_2cut_153 0 1 9636 -1 0 23445
+use amp_via_2cut amp_via_2cut_154 0 1 9320 -1 0 23445
+use amp_via_2cut amp_via_2cut_130 0 1 9952 -1 0 23009
+use amp_via_2cut amp_via_2cut_76 0 1 9478 -1 0 22225
+use amp_via_2cut amp_via_2cut_52 0 1 9478 -1 0 21353
+use amp_via_2cut amp_via_2cut_88 0 1 9320 -1 0 21701
+use amp_via_2cut amp_via_2cut_109 0 1 9320 -1 0 22573
+use amp_via_2cut amp_via_2cut_86 0 1 9004 -1 0 21701
+use amp_via_2cut amp_via_2cut_44 0 1 8530 -1 0 21353
+use amp_via_2cut amp_via_2cut_84 0 1 8688 -1 0 21701
+use amp_via_2cut amp_via_2cut_87 0 1 8846 -1 0 21789
+use amp_via_2cut amp_via_2cut_85 0 1 8530 -1 0 21789
+use amp_via_2cut amp_via_2cut_81 0 1 9004 -1 0 22573
+use amp_via_2cut amp_via_2cut_113 0 1 9162 -1 0 22661
+use amp_via_2cut amp_via_2cut_43 0 1 9004 -1 0 21265
+use amp_via_2cut amp_via_2cut_127 0 1 9004 -1 0 23009
+use amp_via_2cut amp_via_2cut_170 0 1 8530 -1 0 23533
+use amp_via_2cut amp_via_2cut_78 0 1 9162 -1 0 22225
+use amp_via_2cut amp_via_2cut_126 0 1 8688 -1 0 23009
+use amp_via_2cut amp_via_2cut_54 0 1 9162 -1 0 21353
+use amp_via_2cut amp_via_2cut_89 0 1 9162 -1 0 21789
+use amp_via_2cut amp_via_2cut_150 0 1 8530 -1 0 23097
+use amp_via_2cut amp_via_2cut_80 0 1 8846 -1 0 22661
+use amp_via_2cut amp_via_2cut_83 0 1 8688 -1 0 22573
+use amp_via_2cut amp_via_2cut_148 0 1 8688 -1 0 23881
+use amp_via_2cut amp_via_2cut_168 0 1 8846 -1 0 23533
+use amp_via_2cut amp_via_2cut_108 0 1 8688 -1 0 22137
+use amp_via_2cut amp_via_2cut_159 0 1 9162 -1 0 23097
+use amp_via_2cut amp_via_2cut_149 0 1 8846 -1 0 23097
+use amp_via_2cut amp_via_2cut_142 0 1 9162 -1 0 23533
+use amp_via_2cut amp_via_2cut_169 0 1 9004 -1 0 23445
+use amp_via_2cut amp_via_2cut_105 0 1 8846 -1 0 22225
+use amp_via_2cut amp_via_2cut_147 0 1 9004 -1 0 23881
+use amp_via_2cut amp_via_2cut_171 0 1 8688 -1 0 23445
+use amp_via_2cut amp_via_2cut_42 0 1 8846 -1 0 21353
+use amp_via_2cut amp_via_2cut_82 0 1 8530 -1 0 22661
+use amp_via_2cut amp_via_2cut_45 0 1 8688 -1 0 21265
+use amp_via_2cut amp_via_2cut_107 0 1 8530 -1 0 22225
+use amp_via_2cut amp_via_2cut_106 0 1 9004 -1 0 22137
+use amp_via_2cut amp_via_2cut_305 0 1 9162 -1 0 26149
+use amp_via_2cut amp_via_2cut_256 0 1 9162 -1 0 25713
+use amp_via_2cut amp_via_2cut_210 0 1 8846 -1 0 25713
+use amp_via_2cut amp_via_2cut_213 0 1 8688 -1 0 25625
+use amp_via_2cut amp_via_2cut_212 0 1 8530 -1 0 25713
+use amp_via_2cut amp_via_2cut_232 0 1 9004 -1 0 24753
+use amp_via_2cut amp_via_2cut_242 0 1 9162 -1 0 24841
+use amp_via_2cut amp_via_2cut_231 0 1 8846 -1 0 24841
+use amp_via_2cut amp_via_2cut_234 0 1 8688 -1 0 24753
+use amp_via_2cut amp_via_2cut_233 0 1 8530 -1 0 24841
+use amp_via_2cut amp_via_2cut_274 0 1 9004 -1 0 26497
+use amp_via_2cut amp_via_2cut_284 0 1 9162 -1 0 26585
+use amp_via_2cut amp_via_2cut_273 0 1 8846 -1 0 26585
+use amp_via_2cut amp_via_2cut_276 0 1 8688 -1 0 26497
+use amp_via_2cut amp_via_2cut_275 0 1 8530 -1 0 26585
+use amp_via_2cut amp_via_2cut_253 0 1 9004 -1 0 25189
+use amp_via_2cut amp_via_2cut_211 0 1 9004 -1 0 25625
+use amp_via_2cut amp_via_2cut_294 0 1 8846 -1 0 26149
+use amp_via_2cut amp_via_2cut_296 0 1 8530 -1 0 26149
+use amp_via_2cut amp_via_2cut_252 0 1 8846 -1 0 25277
+use amp_via_2cut amp_via_2cut_189 0 1 9004 -1 0 24317
+use amp_via_2cut amp_via_2cut_254 0 1 8530 -1 0 25277
+use amp_via_2cut amp_via_2cut_193 0 1 9162 -1 0 24405
+use amp_via_2cut amp_via_2cut_255 0 1 8688 -1 0 25189
+use amp_via_2cut amp_via_2cut_295 0 1 9004 -1 0 26061
+use amp_via_2cut amp_via_2cut_297 0 1 8688 -1 0 26061
+use amp_via_2cut amp_via_2cut_221 0 1 9162 -1 0 25277
+use amp_via_2cut amp_via_2cut_190 0 1 8688 -1 0 24317
+use amp_via_2cut amp_via_2cut_192 0 1 8846 -1 0 24405
+use amp_via_2cut amp_via_2cut_191 0 1 8530 -1 0 24405
+use amp_via_2cut amp_via_2cut_260 0 1 9794 -1 0 25713
+use amp_via_2cut amp_via_2cut_306 0 1 9320 -1 0 26061
+use amp_via_2cut amp_via_2cut_302 0 1 9952 -1 0 26061
+use amp_via_2cut amp_via_2cut_303 0 1 9478 -1 0 26149
+use amp_via_2cut amp_via_2cut_197 0 1 9636 -1 0 24317
+use amp_via_2cut amp_via_2cut_194 0 1 9320 -1 0 24317
+use amp_via_2cut amp_via_2cut_280 0 1 9794 -1 0 26585
+use amp_via_2cut amp_via_2cut_239 0 1 9952 -1 0 24753
+use amp_via_2cut amp_via_2cut_222 0 1 9320 -1 0 25189
+use amp_via_2cut amp_via_2cut_243 0 1 9320 -1 0 24753
+use amp_via_2cut amp_via_2cut_261 0 1 9952 -1 0 25625
+use amp_via_2cut amp_via_2cut_282 0 1 9478 -1 0 26585
+use amp_via_2cut amp_via_2cut_283 0 1 9636 -1 0 26497
+use amp_via_2cut amp_via_2cut_285 0 1 9320 -1 0 26497
+use amp_via_2cut amp_via_2cut_301 0 1 9794 -1 0 26149
+use amp_via_2cut amp_via_2cut_304 0 1 9636 -1 0 26061
+use amp_via_2cut amp_via_2cut_281 0 1 9952 -1 0 26497
+use amp_via_2cut amp_via_2cut_258 0 1 9478 -1 0 25713
+use amp_via_2cut amp_via_2cut_259 0 1 9636 -1 0 25625
+use amp_via_2cut amp_via_2cut_257 0 1 9320 -1 0 25625
+use amp_via_2cut amp_via_2cut_217 0 1 9794 -1 0 25277
+use amp_via_2cut amp_via_2cut_218 0 1 9952 -1 0 25189
+use amp_via_2cut amp_via_2cut_219 0 1 9478 -1 0 25277
+use amp_via_2cut amp_via_2cut_220 0 1 9636 -1 0 25189
+use amp_via_2cut amp_via_2cut_241 0 1 9636 -1 0 24753
+use amp_via_2cut amp_via_2cut_238 0 1 9794 -1 0 24841
+use amp_via_2cut amp_via_2cut_240 0 1 9478 -1 0 24841
+use amp_via_2cut amp_via_2cut_195 0 1 9794 -1 0 24405
+use amp_via_2cut amp_via_2cut_199 0 1 9952 -1 0 24317
+use amp_via_2cut amp_via_2cut_196 0 1 9478 -1 0 24405
+use amp_via_2cut amp_via_2cut_137 0 1 8530 -1 0 23969
+use amp_via_2cut amp_via_2cut_136 0 1 8846 -1 0 23969
+use amp_via_2cut amp_via_2cut_172 0 1 9162 -1 0 23969
+use amp_via_2cut amp_via_2cut_175 0 1 9478 -1 0 23969
+use amp_via_2cut amp_via_2cut_174 0 1 9794 -1 0 23969
+use amp_via_2cut amp_via_2cut_59 0 1 11216 -1 0 21265
+use amp_via_2cut amp_via_2cut_118 0 1 11690 -1 0 22225
+use amp_via_2cut amp_via_2cut_119 0 1 11532 -1 0 22137
+use amp_via_2cut amp_via_2cut_135 0 1 11532 -1 0 23009
+use amp_via_2cut amp_via_2cut_65 0 1 11374 -1 0 22661
+use amp_via_2cut amp_via_2cut_120 0 1 11374 -1 0 22225
+use amp_via_2cut amp_via_2cut_122 0 1 11058 -1 0 22225
+use amp_via_2cut amp_via_2cut_166 0 1 11058 -1 0 23097
+use amp_via_2cut amp_via_2cut_100 0 1 11058 -1 0 21789
+use amp_via_2cut amp_via_2cut_60 0 1 11058 -1 0 21353
+use amp_via_2cut amp_via_2cut_161 0 1 11216 -1 0 23881
+use amp_via_2cut amp_via_2cut_57 0 1 11532 -1 0 21265
+use amp_via_2cut amp_via_2cut_63 0 1 11690 -1 0 22661
+use amp_via_2cut amp_via_2cut_64 0 1 11532 -1 0 22573
+use amp_via_2cut amp_via_2cut_134 0 1 11216 -1 0 23009
+use amp_via_2cut amp_via_2cut_104 0 1 11690 -1 0 21789
+use amp_via_2cut amp_via_2cut_58 0 1 11374 -1 0 21353
+use amp_via_2cut amp_via_2cut_67 0 1 11058 -1 0 22661
+use amp_via_2cut amp_via_2cut_182 0 1 11532 -1 0 23445
+use amp_via_2cut amp_via_2cut_183 0 1 11374 -1 0 23533
+use amp_via_2cut amp_via_2cut_66 0 1 11216 -1 0 22573
+use amp_via_2cut amp_via_2cut_160 0 1 11532 -1 0 23881
+use amp_via_2cut amp_via_2cut_101 0 1 11216 -1 0 21701
+use amp_via_2cut amp_via_2cut_103 0 1 11532 -1 0 21701
+use amp_via_2cut amp_via_2cut_184 0 1 11216 -1 0 23445
+use amp_via_2cut amp_via_2cut_181 0 1 11690 -1 0 23533
+use amp_via_2cut amp_via_2cut_121 0 1 11216 -1 0 22137
+use amp_via_2cut amp_via_2cut_164 0 1 11690 -1 0 23097
+use amp_via_2cut amp_via_2cut_165 0 1 11374 -1 0 23097
+use amp_via_2cut amp_via_2cut_56 0 1 11690 -1 0 21353
+use amp_via_2cut amp_via_2cut_102 0 1 11374 -1 0 21789
+use amp_via_2cut amp_via_2cut_185 0 1 11058 -1 0 23533
+use amp_via_2cut amp_via_2cut_131 0 1 10268 -1 0 23009
+use amp_via_2cut amp_via_2cut_132 0 1 10584 -1 0 23009
+use amp_via_2cut amp_via_2cut_133 0 1 10900 -1 0 23009
+use amp_via_2cut amp_via_2cut_69 0 1 10742 -1 0 22661
+use amp_via_2cut amp_via_2cut_116 0 1 10426 -1 0 22661
+use amp_via_2cut amp_via_2cut_125 0 1 10584 -1 0 22137
+use amp_via_2cut amp_via_2cut_186 0 1 10900 -1 0 23445
+use amp_via_2cut amp_via_2cut_99 0 1 10900 -1 0 21701
+use amp_via_2cut amp_via_2cut_97 0 1 10584 -1 0 21701
+use amp_via_2cut amp_via_2cut_98 0 1 10742 -1 0 21789
+use amp_via_2cut amp_via_2cut_96 0 1 10426 -1 0 21789
+use amp_via_2cut amp_via_2cut_72 0 1 10268 -1 0 22137
+use amp_via_2cut amp_via_2cut_163 0 1 10584 -1 0 23881
+use amp_via_2cut amp_via_2cut_180 0 1 10268 -1 0 23881
+use amp_via_2cut amp_via_2cut_188 0 1 10584 -1 0 23445
+use amp_via_2cut amp_via_2cut_138 0 1 10426 -1 0 23533
+use amp_via_2cut amp_via_2cut_61 0 1 10900 -1 0 21265
+use amp_via_2cut amp_via_2cut_151 0 1 10268 -1 0 23445
+use amp_via_2cut amp_via_2cut_167 0 1 10742 -1 0 23097
+use amp_via_2cut amp_via_2cut_95 0 1 10268 -1 0 21701
+use amp_via_2cut amp_via_2cut_155 0 1 10426 -1 0 23097
+use amp_via_2cut amp_via_2cut_46 0 1 10584 -1 0 21265
+use amp_via_2cut amp_via_2cut_162 0 1 10900 -1 0 23881
+use amp_via_2cut amp_via_2cut_48 0 1 10268 -1 0 21265
+use amp_via_2cut amp_via_2cut_123 0 1 10900 -1 0 22137
+use amp_via_2cut amp_via_2cut_47 0 1 10426 -1 0 21353
+use amp_via_2cut amp_via_2cut_187 0 1 10742 -1 0 23533
+use amp_via_2cut amp_via_2cut_71 0 1 10426 -1 0 22225
+use amp_via_2cut amp_via_2cut_124 0 1 10742 -1 0 22225
+use amp_via_2cut amp_via_2cut_62 0 1 10742 -1 0 21353
+use amp_via_2cut amp_via_2cut_112 0 1 10268 -1 0 22573
+use amp_via_2cut amp_via_2cut_68 0 1 10900 -1 0 22573
+use amp_via_2cut amp_via_2cut_70 0 1 10584 -1 0 22573
+use amp_via_2cut amp_via_2cut_312 0 1 10900 -1 0 26061
+use amp_via_2cut amp_via_2cut_292 0 1 10742 -1 0 26585
+use amp_via_2cut amp_via_2cut_272 0 1 10584 -1 0 25189
+use amp_via_2cut amp_via_2cut_215 0 1 10268 -1 0 25189
+use amp_via_2cut amp_via_2cut_200 0 1 10426 -1 0 24405
+use amp_via_2cut amp_via_2cut_251 0 1 10584 -1 0 24753
+use amp_via_2cut amp_via_2cut_314 0 1 10584 -1 0 26061
+use amp_via_2cut amp_via_2cut_299 0 1 10268 -1 0 26061
+use amp_via_2cut amp_via_2cut_291 0 1 10900 -1 0 26497
+use amp_via_2cut amp_via_2cut_313 0 1 10742 -1 0 26149
+use amp_via_2cut amp_via_2cut_236 0 1 10268 -1 0 24753
+use amp_via_2cut amp_via_2cut_205 0 1 10900 -1 0 24317
+use amp_via_2cut amp_via_2cut_235 0 1 10426 -1 0 24841
+use amp_via_2cut amp_via_2cut_202 0 1 10742 -1 0 24405
+use amp_via_2cut amp_via_2cut_293 0 1 10584 -1 0 26497
+use amp_via_2cut amp_via_2cut_277 0 1 10426 -1 0 26585
+use amp_via_2cut amp_via_2cut_278 0 1 10268 -1 0 26497
+use amp_via_2cut amp_via_2cut_270 0 1 10900 -1 0 25189
+use amp_via_2cut amp_via_2cut_250 0 1 10742 -1 0 24841
+use amp_via_2cut amp_via_2cut_249 0 1 10900 -1 0 24753
+use amp_via_2cut amp_via_2cut_203 0 1 10584 -1 0 24317
+use amp_via_2cut amp_via_2cut_298 0 1 10426 -1 0 26149
+use amp_via_2cut amp_via_2cut_214 0 1 10426 -1 0 25277
+use amp_via_2cut amp_via_2cut_201 0 1 10268 -1 0 24317
+use amp_via_2cut amp_via_2cut_228 0 1 10900 -1 0 25625
+use amp_via_2cut amp_via_2cut_229 0 1 10742 -1 0 25713
+use amp_via_2cut amp_via_2cut_230 0 1 10584 -1 0 25625
+use amp_via_2cut amp_via_2cut_262 0 1 10426 -1 0 25713
+use amp_via_2cut amp_via_2cut_271 0 1 10742 -1 0 25277
+use amp_via_2cut amp_via_2cut_263 0 1 10268 -1 0 25625
+use amp_via_2cut amp_via_2cut_208 0 1 11690 -1 0 24405
+use amp_via_2cut amp_via_2cut_209 0 1 11532 -1 0 24317
+use amp_via_2cut amp_via_2cut_206 0 1 11374 -1 0 24405
+use amp_via_2cut amp_via_2cut_207 0 1 11216 -1 0 24317
+use amp_via_2cut amp_via_2cut_204 0 1 11058 -1 0 24405
+use amp_via_2cut amp_via_2cut_225 0 1 11374 -1 0 25713
+use amp_via_2cut amp_via_2cut_288 0 1 11374 -1 0 26585
+use amp_via_2cut amp_via_2cut_286 0 1 11690 -1 0 26585
+use amp_via_2cut amp_via_2cut_287 0 1 11532 -1 0 26497
+use amp_via_2cut amp_via_2cut_289 0 1 11216 -1 0 26497
+use amp_via_2cut amp_via_2cut_290 0 1 11058 -1 0 26585
+use amp_via_2cut amp_via_2cut_307 0 1 11690 -1 0 26149
+use amp_via_2cut amp_via_2cut_309 0 1 11374 -1 0 26149
+use amp_via_2cut amp_via_2cut_246 0 1 11374 -1 0 24841
+use amp_via_2cut amp_via_2cut_227 0 1 11058 -1 0 25713
+use amp_via_2cut amp_via_2cut_265 0 1 11690 -1 0 25277
+use amp_via_2cut amp_via_2cut_266 0 1 11532 -1 0 25189
+use amp_via_2cut amp_via_2cut_267 0 1 11374 -1 0 25277
+use amp_via_2cut amp_via_2cut_268 0 1 11216 -1 0 25189
+use amp_via_2cut amp_via_2cut_269 0 1 11058 -1 0 25277
+use amp_via_2cut amp_via_2cut_244 0 1 11690 -1 0 24841
+use amp_via_2cut amp_via_2cut_245 0 1 11532 -1 0 24753
+use amp_via_2cut amp_via_2cut_247 0 1 11216 -1 0 24753
+use amp_via_2cut amp_via_2cut_226 0 1 11216 -1 0 25625
+use amp_via_2cut amp_via_2cut_311 0 1 11058 -1 0 26149
+use amp_via_2cut amp_via_2cut_308 0 1 11532 -1 0 26061
+use amp_via_2cut amp_via_2cut_310 0 1 11216 -1 0 26061
+use amp_via_2cut amp_via_2cut_224 0 1 11532 -1 0 25625
+use amp_via_2cut amp_via_2cut_248 0 1 11058 -1 0 24841
+use amp_via_2cut amp_via_2cut_223 0 1 11690 -1 0 25713
+use amp_via_2cut amp_via_2cut_143 0 1 11690 -1 0 23969
+use amp_via_2cut amp_via_2cut_145 0 1 11058 -1 0 23969
+use amp_via_2cut amp_via_2cut_146 0 1 10742 -1 0 23969
+use amp_via_2cut amp_via_2cut_179 0 1 10426 -1 0 23969
+use amp_via_2cut amp_via_2cut_144 0 1 11374 -1 0 23969
+use sky130_fd_pr__pfet_g5v0d10v5_Z8JNCQ XM20 1 0 2210 0 1 7551
+use sky130_fd_pr__pfet_g5v0d10v5_AQ2WAW XM12 1 0 2210 0 1 4113
+use sky130_fd_pr__pfet_g5v0d10v5_KLWMS5 XM27 1 0 1683 0 1 3332
+use sky130_fd_pr__pfet_g5v0d10v5_KLWMS5 XM5 1 0 2583 0 1 3332
+use sky130_fd_pr__nfet_g5v0d10v5_UNEQFS XM8 1 0 2310 0 1 2481
+use amp_via_2cut amp_via_2cut_356 0 1 10132 1 0 -13710
+use amp_via_2cut amp_via_2cut_352 1 0 -13970 0 -1 -4935
+use amp_via_2cut amp_via_2cut_353 1 0 -13967 0 -1 -5086
+use amp_via_2cut amp_via_2cut_279 0 1 10110 -1 0 26585
+use amp_via_2cut amp_via_2cut_300 0 1 10110 -1 0 26149
+use amp_via_2cut amp_via_2cut_264 0 1 10110 -1 0 25713
+use amp_via_2cut amp_via_2cut_216 0 1 10110 -1 0 25277
+use amp_via_2cut amp_via_2cut_237 0 1 10110 -1 0 24841
+use amp_via_2cut amp_via_2cut_198 0 1 10110 -1 0 24405
+use amp_via_2cut amp_via_2cut_139 0 1 10110 -1 0 23533
+use amp_via_2cut amp_via_2cut_156 0 1 10110 -1 0 23097
+use amp_via_2cut amp_via_2cut_73 0 1 10110 -1 0 22225
+use amp_via_2cut amp_via_2cut_94 0 1 10110 -1 0 21789
+use amp_via_2cut amp_via_2cut_49 0 1 10110 -1 0 21353
+use amp_via_2cut amp_via_2cut_33 0 1 10110 -1 0 20917
+use amp_via_2cut amp_via_2cut_13 0 1 10110 -1 0 20312
+use amp_via_2cut amp_via_2cut_117 0 1 10110 -1 0 22661
+use amp_via_2cut amp_via_2cut_177 0 1 10110 -1 0 23969
+use sky130_fd_pr__res_xhigh_po_0p35_F8HFBR XR1 0 1 2233 -1 0 58
+port "ena" 4 261 1247 461 1447 m2
+port "in" 6 257 2980 457 3180 m2
+port "out" 3 3906 4358 4106 4558 m2
+port "vss" 5 283 1975 483 2175 m2
+port "vdd" 2 276 10482 476 10682 m2
+port "vsub" 1 0 -1542 108 -1393 m1
+node "ena" 3 47.6695 261 1247 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 77944 2908 0 0 0 0 0 0 0 0
+node "nbias" 2 5.84146 1291 1510 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 193117 3644 0 0 0 0 0 0 0 0
+node "m2_2845_2323#" 2 1.59953 2845 2323 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 115098 2682 0 0 0 0 0 0 0 0
+node "m2_3105_2460#" 3 33.5608 3105 2460 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 91806 2914 0 0 0 0 0 0 0 0
+node "m2_1742_2323#" 1 0 1742 2323 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 59636 1450 0 0 0 0 0 0 0 0
+node "m2_2159_2828#" 0 0.575513 2159 2828 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6912 364 0 0 0 0 0 0 0 0
+node "m2_1930_2454#" 3 35.7524 1930 2454 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 110352 3476 0 0 0 0 0 0 0 0
+node "m2_1340_2458#" 3 45.537 1340 2458 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 85176 2830 0 0 0 0 0 0 0 0
+node "m2_526_2596#" 4 86.2404 526 2596 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 117633 3836 0 0 0 0 0 0 0 0
+node "in" 1 70.2972 257 2980 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 74350 2038 0 0 0 0 0 0 0 0
+node "vcomp" 2 153.253 573 3205 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 137844 3450 0 0 0 0 0 0 0 0
+node "m1_3383_n890#" 0 7.25004 3383 -890 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 101952 1336 0 0 0 0 0 0 0 0 0 0
+node "m1_3383_n558#" 0 7.25004 3383 -558 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 101952 1336 0 0 0 0 0 0 0 0 0 0
+node "m1_650_n724#" 0 7.25004 650 -724 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 101952 1336 0 0 0 0 0 0 0 0 0 0
+node "m1_3383_n226#" 0 7.25004 3383 -226 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 101952 1336 0 0 0 0 0 0 0 0 0 0
+node "m1_650_n392#" 0 7.25004 650 -392 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 101952 1336 0 0 0 0 0 0 0 0 0 0
+node "m1_3383_106#" 0 7.25004 3383 106 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 101952 1336 0 0 0 0 0 0 0 0 0 0
+node "m1_650_n60#" 0 7.25004 650 -60 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 101952 1336 0 0 0 0 0 0 0 0 0 0
+node "m1_3383_438#" 0 7.25004 3383 438 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 101952 1336 0 0 0 0 0 0 0 0 0 0
+node "m1_650_272#" 0 7.25004 650 272 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 101952 1336 0 0 0 0 0 0 0 0 0 0
+node "m1_3383_770#" 0 7.25004 3383 770 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 101952 1336 0 0 0 0 0 0 0 0 0 0
+node "m1_650_604#" 0 7.25004 650 604 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 101952 1336 0 0 0 0 0 0 0 0 0 0
+node "m1_3154_1409#" 15 5.80156 3154 1409 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 85286 4474 146312 6324 0 0 0 0 0 0 0 0
+node "m1_2725_1516#" 1 0 2725 1516 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9579 680 0 0 0 0 0 0 0 0 0 0
+node "m1_1865_1553#" 1 0 1865 1553 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6913 508 0 0 0 0 0 0 0 0 0 0
+node "m1_1780_1785#" 0 0 1780 1785 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8280 452 0 0 0 0 0 0 0 0 0 0
+node "m1_1397_1279#" 2 1.75107 1397 1279 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 17794 1210 0 0 0 0 0 0 0 0 0 0
+node "m1_651_936#" 2 7.21932 651 936 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 143192 3140 0 0 0 0 0 0 0 0 0 0
+node "m1_752_1281#" 1 3.9968e-15 752 1281 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 10296 644 0 0 0 0 0 0 0 0 0 0
+node "m1_2293_2165#" 12 2.42452 2293 2165 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 110576 6598 0 0 0 0 0 0 0 0 0 0
+node "m1_1846_2308#" 3 6.39488e-14 1846 2308 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 26015 1728 0 0 0 0 0 0 0 0 0 0
+node "m1_811_2614#" 4 5.87433 811 2614 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 46857 2536 0 0 0 0 0 0 0 0 0 0
+node "m1_3198_3148#" 7 212.157 3198 3148 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 67088 3898 0 0 0 0 0 0 0 0 0 0
+node "m1_2295_3148#" 7 210.954 2295 3148 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 65115 3784 0 0 0 0 0 0 0 0 0 0
+node "out" 60 5865.87 3906 4358 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 148184 8592 9835699 118938 0 0 0 0 0 0 0 0
+node "m1_866_3066#" 16 210.15 866 3066 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 125829 8180 0 0 0 0 0 0 0 0 0 0
+node "m1_587_1791#" 3 2.25494 587 1791 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 44440 2302 0 0 0 0 0 0 0 0 0 0
+node "m1_502_1401#" 3 0.5849 502 1401 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 57669 2548 0 0 0 0 0 0 0 0 0 0
+node "pbias" 19 216.383 591 3150 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 193537 10812 0 0 0 0 0 0 0 0 0 0
+node "m1_651_3930#" 45 1562.82 651 3930 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 471915 25076 136103 4112 0 0 0 0 0 0 0 0
+node "m1_505_3709#" 594 20727.4 505 3709 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7003664 363716 148478 4344 0 0 0 0 0 0 0 0
+node "vss" 2892 2932.06 283 1975 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3451109 55878 3000140 37164 3409249 29822 0 0 0 0 0 0 0 0
+node "w_435_n1106#" 4944 6.81303 435 -1106 pw 14531436 15274 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "vdd" 152898 193580 276 10482 m2 0 0 48893592 32414 10800822 64052 0 0 0 0 0 0 2402188 64924 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6665532 129138 6033436 122176 10656772 144228 0 0 0 0 0 0 0 0
+substrate "vsub" 0 0 0 -1542 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1160692 68276 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3483821 67742 3483821 67742 0 0 0 0 0 0 0 0 0 0
+cap "ena" "m1_752_1281#" 11.6999
+cap "m1_502_1401#" "w_435_n1106#" 90.9166
+cap "vdd" "m1_650_604#" 55.819
+cap "m1_502_1401#" "vss" 324.487
+cap "m1_1846_2308#" "pbias" 0.0750213
+cap "m1_1780_1785#" "m1_1865_1553#" 14.989
+cap "m1_2295_3148#" "m1_505_3709#" 199.276
+cap "m1_650_n60#" "w_435_n1106#" 142.038
+cap "nbias" "m1_1865_1553#" 47.0505
+cap "vss" "m1_650_n60#" 27.1035
+cap "vdd" "ena" 309.793
+cap "m1_1865_1553#" "m1_1397_1279#" 20.1478
+cap "w_435_n1106#" "m1_3154_1409#" 354.03
+cap "vss" "m1_3154_1409#" 2116.19
+cap "w_435_n1106#" "m1_651_936#" 195.554
+cap "m2_3105_2460#" "m1_2293_2165#" 4.34913
+cap "vss" "m1_651_936#" 1191.66
+cap "vdd" "m2_2159_2828#" 2.8592
+cap "m1_2293_2165#" "m2_1742_2323#" 20.595
+cap "nbias" "m1_1780_1785#" 2.58066
+cap "m1_1780_1785#" "m1_1397_1279#" 7.44279
+cap "m1_3383_n890#" "m1_3383_n558#" 130.192
+cap "m1_587_1791#" "ena" 0.266292
+cap "m1_502_1401#" "m2_526_2596#" 15.3459
+cap "nbias" "m1_1397_1279#" 61.4922
+cap "m1_502_1401#" "m1_752_1281#" 28.8696
+cap "m1_3383_438#" "w_435_n1106#" 142.686
+cap "vss" "m1_3383_438#" 82.5165
+cap "out" "m2_3105_2460#" 279.288
+cap "m1_1846_2308#" "m1_2293_2165#" 33.9307
+cap "m1_2295_3148#" "m1_651_3930#" 81.0071
+cap "m1_502_1401#" "vdd" 581.286
+cap "m1_3154_1409#" "m1_752_1281#" 35.4775
+cap "m1_1780_1785#" "m1_2725_1516#" 1.85289
+cap "m1_651_936#" "m1_752_1281#" 10.5633
+cap "out" "vcomp" 98.0585
+cap "vdd" "m1_650_n60#" 57.2127
+cap "nbias" "m1_2725_1516#" 48.6083
+cap "pbias" "m1_2293_2165#" 371.898
+cap "m1_1865_1553#" "w_435_n1106#" 49.4499
+cap "m1_866_3066#" "m2_1930_2454#" 112.258
+cap "m1_3383_n890#" "w_435_n1106#" 137.432
+cap "vdd" "m1_2295_3148#" 381.232
+cap "vss" "m1_1865_1553#" 66.2459
+cap "vss" "m1_3383_n890#" 342.475
+cap "vdd" "m1_3154_1409#" 0.764314
+cap "m1_502_1401#" "m1_587_1791#" 418.5
+cap "vdd" "m1_651_936#" 40.3052
+cap "m2_1340_2458#" "m1_866_3066#" 100.294
+cap "m1_3383_438#" "m1_3383_106#" 130.192
+cap "m1_1780_1785#" "w_435_n1106#" 35.1677
+cap "m1_505_3709#" "m2_1930_2454#" 226.168
+cap "vss" "m1_1780_1785#" 182.146
+cap "nbias" "w_435_n1106#" 112.384
+cap "m1_587_1791#" "m1_3154_1409#" 0.6529
+cap "m1_1397_1279#" "w_435_n1106#" 73.2766
+cap "w_435_n1106#" "m2_1930_2454#" 102.952
+cap "nbias" "vss" 879.777
+cap "out" "pbias" 0.576719
+cap "m1_587_1791#" "m1_651_936#" 0.948035
+cap "in" "m1_502_1401#" 0.578589
+cap "vss" "m1_1397_1279#" 216.278
+cap "vss" "m2_1930_2454#" 141.593
+cap "m2_1340_2458#" "m1_505_3709#" 288.986
+cap "m2_1340_2458#" "w_435_n1106#" 60.6408
+cap "m2_1340_2458#" "vss" 103.401
+cap "m1_3383_n558#" "w_435_n1106#" 142.686
+cap "m1_650_604#" "m1_650_272#" 130.192
+cap "m1_866_3066#" "m1_505_3709#" 204.119
+cap "vss" "m1_3383_n558#" 83.5323
+cap "m1_2725_1516#" "w_435_n1106#" 31.8868
+cap "m1_1846_2308#" "m2_2159_2828#" 3.22438
+cap "m1_866_3066#" "w_435_n1106#" 349.257
+cap "vss" "m1_2725_1516#" 174.096
+cap "m1_866_3066#" "vss" 335.493
+cap "nbias" "m1_752_1281#" 0.118234
+cap "m2_1930_2454#" "m1_651_3930#" 151.181
+cap "m2_1340_2458#" "m2_526_2596#" 213.692
+cap "w_435_n1106#" "m1_505_3709#" 59.1632
+cap "m1_866_3066#" "m2_2845_2323#" 28.2313
+cap "m1_650_n60#" "m1_650_n392#" 130.192
+cap "out" "m1_2293_2165#" 93.398
+cap "vss" "m1_505_3709#" 81.8116
+cap "vdd" "nbias" 1.09901
+cap "vdd" "m1_1397_1279#" 0.0128508
+cap "vdd" "m2_1930_2454#" 125.828
+cap "vss" "w_435_n1106#" 12338.8
+cap "m1_650_n724#" "w_435_n1106#" 143.59
+cap "m1_866_3066#" "m2_526_2596#" 203.353
+cap "vss" "m1_650_n724#" 45.6679
+cap "vdd" "m2_1340_2458#" 59.8834
+cap "m1_866_3066#" "m1_651_3930#" 71.8771
+cap "m2_2845_2323#" "w_435_n1106#" 125.096
+cap "vss" "m2_2845_2323#" 433.112
+cap "m1_650_272#" "m1_650_n60#" 130.192
+cap "vdd" "m1_866_3066#" 343.838
+cap "pbias" "m1_3154_1409#" 5.36905
+cap "m1_505_3709#" "m1_651_3930#" 105.301
+cap "m2_526_2596#" "w_435_n1106#" 92.9589
+cap "m1_3383_106#" "w_435_n1106#" 142.686
+cap "w_435_n1106#" "m1_752_1281#" 26.4089
+cap "vss" "m1_3383_106#" 77.624
+cap "w_435_n1106#" "m1_651_3930#" 80.6742
+cap "vss" "m2_526_2596#" 255.138
+cap "m1_3198_3148#" "vss" 0.0190209
+cap "vss" "m1_752_1281#" 155.98
+cap "vss" "m1_651_3930#" 101.274
+cap "m1_3383_438#" "m1_3383_770#" 130.192
+cap "vdd" "m1_505_3709#" 39963
+cap "vdd" "w_435_n1106#" 44447.2
+cap "vdd" "vss" 7413.94
+cap "m1_3198_3148#" "m2_2845_2323#" 0.427123
+cap "m2_2845_2323#" "m1_651_3930#" 85.6331
+cap "out" "m2_2159_2828#" 13.8475
+cap "vdd" "m1_650_n724#" 206.908
+cap "m2_1340_2458#" "m1_811_2614#" 68.9274
+cap "in" "m1_866_3066#" 13.3802
+cap "m2_1742_2323#" "m2_1930_2454#" 100.63
+cap "vdd" "m2_2845_2323#" 6.95975
+cap "m1_587_1791#" "w_435_n1106#" 54.72
+cap "m1_3198_3148#" "m1_651_3930#" 193.62
+cap "vss" "m1_587_1791#" 614.203
+cap "m1_2293_2165#" "m1_3154_1409#" 44.4841
+cap "m2_1340_2458#" "vcomp" 63.1897
+cap "m1_866_3066#" "m1_811_2614#" 87.3827
+cap "m1_866_3066#" "m2_3105_2460#" 0.172168
+cap "vdd" "m2_526_2596#" 91.6216
+cap "in" "w_435_n1106#" 25.1481
+cap "vdd" "m1_752_1281#" 15.3798
+cap "vdd" "m1_3198_3148#" 492.797
+cap "vdd" "m1_651_3930#" 4965.32
+cap "m1_1846_2308#" "m2_1930_2454#" 74.3637
+cap "m1_866_3066#" "m2_1742_2323#" 47.1837
+cap "in" "vss" 26.0059
+cap "m1_1780_1785#" "pbias" 1.75446
+cap "m1_866_3066#" "vcomp" 126.316
+cap "nbias" "pbias" 28.5467
+cap "m1_811_2614#" "m1_505_3709#" 1.71504
+cap "m1_2295_3148#" "out" 113.536
+cap "pbias" "m2_1930_2454#" 0.0721809
+cap "out" "m1_3154_1409#" 487.565
+cap "m1_587_1791#" "m2_526_2596#" 39.6033
+cap "m1_811_2614#" "w_435_n1106#" 221.502
+cap "vss" "m1_811_2614#" 293.326
+cap "m2_3105_2460#" "w_435_n1106#" 65.3826
+cap "m1_587_1791#" "m1_752_1281#" 5.78102
+cap "m2_1340_2458#" "pbias" 0.777463
+cap "m1_502_1401#" "ena" 8.71927
+cap "m2_1742_2323#" "m1_505_3709#" 52.1532
+cap "vss" "m2_3105_2460#" 72.5795
+cap "m1_505_3709#" "vcomp" 66.0779
+cap "m1_866_3066#" "m1_1846_2308#" 274.738
+cap "w_435_n1106#" "m2_1742_2323#" 67.6853
+cap "w_435_n1106#" "vcomp" 3.93671
+cap "vss" "m2_1742_2323#" 306.334
+cap "m1_650_604#" "m1_651_936#" 129.89
+cap "vss" "vcomp" 0.762087
+cap "vdd" "m1_587_1791#" 25.4896
+cap "in" "m2_526_2596#" 76.8871
+cap "pbias" "m1_2725_1516#" 84.832
+cap "ena" "m1_3154_1409#" 285.453
+cap "m1_866_3066#" "pbias" 153.94
+cap "w_435_n1106#" "m1_650_n392#" 142.038
+cap "m2_3105_2460#" "m2_2845_2323#" 200.893
+cap "vss" "m1_650_n392#" 27.5479
+cap "ena" "m1_651_936#" 136.974
+cap "m1_650_n724#" "m1_650_n392#" 130.192
+cap "m1_1846_2308#" "m1_505_3709#" 56.4756
+cap "m1_3383_770#" "w_435_n1106#" 141.733
+cap "m1_1846_2308#" "w_435_n1106#" 108.599
+cap "m2_526_2596#" "m1_811_2614#" 117.361
+cap "in" "vdd" 426.272
+cap "vss" "m1_3383_770#" 277.064
+cap "vss" "m1_1846_2308#" 179.345
+cap "nbias" "m1_2293_2165#" 12.8623
+cap "m1_3198_3148#" "m2_3105_2460#" 109.319
+cap "pbias" "m1_505_3709#" 0.250935
+cap "m1_2293_2165#" "m2_1930_2454#" 14.1924
+cap "m2_3105_2460#" "m1_651_3930#" 239.71
+cap "pbias" "w_435_n1106#" 257.711
+cap "m2_526_2596#" "vcomp" 183.186
+cap "vss" "pbias" 3196.26
+cap "vdd" "m1_811_2614#" 6.27318
+cap "m1_650_272#" "w_435_n1106#" 142.038
+cap "vss" "m1_650_272#" 29.4684
+cap "in" "m1_587_1791#" 3.94955
+cap "vdd" "m2_3105_2460#" 159.612
+cap "m1_502_1401#" "m1_3154_1409#" 13.241
+cap "vdd" "vcomp" 543.298
+cap "nbias" "out" 40.942
+cap "m1_866_3066#" "m1_2293_2165#" 70.9805
+cap "out" "m2_1930_2454#" 103.684
+cap "vdd" "m1_650_n392#" 60.3035
+cap "m1_651_936#" "m1_3154_1409#" 52.6852
+cap "m2_1340_2458#" "out" 160.332
+cap "m2_526_2596#" "pbias" 57.2776
+cap "m1_587_1791#" "vcomp" 0.0138799
+cap "in" "m1_811_2614#" 0.209907
+cap "m1_2293_2165#" "w_435_n1106#" 449.497
+cap "out" "m1_2725_1516#" 0.484372
+cap "ena" "m1_1397_1279#" 10.0661
+cap "m1_866_3066#" "out" 786.633
+cap "vss" "m1_2293_2165#" 1935.05
+cap "m1_3383_n226#" "m1_3383_n558#" 130.192
+cap "vdd" "pbias" 572.793
+cap "in" "vcomp" 93.871
+cap "vdd" "m1_650_272#" 56.3182
+cap "m2_2159_2828#" "m2_1930_2454#" 56.363
+cap "m1_2293_2165#" "m2_2845_2323#" 127.081
+cap "out" "m1_505_3709#" 26252.1
+cap "m1_811_2614#" "m2_1742_2323#" 0.31558
+cap "m1_587_1791#" "pbias" 275.829
+cap "out" "w_435_n1106#" 330.554
+cap "vss" "out" 2865.56
+cap "m1_502_1401#" "nbias" 0.14327
+cap "m1_2293_2165#" "m1_651_3930#" 5.19037
+cap "m1_866_3066#" "m2_2159_2828#" 26.5315
+cap "m1_3383_n226#" "w_435_n1106#" 142.686
+cap "m1_650_604#" "w_435_n1106#" 142.082
+cap "vss" "m1_3383_n226#" 77.7903
+cap "vss" "m1_650_604#" 43.419
+cap "in" "pbias" 105.544
+cap "m1_1846_2308#" "m1_811_2614#" 0.0747029
+cap "out" "m2_2845_2323#" 108.081
+cap "ena" "w_435_n1106#" 43.0784
+cap "vdd" "m1_2293_2165#" 0.0123554
+cap "nbias" "m1_3154_1409#" 687.828
+cap "m1_2295_3148#" "m2_1930_2454#" 107.273
+cap "vss" "ena" 614.914
+cap "m1_1397_1279#" "m1_3154_1409#" 24.9082
+cap "m2_2159_2828#" "m1_505_3709#" 61.3204
+cap "nbias" "m1_651_936#" 45.5198
+cap "m1_1846_2308#" "m2_1742_2323#" 86.5537
+cap "pbias" "m1_811_2614#" 97.197
+cap "m2_2159_2828#" "w_435_n1106#" 4.93992
+cap "m1_1397_1279#" "m1_651_936#" 181.724
+cap "out" "m2_526_2596#" 3.21588
+cap "m1_3198_3148#" "out" 116.814
+cap "vss" "m2_2159_2828#" 3.29497
+cap "out" "m1_651_3930#" 1859.4
+cap "pbias" "m2_1742_2323#" 0.101824
+cap "m1_3383_n226#" "m1_3383_106#" 130.192
+cap "pbias" "vcomp" 246.119
+cap "m1_2725_1516#" "m1_3154_1409#" 6.67857
+cap "vdd" "out" 48997.3
+cap "XR1/R2_10" "XM22/a_n479_n322#" -92.3883
+cap "XR1/R2_10" "XR1/R2_11" -102.644
+cap "XR1/R2_4" "XM22/a_n479_n322#" -0.547124
+cap "XR1/R2_4" "XR1/R2_11" 2.22045e-16
+cap "XR1/R2_8" "XM22/a_n479_n322#" -68.6231
+cap "XR1/R2_8" "XR1/R2_11" 0.0108629
+cap "XR1/R2_11" "vsub" 0.632344
+cap "XM22/a_n479_n322#" "XR1/R2_2" -0.0792714
+cap "vdd" "XM22/a_n479_n322#" -0.0184247
+cap "XR1/R2_11" "XR1/R2_2" 5.55112e-17
+cap "XR1/R2_8" "XR1/R2_10" -118.58
+cap "XR1/R2_10" "vsub" 1.02791
+cap "XM22/a_n479_n322#" "XR1/R2_6" -0.970479
+cap "XR1/R2_11" "XM22/a_n479_n322#" -7.1522
+cap "XR1/R2_11" "XR1/R2_6" -6.66134e-16
+cap "XR1/R2_8" "vsub" 0.92907
+cap "XM22/a_n479_n322#" "vdd" 3.52429e-12
+cap "XR1/R1_5" "XM22/a_n479_n322#" -0.721091
+cap "XR1/R1_3" "XM22/a_n479_n322#" -0.401795
+cap "XR1/R1_9" "XM22/a_n479_n322#" -75.6613
+cap "vsub" "XR1/R1_9" 1.02473
+cap "XR1/R1_11" "XM22/a_n479_n322#" -75.7013
+cap "XR1/R1_7" "XM22/a_n479_n322#" -30.9547
+cap "vsub" "XR1/R1_11" 1.14315
+cap "XR1/R1_11" "XR1/R1_9" -118.58
+cap "vsub" "XR1/R1_7" 0.394127
+cap "XR1/R1_9" "XR1/R1_7" -118.58
+cap "vdd" "XM22/a_n479_n322#" 1.36424e-12
+cap "XM22/a_n479_n322#" "vsub" -2.2371e-14
+cap "XR1/R2_8" "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" 0.00160106
+cap "XR1/R2_11" "vdd" -1.13687e-13
+cap "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" "XR1/R2_10" 0.000608695
+cap "XR1/R2_11" "XM9/a_n401_n322#" -0.300928
+cap "vsub" "XR1/R2_8" 0.0988372
+cap "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" "XM9/a_n401_n322#" -52.639
+cap "XR1/R2_4" "XM9/a_n401_n322#" -74.4219
+cap "XM30/a_50_n100#" "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" -0.0282533
+cap "XR1/R2_11" "XR1/R2_6" 0.0118813
+cap "XXD1/a_n45_n45#" "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" 1.56614
+cap "XM8/a_n50_n188#" "XM9/a_n401_n322#" -0.154186
+cap "XR1/R2_2" "XM9/a_n401_n322#" -80.2584
+cap "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" "XR1/R2_6" 0.00306645
+cap "XR1/R2_8" "XM9/a_n401_n322#" -6.50738
+cap "vsub" "XR1/R2_6" 1.02791
+cap "XR1/R2_4" "XR1/R2_6" -118.58
+cap "vdd" "XM9/a_n401_n322#" -1.36424e-12
+cap "XR1/R2_10" "XM9/a_n401_n322#" -0.027638
+cap "amp_via_2cut_368/m1_16088_n7926#" "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" -0.466523
+cap "XR1/R2_8" "XR1/R2_6" -118.58
+cap "XM30/a_50_n100#" "XM9/a_n401_n322#" 6.10618
+cap "XXD1/a_n45_n45#" "XM9/a_n401_n322#" 29.5618
+cap "XR1/R2_6" "XM9/a_n401_n322#" -73.0223
+cap "XR1/R2_11" "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" 7.10543e-15
+cap "XR1/R2_11" "XR1/R2_4" 0.0118813
+cap "XR1/R2_4" "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" 0.00814288
+cap "amp_via_2cut_368/m1_16088_n7926#" "XM9/a_n401_n322#" -4.61491
+cap "vsub" "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" 0.494186
+cap "XR1/R2_2" "XR1/R2_11" 0.0118813
+cap "vsub" "XR1/R2_4" 1.02791
+cap "XR1/R2_2" "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" -118.52
+cap "XR1/R2_11" "XR1/R2_8" 0.0010184
+cap "XR1/R2_2" "XR1/R2_4" -118.58
+cap "XR1/R2_2" "vsub" 1.02791
+cap "XXD1/a_n45_n45#" "XM7/a_n29_n100#" 33.3594
+cap "XM30/a_50_n100#" "XM7/a_n29_n100#" -0.545946
+cap "XM7/a_29_n188#" "XM7/a_n29_n100#" -0.660793
+cap "vsub" "XR1/R1_5" 1.02473
+cap "XR1/R1_3" "XR1/R1_5" -118.58
+cap "XR1/R1_7" "XM7/a_n29_n100#" -43.4015
+cap "XR1/R1_5" "XM7/a_n29_n100#" -73.5726
+cap "XR1/R1_7" "XR1/R1_5" -118.58
+cap "vsub" "XR1/R1_3" 1.02473
+cap "XR1/R1_3" "XM7/a_n29_n100#" -75.2169
+cap "vsub" "XR1/R1_1" 1.02473
+cap "XM7/a_29_n188#" "XM7/a_n29_n100#" -0.467909
+cap "XR1/R1_3" "XR1/R1_1" -118.58
+cap "XR1/R1_9" "XM7/a_n29_n100#" -0.336102
+cap "XM22/a_187_n188#" "XM7/a_n29_n100#" 4.42121
+cap "XM22/a_129_n100#" "XM7/a_n29_n100#" -0.813847
+cap "vdd" "XM7/a_n29_n100#" 6.36646e-12
+cap "XR1/R1_1" "XM7/a_n29_n100#" -100.946
+cap "XR1/R1_7" "vsub" 0.59119
+cap "XM25/a_n266_n100#" "amp_via_2cut_328/m1_16088_n7926#" -0.0640614
+cap "XM9/a_n401_n322#" "XM8/a_n50_n188#" -6.91579
+cap "XXD1/a_n45_n45#" "XM25/a_n266_n100#" 0.0654229
+cap "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" "amp_via_2cut_318/m1_16088_n7926#" 0.784566
+cap "vsub" "XM8/a_n50_n188#" -2.77556e-17
+cap "amp_via_2cut_332/m1_16088_n7926#" "XM8/a_n50_n188#" -1.44329e-15
+cap "XM9/a_n401_n322#" "XM12/a_445_n100#" -0.10872
+cap "XXD1/a_n45_n45#" "XM8/a_n50_n188#" 8.64684
+cap "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" "XM8/a_n50_n188#" -15.6671
+cap "XM12/a_445_n100#" "amp_via_2cut_332/m1_16088_n7926#" 16.9941
+cap "XM9/a_n401_n322#" "amp_via_2cut_332/m1_16088_n7926#" 45.7581
+cap "XM25/a_n266_n100#" "amp_via_2cut_318/m1_16088_n7926#" -42.701
+cap "XM9/a_n401_n322#" "XM5/a_n187_n100#" 0.311843
+cap "vsub" "amp_via_2cut_332/m1_16088_n7926#" 0.480063
+cap "amp_via_2cut_318/m1_16088_n7926#" "amp_via_2cut_353/m1_16088_n7926#" -0.0373514
+cap "XM9/a_n401_n322#" "amp_via_2cut_328/m1_16088_n7926#" 45.244
+cap "XXD1/a_n45_n45#" "amp_via_2cut_320/m1_16088_n7926#" 0.0124932
+cap "XM9/a_n401_n322#" "XXD1/a_n45_n45#" 175.363
+cap "XM25/a_n266_n100#" "amp_via_2cut_353/m1_16088_n7926#" -0.0135676
+cap "XM12/a_445_n100#" "amp_via_2cut_328/m1_16088_n7926#" -0.841439
+cap "XXD1/a_n45_n45#" "vsub" 0.143982
+cap "XM12/a_445_n100#" "XXD1/a_n45_n45#" 8.46825
+cap "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" "XM12/a_445_n100#" -3.84753
+cap "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" "XM9/a_n401_n322#" 19.8337
+cap "XXD1/a_n45_n45#" "amp_via_2cut_332/m1_16088_n7926#" 39.9304
+cap "amp_via_2cut_332/m1_16088_n7926#" "amp_via_2cut_328/m1_16088_n7926#" 14.67
+cap "amp_via_2cut_318/m1_16088_n7926#" "XM8/a_n50_n188#" 0.0275487
+cap "XM9/a_n401_n322#" "amp_via_2cut_354/m1_16088_n7926#" -0.649843
+cap "XM25/a_n266_n100#" "XM8/a_n50_n188#" -0.0634546
+cap "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" "amp_via_2cut_332/m1_16088_n7926#" 0.512282
+cap "XXD1/a_n45_n45#" "amp_via_2cut_328/m1_16088_n7926#" 16.8473
+cap "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" "XXD1/a_n45_n45#" 48.3448
+cap "XM9/a_n401_n322#" "amp_via_2cut_318/m1_16088_n7926#" 422.138
+cap "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" "amp_via_2cut_328/m1_16088_n7926#" -0.474018
+cap "XM9/a_n401_n322#" "XM25/a_n266_n100#" 88.3919
+cap "XM12/a_445_n100#" "amp_via_2cut_318/m1_16088_n7926#" 3.8558
+cap "XM12/a_445_n100#" "XM25/a_n266_n100#" 0.0520972
+cap "vsub" "amp_via_2cut_318/m1_16088_n7926#" 0.218828
+cap "XM9/a_n401_n322#" "amp_via_2cut_353/m1_16088_n7926#" 0.0714285
+cap "amp_via_2cut_332/m1_16088_n7926#" "amp_via_2cut_318/m1_16088_n7926#" 119.98
+cap "XM25/a_n266_n100#" "amp_via_2cut_332/m1_16088_n7926#" 0.931476
+cap "XR1/R2_2" "amp_via_2cut_318/m1_16088_n7926#" 0.0634569
+cap "XM9/a_n401_n322#" "amp_via_2cut_335/m1_16088_n7926#" -0.130585
+cap "amp_via_2cut_318/m1_16088_n7926#" "XM5/a_n187_n100#" -0.621964
+cap "XXD1/a_n45_n45#" "amp_via_2cut_318/m1_16088_n7926#" 0.153554
+cap "amp_via_2cut_318/m1_16088_n7926#" "amp_via_2cut_328/m1_16088_n7926#" -5.59276
+cap "amp_via_2cut_354/m1_16088_n7926#" "XM12/a_1451_n197#" 0.463638
+cap "XM7/a_29_n188#" "XM12/a_1551_n100#" -7.82366
+cap "XM7/a_n29_n100#" "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" -1.23707
+cap "XM7/a_n29_n100#" "XM6/a_129_n100#" 0.0546332
+cap "amp_via_2cut_332/m1_16088_n7926#" "XXD1/a_n45_n45#" 5.74844
+cap "amp_via_2cut_328/m1_16088_n7926#" "XM5/a_n187_n100#" 95.0499
+cap "XXD1/a_n45_n45#" "vsub" 0.000961824
+cap "amp_via_2cut_332/m1_16088_n7926#" "XM7/a_29_n188#" 6.81768
+cap "XM7/a_n29_n100#" "XM12/a_1393_n100#" 0.669463
+cap "amp_via_2cut_318/m1_16088_n7926#" "XM12/a_1551_n100#" -0.0373514
+cap "XM7/a_29_n188#" "vsub" 0.066147
+cap "XM5/a_n187_n100#" "XM7/a_29_n188#" 0.00698591
+cap "amp_via_2cut_320/m1_16088_n7926#" "XXD1/a_n45_n45#" 0.0220257
+cap "XM7/a_n29_n100#" "XXD1/a_n45_n45#" 230.07
+cap "amp_via_2cut_328/m1_16088_n7926#" "XM7/a_n29_n100#" 211.844
+cap "amp_via_2cut_335/m1_16088_n7926#" "amp_via_2cut_328/m1_16088_n7926#" 1.90672
+cap "XM25/a_n266_n100#" "XM12/a_1551_n100#" 0.406682
+cap "amp_via_2cut_328/m1_16088_n7926#" "amp_via_2cut_354/m1_16088_n7926#" 103.952
+cap "XM7/a_n29_n100#" "XM7/a_29_n188#" 937.896
+cap "amp_via_2cut_318/m1_16088_n7926#" "XM5/a_n187_n100#" 33.8772
+cap "amp_via_2cut_335/m1_16088_n7926#" "XM7/a_29_n188#" 1.04071
+cap "amp_via_2cut_354/m1_16088_n7926#" "XM7/a_29_n188#" 106.673
+cap "amp_via_2cut_328/m1_16088_n7926#" "XM12/a_1451_n197#" 83.5966
+cap "XM5/a_n187_n100#" "XM12/a_1551_n100#" 1.94238
+cap "amp_via_2cut_318/m1_16088_n7926#" "XM7/a_n29_n100#" 10.6753
+cap "amp_via_2cut_318/m1_16088_n7926#" "amp_via_2cut_354/m1_16088_n7926#" 1.44902
+cap "XM7/a_29_n188#" "XM12/a_1451_n197#" 11.1107
+cap "XXD1/a_n45_n45#" "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" 17.239
+cap "XM25/a_n266_n100#" "XM7/a_n29_n100#" -28.3233
+cap "XXD1/a_n45_n45#" "XM12/a_1393_n100#" 0.346781
+cap "amp_via_2cut_335/m1_16088_n7926#" "XM25/a_n266_n100#" -0.0604759
+cap "XM7/a_29_n188#" "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" -23.995
+cap "XM7/a_n29_n100#" "XM12/a_1551_n100#" 91.5404
+cap "XM25/a_n266_n100#" "amp_via_2cut_354/m1_16088_n7926#" 0.366937
+cap "XM7/a_29_n188#" "XM12/a_1393_n100#" 0.668923
+cap "amp_via_2cut_354/m1_16088_n7926#" "XM12/a_1551_n100#" 110.27
+cap "amp_via_2cut_335/m1_16088_n7926#" "XM12/a_1551_n100#" 92.1028
+cap "amp_via_2cut_332/m1_16088_n7926#" "XM7/a_n29_n100#" -2.76078
+cap "amp_via_2cut_328/m1_16088_n7926#" "XXD1/a_n45_n45#" 0.427238
+cap "XM7/a_n29_n100#" "XM5/a_n187_n100#" 21.5254
+cap "amp_via_2cut_335/m1_16088_n7926#" "XM5/a_n187_n100#" -3.55271e-15
+cap "XM5/a_n187_n100#" "amp_via_2cut_354/m1_16088_n7926#" -48.432
+cap "XXD1/a_n45_n45#" "XM7/a_29_n188#" 110.65
+cap "amp_via_2cut_328/m1_16088_n7926#" "XM7/a_29_n188#" 9.53323
+cap "XM12/a_1551_n100#" "XM12/a_1451_n197#" 1.09274
+cap "XM7/a_n29_n100#" "amp_via_2cut_357/m1_16088_n7926#" 0.274551
+cap "amp_via_2cut_335/m1_16088_n7926#" "XM7/a_n29_n100#" 11.5769
+cap "XM7/a_n29_n100#" "amp_via_2cut_354/m1_16088_n7926#" 6.03496
+cap "amp_via_2cut_318/m1_16088_n7926#" "XXD1/a_n45_n45#" 0.297334
+cap "amp_via_2cut_318/m1_16088_n7926#" "amp_via_2cut_328/m1_16088_n7926#" -5.80274
+cap "amp_via_2cut_318/m1_16088_n7926#" "XM7/a_29_n188#" 0.0474625
+cap "amp_via_2cut_335/m1_16088_n7926#" "amp_via_2cut_354/m1_16088_n7926#" 22.8452
+cap "XM25/a_n266_n100#" "XXD1/a_n45_n45#" 0.488846
+cap "amp_via_2cut_328/m1_16088_n7926#" "XM25/a_n266_n100#" 0.00249915
+cap "amp_via_2cut_328/m1_16088_n7926#" "XM12/a_1551_n100#" -64.2011
+cap "amp_via_2cut_357/m1_16088_n7926#" "XM12/a_1451_n197#" -17.5403
+cap "XM7/a_n29_n100#" "XM12/a_1451_n197#" 44.1445
+cap "XM25/a_n266_n100#" "XM7/a_29_n188#" 18.0112
+cap "XM24/a_50_n100#" "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n50_n188#" 0.062635
+cap "XM6/a_129_n100#" "amp_via_2cut_357/m1_16088_n7926#" 34.4424
+cap "XM6/w_n545_n397#" "amp_via_2cut_357/m1_16088_n7926#" 0.534572
+cap "XM12/a_1451_n197#" "amp_via_2cut_357/m1_16088_n7926#" 1.62717
+cap "XM12/a_1551_n100#" "amp_via_2cut_357/m1_16088_n7926#" 140.232
+cap "amp_via_2cut_338/m1_16088_n7926#" "XM22/a_187_n188#" 0.08366
+cap "XM6/a_129_n100#" "XM7/a_n29_n100#" 9.84271
+cap "XM6/a_129_n100#" "XM7/a_29_n188#" 7.98689
+cap "XM12/a_1551_n100#" "XM24/a_50_n100#" -0.349356
+cap "XM6/a_129_n100#" "XM27/a_n129_n197#" 1.15123
+cap "amp_via_2cut_357/m1_16088_n7926#" "XM22/a_187_n188#" 0.704198
+cap "XM6/w_n545_n397#" "XM7/a_29_n188#" 3.59651
+cap "XM6/w_n545_n397#" "XM7/a_n29_n100#" 0.722589
+cap "XM12/a_1451_n197#" "XM7/a_29_n188#" -1.42797
+cap "XM7/a_n29_n100#" "XM12/a_1451_n197#" -10.869
+cap "XM12/a_1551_n100#" "XM7/a_29_n188#" 24.3435
+cap "XM12/a_1551_n100#" "XM7/a_n29_n100#" 201.898
+cap "amp_via_2cut_338/m1_16088_n7926#" "amp_via_2cut_357/m1_16088_n7926#" 0.203725
+cap "XM12/a_1451_n197#" "XM27/a_n129_n197#" 17.0681
+cap "XM12/a_1551_n100#" "XM27/a_n129_n197#" -40.5729
+cap "XR1/R1_7" "XM22/a_187_n188#" 0.0922894
+cap "XM24/a_50_n100#" "XM22/a_187_n188#" -5.03742
+cap "XM7/a_n29_n100#" "amp_via_2cut_354/m1_16088_n7926#" -0.0440196
+cap "vsub" "XM22/a_187_n188#" 0.278154
+cap "XM7/a_29_n188#" "XM22/a_187_n188#" 12.776
+cap "XM7/a_n29_n100#" "XM22/a_187_n188#" 1115.87
+cap "XM22/a_187_n188#" "XM27/a_n129_n197#" 7.55698e-18
+cap "XM7/a_n29_n100#" "amp_via_2cut_338/m1_16088_n7926#" 0.0239952
+cap "XM6/w_n545_n397#" "XM6/a_129_n100#" 0.0755606
+cap "XR1/R1_1" "XM22/a_187_n188#" 1.20557
+cap "XR1/R1_5" "XM22/a_187_n188#" 0.284676
+cap "XM6/a_129_n100#" "XM12/a_1451_n197#" 0.217998
+cap "XM7/a_n29_n100#" "amp_via_2cut_357/m1_16088_n7926#" 106.245
+cap "XM7/a_29_n188#" "amp_via_2cut_357/m1_16088_n7926#" 242.056
+cap "XM12/a_1551_n100#" "XM6/a_129_n100#" 65.1116
+cap "XM6/w_n545_n397#" "XM12/a_1551_n100#" 0.201005
+cap "amp_via_2cut_357/m1_16088_n7926#" "XM27/a_n129_n197#" 73.1308
+cap "XM22/a_187_n188#" "XR1/R1_3" 0.516832
+cap "XM12/a_1551_n100#" "XM12/a_1451_n197#" 13.8038
+cap "XM24/a_50_n100#" "XM7/a_n29_n100#" -28.3608
+cap "XM24/a_50_n100#" "XM7/a_29_n188#" 80.639
+cap "XM6/a_129_n100#" "XM22/a_187_n188#" 0.971372
+cap "XM24/a_50_n100#" "XM27/a_n129_n197#" 1.11036
+cap "vsub" "XM7/a_29_n188#" 0.23438
+cap "XM6/w_n545_n397#" "XM22/a_187_n188#" 5.18867
+cap "XM7/a_n29_n100#" "XM7/a_29_n188#" 566.819
+cap "XM7/a_n29_n100#" "XM27/a_n129_n197#" 84.4635
+cap "XM12/a_1451_n197#" "XM22/a_187_n188#" 0.115142
+cap "XM12/a_1551_n100#" "XM22/a_187_n188#" 483.913
+cap "XM7/a_29_n188#" "XM27/a_n129_n197#" 23.0077
+cap "XM6/w_n545_n397#" "XM12/a_1551_n100#" 3.55271e-15
+cap "XM7/a_n29_n100#" "XM6/w_n545_n397#" 1.20792e-13
+cap "XM7/a_n29_n100#" "XM12/a_1551_n100#" -5.68434e-14
+cap "vsub" "XM12/a_1551_n100#" 7.10543e-15
+cap "XM9/a_n401_n322#" "amp_via_2cut_320/m1_16088_n7926#" -2.4007
+cap "amp_via_2cut_318/m1_16088_n7926#" "amp_via_2cut_320/m1_16088_n7926#" 0.342047
+cap "amp_via_2cut_328/m1_16088_n7926#" "vsub" 0.704996
+cap "XM20/a_661_n3031#" "amp_via_2cut_320/m1_16088_n7926#" -0.812065
+cap "XM12/a_661_n197#" "amp_via_2cut_318/m1_16088_n7926#" 0.828696
+cap "amp_via_2cut_353/m1_16088_n7926#" "XM9/a_n401_n322#" -0.0187762
+cap "XM12/a_661_n197#" "XM9/a_n401_n322#" 1.3943
+cap "amp_via_2cut_318/m1_16088_n7926#" "vsub" 0.0582493
+cap "XM12/a_661_n197#" "XM20/a_661_n3031#" 1.28576
+cap "XM20/a_445_n2934#" "amp_via_2cut_320/m1_16088_n7926#" 145.298
+cap "amp_via_2cut_332/m1_16088_n7926#" "XM25/a_n266_n100#" 0.217506
+cap "amp_via_2cut_328/m1_16088_n7926#" "amp_via_2cut_332/m1_16088_n7926#" 73.703
+cap "XM20/a_445_n2934#" "amp_via_2cut_353/m1_16088_n7926#" 0.10707
+cap "XM20/a_445_n2934#" "XM12/a_661_n197#" 168.674
+cap "XM20/a_445_n2934#" "vsub" 0.204435
+cap "XXD1/a_n45_n45#" "XM25/a_n266_n100#" 0.00627326
+cap "XM12/a_603_n100#" "XM25/a_n266_n100#" 0.0540473
+cap "amp_via_2cut_353/m1_16088_n7926#" "amp_via_2cut_320/m1_16088_n7926#" -0.0952461
+cap "XM9/a_n401_n322#" "amp_via_2cut_332/m1_16088_n7926#" 3.20204
+cap "amp_via_2cut_332/m1_16088_n7926#" "amp_via_2cut_318/m1_16088_n7926#" 3.83282
+cap "XM12/a_661_n197#" "amp_via_2cut_320/m1_16088_n7926#" 0.630063
+cap "amp_via_2cut_320/m1_16088_n7926#" "vsub" -0.0459943
+cap "XM12/a_603_n100#" "amp_via_2cut_318/m1_16088_n7926#" 0.0538311
+cap "amp_via_2cut_335/m1_16088_n7926#" "XM9/a_n401_n322#" -0.177435
+cap "XM20/a_445_n2934#" "amp_via_2cut_332/m1_16088_n7926#" 47.3702
+cap "amp_via_2cut_328/m1_16088_n7926#" "XM25/a_n266_n100#" 102.857
+cap "XM12/a_661_n197#" "vsub" 0.237724
+cap "XM12/a_603_n100#" "XM20/a_661_n3031#" 14.7577
+cap "amp_via_2cut_332/m1_16088_n7926#" "amp_via_2cut_320/m1_16088_n7926#" -8.94608
+cap "amp_via_2cut_318/m1_16088_n7926#" "XM25/a_n266_n100#" 1.19854
+cap "XM20/a_445_n2934#" "XM12/a_603_n100#" 6.6327
+cap "XM9/a_n401_n322#" "XM25/a_n266_n100#" 8.07517
+cap "XM20/a_603_n2934#" "XM25/a_n266_n100#" 0.0172762
+cap "amp_via_2cut_328/m1_16088_n7926#" "amp_via_2cut_318/m1_16088_n7926#" 5.59516
+cap "XM12/a_661_n197#" "amp_via_2cut_332/m1_16088_n7926#" 0.115514
+cap "amp_via_2cut_328/m1_16088_n7926#" "XM9/a_n401_n322#" 24.0452
+cap "XM20/a_661_n3031#" "XM25/a_n266_n100#" 1.84915
+cap "amp_via_2cut_332/m1_16088_n7926#" "vsub" -0.184276
+cap "XM20/a_445_n2934#" "XM25/a_n266_n100#" 470.705
+cap "XM9/a_n401_n322#" "amp_via_2cut_318/m1_16088_n7926#" 115.546
+cap "XM12/a_661_n197#" "XM12/a_603_n100#" 97.3139
+cap "XM9/a_n401_n322#" "XM20/a_661_n3031#" -0.111165
+cap "XM20/a_445_n2934#" "amp_via_2cut_328/m1_16088_n7926#" 120.527
+cap "amp_via_2cut_318/m1_16088_n7926#" "XM20/a_661_n3031#" 0.179568
+cap "XM25/a_n266_n100#" "amp_via_2cut_320/m1_16088_n7926#" 235.392
+cap "XM9/a_n401_n322#" "XM8/a_n50_n188#" -0.000742603
+cap "XM20/a_445_n2934#" "amp_via_2cut_318/m1_16088_n7926#" 17.1003
+cap "amp_via_2cut_328/m1_16088_n7926#" "amp_via_2cut_320/m1_16088_n7926#" 34.9831
+cap "XM12/a_661_n197#" "XM25/a_n266_n100#" 11.8333
+cap "XM20/a_445_n2934#" "XM9/a_n401_n322#" 6.4976
+cap "XM20/a_445_n2934#" "XM20/a_661_n3031#" 55.8284
+cap "XM25/a_n266_n100#" "vsub" 0.48322
+cap "XM12/a_661_n197#" "amp_via_2cut_328/m1_16088_n7926#" 0.0228797
+cap "XM7/a_n29_n100#" "amp_via_2cut_335/m1_16088_n7926#" 19.2693
+cap "XM7/a_n29_n100#" "amp_via_2cut_320/m1_16088_n7926#" 0.278337
+cap "XM20/a_1451_n3031#" "XM7/a_n29_n100#" -8.79131
+cap "XM7/a_n29_n100#" "XM7/a_29_n188#" 64.7888
+cap "amp_via_2cut_354/m1_16088_n7926#" "amp_via_2cut_335/m1_16088_n7926#" 4.7747
+cap "XM20/a_1551_n2934#" "XM6/a_129_n100#" 0.00626636
+cap "amp_via_2cut_320/m1_16088_n7926#" "amp_via_2cut_332/m1_16088_n7926#" -56.756
+cap "XM20/a_1551_n2934#" "amp_via_2cut_328/m1_16088_n7926#" -4.10887
+cap "XM12/a_1451_n197#" "amp_via_2cut_335/m1_16088_n7926#" 4.22554
+cap "XM20/a_1451_n3031#" "amp_via_2cut_354/m1_16088_n7926#" 0.748621
+cap "XM20/a_1393_n2934#" "amp_via_2cut_328/m1_16088_n7926#" 123.602
+cap "XM12/a_1451_n197#" "XM20/a_1451_n3031#" 3.34511
+cap "XM12/a_1451_n197#" "amp_via_2cut_320/m1_16088_n7926#" 0.901866
+cap "XM20/a_1551_n2934#" "XM20/a_1393_n2934#" 134.857
+cap "XM12/a_1451_n197#" "XM7/a_29_n188#" 0.461909
+cap "amp_via_2cut_328/m1_16088_n7926#" "amp_via_2cut_318/m1_16088_n7926#" 10.4894
+cap "XM20/a_1551_n2934#" "amp_via_2cut_318/m1_16088_n7926#" 220.757
+cap "XM25/a_n266_n100#" "amp_via_2cut_328/m1_16088_n7926#" -4.53226
+cap "XM20/a_1393_n2934#" "amp_via_2cut_318/m1_16088_n7926#" 31.303
+cap "amp_via_2cut_320/m1_16088_n7926#" "amp_via_2cut_335/m1_16088_n7926#" 0.149827
+cap "XM20/a_1451_n3031#" "amp_via_2cut_335/m1_16088_n7926#" 163.833
+cap "XM20/a_1451_n3031#" "amp_via_2cut_320/m1_16088_n7926#" 109.041
+cap "amp_via_2cut_335/m1_16088_n7926#" "XM7/a_29_n188#" 22.6798
+cap "XM20/a_1551_n2934#" "XM25/a_n266_n100#" 0.0297262
+cap "XXD1/a_n45_n45#" "amp_via_2cut_328/m1_16088_n7926#" 0.413683
+cap "XM20/a_1451_n3031#" "XM7/a_29_n188#" 0.0783547
+cap "XM7/a_n29_n100#" "XM6/a_129_n100#" 0.146647
+cap "XM7/a_n29_n100#" "amp_via_2cut_328/m1_16088_n7926#" 73.2116
+cap "XM20/a_1551_n2934#" "XM7/a_n29_n100#" 81.0586
+cap "XM20/a_1393_n2934#" "XM7/a_n29_n100#" 23.7192
+cap "amp_via_2cut_328/m1_16088_n7926#" "amp_via_2cut_354/m1_16088_n7926#" 2.39767
+cap "amp_via_2cut_328/m1_16088_n7926#" "amp_via_2cut_332/m1_16088_n7926#" 223.999
+cap "XM20/a_1551_n2934#" "amp_via_2cut_332/m1_16088_n7926#" 2.73785
+cap "XM12/a_1451_n197#" "amp_via_2cut_328/m1_16088_n7926#" 8.08587
+cap "XM7/a_n29_n100#" "amp_via_2cut_318/m1_16088_n7926#" 4.37447
+cap "XM20/a_1393_n2934#" "amp_via_2cut_332/m1_16088_n7926#" 23.8232
+cap "XM20/a_1551_n2934#" "amp_via_2cut_354/m1_16088_n7926#" 3.76613
+cap "XM20/a_1551_n2934#" "XM12/a_1451_n197#" 175.974
+cap "XM12/a_1451_n197#" "XM20/a_1393_n2934#" 362.217
+cap "amp_via_2cut_332/m1_16088_n7926#" "amp_via_2cut_318/m1_16088_n7926#" -5.06536
+cap "amp_via_2cut_328/m1_16088_n7926#" "amp_via_2cut_335/m1_16088_n7926#" 1.31164
+cap "XM25/a_n266_n100#" "amp_via_2cut_332/m1_16088_n7926#" 0.66851
+cap "XM20/a_1551_n2934#" "amp_via_2cut_335/m1_16088_n7926#" 86.7232
+cap "amp_via_2cut_320/m1_16088_n7926#" "amp_via_2cut_328/m1_16088_n7926#" 243.429
+cap "XM20/a_1451_n3031#" "amp_via_2cut_328/m1_16088_n7926#" 15.2484
+cap "XM12/a_1451_n197#" "amp_via_2cut_318/m1_16088_n7926#" 0.577054
+cap "amp_via_2cut_328/m1_16088_n7926#" "XM7/a_29_n188#" 7.69519
+cap "XM20/a_1551_n2934#" "amp_via_2cut_320/m1_16088_n7926#" 246.297
+cap "XM20/a_1551_n2934#" "XM20/a_1451_n3031#" 45.799
+cap "XM20/a_1393_n2934#" "amp_via_2cut_335/m1_16088_n7926#" 488.559
+cap "XM20/a_1393_n2934#" "XM20/a_1451_n3031#" 281.18
+cap "XM20/a_1393_n2934#" "amp_via_2cut_320/m1_16088_n7926#" 22.0884
+cap "XM20/a_1551_n2934#" "XM7/a_29_n188#" 3.39798
+cap "XM7/a_n29_n100#" "amp_via_2cut_354/m1_16088_n7926#" 0.484934
+cap "XM20/a_1393_n2934#" "XM7/a_29_n188#" 4.24362
+cap "XM20/a_1451_n3031#" "amp_via_2cut_318/m1_16088_n7926#" -4.66299
+cap "amp_via_2cut_320/m1_16088_n7926#" "amp_via_2cut_318/m1_16088_n7926#" -50.9773
+cap "XM25/a_n266_n100#" "amp_via_2cut_335/m1_16088_n7926#" 0.0795176
+cap "XM12/a_1451_n197#" "XM7/a_n29_n100#" 4.46436
+cap "XM20/a_1451_n3031#" "XM25/a_n266_n100#" 0.38365
+cap "XM12/a_1451_n197#" "amp_via_2cut_354/m1_16088_n7926#" 0.106805
+cap "XM12/a_1451_n197#" "amp_via_2cut_332/m1_16088_n7926#" 0.416743
+cap "amp_via_2cut_318/m1_16088_n7926#" "XM20/a_1551_n2934#" -0.00719173
+cap "XM6/w_n545_n397#" "XM20/a_1551_n2934#" 101.337
+cap "amp_via_2cut_335/m1_16088_n7926#" "XM20/a_1393_n2934#" 0.0396672
+cap "XM12/a_1451_n197#" "XM20/a_1551_n2934#" 161.79
+cap "XM12/a_1393_n100#" "XM7/a_29_n188#" 0.08576
+cap "amp_via_2cut_335/m1_16088_n7926#" "XM20/a_1551_n2934#" 1.55914
+cap "XM12/a_1451_n197#" "vsub" 0.184415
+cap "XM7/a_29_n188#" "amp_via_2cut_338/m1_16088_n7926#" 0.4222
+cap "amp_via_2cut_338/m1_16088_n7926#" "XM7/a_n29_n100#" -0.0605839
+cap "amp_via_2cut_335/m1_16088_n7926#" "XM20/a_1451_n3031#" 0.0475137
+cap "XM7/a_29_n188#" "XM20/a_1551_n2934#" 8.07577
+cap "XM12/a_1393_n100#" "XM6/a_129_n100#" 0.193896
+cap "XM7/a_29_n188#" "vsub" 0.0584756
+cap "amp_via_2cut_338/m1_16088_n7926#" "XM6/a_129_n100#" 436.598
+cap "XM20/a_1551_n2934#" "XM7/a_n29_n100#" 64.6836
+cap "XM12/a_1451_n197#" "XM27/a_n129_n197#" 4.01598
+cap "XM6/a_129_n100#" "XM20/a_1393_n2934#" 0.0548561
+cap "XM12/a_1451_n197#" "amp_via_2cut_357/m1_16088_n7926#" 0.0882075
+cap "amp_via_2cut_357/m1_16088_n7926#" "XM6/w_n545_n397#" 0.586046
+cap "XM6/w_n545_n397#" "XM27/a_n129_n197#" 3.19629
+cap "amp_via_2cut_335/m1_16088_n7926#" "XM27/a_n129_n197#" 3.50398
+cap "XM20/a_1551_n2934#" "XM6/a_129_n100#" 22.1332
+cap "XM12/a_1451_n197#" "XM5/a_n187_n100#" -1.41567
+cap "XM6/w_n545_n397#" "XM5/a_n187_n100#" 0.123308
+cap "vsub" "XM6/a_129_n100#" 0.378907
+cap "XM6/a_129_n100#" "XM20/a_1451_n3031#" 0.0234404
+cap "amp_via_2cut_357/m1_16088_n7926#" "XM7/a_29_n188#" 12.1667
+cap "XM12/a_1393_n100#" "XM20/a_1551_n2934#" 12.2883
+cap "amp_via_2cut_357/m1_16088_n7926#" "XM7/a_n29_n100#" -5.8668
+cap "amp_via_2cut_338/m1_16088_n7926#" "XM20/a_1551_n2934#" 25.4413
+cap "XM7/a_n29_n100#" "XM27/a_n129_n197#" 50.0531
+cap "XM12/a_1451_n197#" "XM6/w_n545_n397#" 280.529
+cap "XM12/a_1451_n197#" "amp_via_2cut_335/m1_16088_n7926#" -28.3499
+cap "amp_via_2cut_335/m1_16088_n7926#" "XM6/w_n545_n397#" 30.0703
+cap "amp_via_2cut_357/m1_16088_n7926#" "XM6/a_129_n100#" 2.0485
+cap "XM6/w_n545_n397#" "XM20/a_1393_n2498#" 8.67362e-19
+cap "amp_via_2cut_335/m1_16088_n7926#" "XM20/a_1393_n2498#" 0.0212338
+cap "XM12/a_1451_n197#" "XM7/a_29_n188#" 0.462435
+cap "XM7/a_29_n188#" "XM6/w_n545_n397#" 10.4903
+cap "XM12/a_1451_n197#" "XM7/a_n29_n100#" -6.35574
+cap "XM22/a_187_n188#" "XM6/a_129_n100#" 0.430721
+cap "amp_via_2cut_335/m1_16088_n7926#" "XM7/a_n29_n100#" 4.63187
+cap "XM6/w_n545_n397#" "XM7/a_n29_n100#" 19.6932
+cap "amp_via_2cut_357/m1_16088_n7926#" "amp_via_2cut_338/m1_16088_n7926#" 0.204922
+cap "amp_via_2cut_338/m1_16088_n7926#" "XM27/a_n129_n197#" 0.126479
+cap "XM12/a_1451_n197#" "XM6/a_129_n100#" 202.965
+cap "amp_via_2cut_335/m1_16088_n7926#" "XM6/a_129_n100#" 9.53133
+cap "XM6/w_n545_n397#" "XM6/a_129_n100#" 101.038
+cap "XM7/a_29_n188#" "XM7/a_n29_n100#" 129.248
+cap "amp_via_2cut_357/m1_16088_n7926#" "XM20/a_1551_n2934#" 6.78865
+cap "XM20/a_1551_n2934#" "XM27/a_n129_n197#" 6.05893
+cap "XM6/a_129_n100#" "XM20/a_1393_n2498#" 0.0238089
+cap "XM20/a_1551_n2934#" "XM5/a_n187_n100#" -0.0040579
+cap "XM7/a_29_n188#" "XM6/a_129_n100#" 7.13633
+cap "XM12/a_1451_n197#" "XM12/a_1393_n100#" 168.809
+cap "amp_via_2cut_338/m1_16088_n7926#" "XM6/w_n545_n397#" 192.27
+cap "XM12/a_1393_n100#" "XM6/w_n545_n397#" 4.92787
+cap "XM6/a_129_n100#" "XM7/a_n29_n100#" 30.9274
+cap "XM12/a_1393_n100#" "amp_via_2cut_335/m1_16088_n7926#" 0.137012
+cap "XM12/a_1451_n197#" "amp_via_2cut_338/m1_16088_n7926#" 118.841
+cap "amp_via_2cut_335/m1_16088_n7926#" "amp_via_2cut_338/m1_16088_n7926#" 103.208
+cap "vsub" "XM6/w_n545_n397#" -3.41061e-13
+cap "XM7/a_n29_n100#" "XM6/w_n545_n397#" 1.42109e-14
+cap "XM20/a_445_n2934#" "XM12/a_661_n197#" 484.394
+cap "XM20/a_603_n2498#" "XM20/a_603_n2062#" -10.7238
+cap "XM20/a_661_n3031#" "XM12/a_661_n197#" -5.39099
+cap "XM20/a_603_n2498#" "XM20/a_445_n2934#" 29.8337
+cap "XM20/a_445_n2934#" "XM20/a_661_n3031#" 1377.24
+cap "XM20/a_603_n1626#" "XM20/a_445_n2934#" 0.105668
+cap "XM12/a_603_n100#" "XM12/a_661_n197#" 545.219
+cap "XM20/a_603_n2498#" "XM20/a_661_n3031#" 783.316
+cap "XM12/a_603_n100#" "XM20/a_445_n2934#" 40.1544
+cap "vsub" "XM12/a_661_n197#" 0.237724
+cap "XM20/a_445_n2934#" "XM20/a_603_n2934#" 29.3873
+cap "XM12/a_603_n100#" "XM20/a_661_n3031#" 80.5902
+cap "XM20/a_445_n2934#" "XM20/a_603_n2062#" -0.326087
+cap "vsub" "XM20/a_661_n3031#" 1.04893
+cap "XM20/a_603_n2498#" "XM20/a_603_n2934#" -20.5714
+cap "XM20/a_661_n3031#" "XM20/a_603_n2934#" 782.204
+cap "XM20/a_1451_n3031#" "XM20/a_1393_n2934#" 2777.91
+cap "XM12/a_1451_n197#" "XM20/a_1393_n2934#" 1038.74
+cap "XM20/a_1451_n3031#" "XM20/a_1551_n2934#" 2133.97
+cap "XM12/a_1451_n197#" "XM20/a_1551_n2934#" 892.83
+cap "XM20/a_1551_n2934#" "XM20/a_1393_n2934#" -130.47
+cap "XM12/a_1451_n197#" "XM20/a_1451_n3031#" 66.8952
+cap "XM20/a_1393_n2498#" "XM20/a_1451_n3031#" 795.468
+cap "XM20/a_1551_n2934#" "XM7/a_n321_n322#" -4.16334e-17
+cap "XM20/a_1393_n1626#" "XM6/w_n545_n397#" -0.511809
+cap "XM20/a_1393_n2498#" "XM20/a_1551_n2934#" -3.19011
+cap "XM20/a_1451_n3031#" "XM20/a_1551_n2934#" 1809.96
+cap "XM20/a_1393_n2498#" "XM6/w_n545_n397#" -1.34469
+cap "XM20/a_1451_n3031#" "XM12/a_1451_n197#" 48.6857
+cap "XM20/a_1393_n2934#" "XM20/a_1451_n3031#" 796.704
+cap "XM20/a_1451_n3031#" "XM6/w_n545_n397#" 106.217
+cap "XM20/a_1393_n2498#" "XM20/a_1393_n2934#" -20.5161
+cap "XM20/a_1393_n2498#" "XM20/a_1393_n2062#" -9.79227
+cap "XM20/a_1551_n2934#" "XM6/w_n545_n397#" 276.863
+cap "XM20/a_1393_n2062#" "XM20/a_1451_n3031#" 3.54463
+cap "XM20/a_1393_n2934#" "XM20/a_1551_n2934#" -7.16781
+cap "XM20/a_1393_n2934#" "XM6/w_n545_n397#" -6.64119
+cap "XM20/a_1551_n2934#" "XM12/a_1451_n197#" 762.452
+cap "XM6/w_n545_n397#" "XM12/a_1451_n197#" -7.91169
+cap "XM20/a_1393_n2062#" "XM20/a_1551_n2934#" 3.05732
+cap "XM20/a_1393_n2062#" "XM6/w_n545_n397#" 9.97189
+cap "vsub" "XM20/a_1451_n3031#" 0.813706
+cap "vsub" "XM12/a_1451_n197#" 0.184415
+cap "XM12/a_1393_n100#" "XM20/a_1551_n2934#" -19.3731
+cap "XM12/a_1393_n100#" "XM6/w_n545_n397#" -13.2602
+cap "XM12/a_1393_n100#" "XM12/a_1451_n197#" 629.31
+cap "XM20/a_1551_n2934#" "XM6/w_n545_n397#" -2.27374e-13
+cap "vsub" "XM20/a_661_n3031#" 1.56604
+cap "XM20/a_603_n2498#" "XM20/a_445_n2934#" 0.613586
+cap "XM20/a_603_n1626#" "XM20/a_603_n2062#" -20.5714
+cap "XM20/a_445_n2934#" "XM20/a_603_n2062#" 31.0586
+cap "XM20/a_603_n754#" "XM20/a_661_n3031#" 173.252
+cap "XM20/a_661_n3031#" "XM20/a_603_n1626#" 783.316
+cap "XM20/a_445_n2934#" "XM20/a_661_n3031#" 2135.11
+cap "XM20/a_661_n3031#" "XM20/a_603_n1190#" 783.316
+cap "XM20/a_603_n754#" "XM20/a_445_n2934#" -2.76543
+cap "XM20/a_603_n754#" "XM20/a_603_n1190#" -20.5714
+cap "XM20/a_445_n2934#" "XM20/a_603_n1626#" 31.1017
+cap "XM20/a_603_n1190#" "XM20/a_603_n1626#" -20.5714
+cap "XM20/a_445_n2934#" "XM20/a_603_n1190#" 31.0586
+cap "XM20/a_603_n2498#" "XM20/a_603_n2062#" -9.84764
+cap "XM20/a_661_n3031#" "XM20/a_603_n2062#" 783.316
+cap "XM20/a_1451_n3031#" "XM20/a_1393_n2934#" 4440.39
+cap "XM20/a_1451_n3031#" "XM20/a_1551_n2934#" 3433.98
+cap "XM20/a_1551_n2934#" "XM20/a_1393_n2934#" -157.204
+cap "XM20/a_1551_n2934#" "XM20/a_1393_n754#" 6.21377
+cap "XM20/a_1451_n3031#" "XM20/a_1393_n1626#" 795.468
+cap "vdd" "XM20/a_1451_n3031#" 127.566
+cap "XM20/a_1393_n2062#" "XM20/a_1393_n2498#" -10.7238
+cap "XM20/a_1393_n2062#" "XM20/a_1393_n1626#" -20.5161
+cap "XM20/a_1393_n2062#" "vdd" -9.48773
+cap "XM20/a_1393_n1626#" "XM20/a_1393_n1190#" -20.5161
+cap "vdd" "XM20/a_1393_n1190#" 1.49691
+cap "XM20/a_1551_n2934#" "XM20/a_1451_n3031#" 2905.39
+cap "XM20/a_1551_n2934#" "XM20/a_1393_n2062#" -6.24743
+cap "XM20/a_1551_n2934#" "XM20/a_1393_n1190#" -3.19011
+cap "vdd" "XM20/a_1393_n1626#" 1.49691
+cap "vsub" "XM20/a_1451_n3031#" 1.21486
+cap "XM20/a_1451_n3031#" "XM20/a_1393_n754#" 195.211
+cap "XM20/a_1551_n2934#" "XM20/a_1393_n1626#" -3.19011
+cap "XM20/a_1393_n754#" "XM20/a_1393_n1190#" -20.5161
+cap "XM20/a_1551_n2934#" "vdd" 257.046
+cap "XM20/a_1393_n2062#" "XM20/a_1451_n3031#" 791.924
+cap "XM20/a_1451_n3031#" "XM20/a_1393_n1190#" 795.468
+cap "vdd" "XM20/a_1393_n754#" 8.26885
+cap "XM20/a_1551_n2934#" "vdd" 2.27374e-13
+cap "XM20/a_1551_n2934#" "vsub" 1.42109e-14
+cap "XM20/a_603_118#" "XM20/a_445_n2062#" 31.0586
+cap "XM20/a_603_554#" "XM20/a_661_n2595#" 446.324
+cap "XM20/a_603_n318#" "XM20/a_603_n754#" -20.5714
+cap "XM20/a_603_118#" "XM20/a_603_554#" -20.5714
+cap "XM20/a_445_n2062#" "XM20/a_603_n754#" 14.1823
+cap "XM20/a_445_n2062#" "XM20/a_603_n318#" 31.0586
+cap "XM20/a_661_n2595#" "vsub" 1.42634
+cap "XM20/a_603_554#" "XM20/a_445_n2062#" 61.0735
+cap "XM20/a_603_118#" "XM20/a_661_n2595#" 783.316
+cap "XM20/a_661_n2595#" "XM20/a_603_n754#" 610.064
+cap "XM20/a_445_n2062#" "vsub" 1.02318e-12
+cap "XM20/a_603_n318#" "XM20/a_661_n2595#" 783.316
+cap "XM20/a_603_118#" "XM20/a_603_n318#" -20.5714
+cap "XM20/a_445_n2062#" "XM20/a_661_n2595#" 2209.2
+cap "XM20/a_1551_n2062#" "XM20/a_1393_n2062#" -95.7438
+cap "XM20/a_1551_n2062#" "XM20/a_1451_n2595#" 3574.44
+cap "XM20/a_1451_n2595#" "XM20/a_1393_n2062#" 4599.63
+cap "XM20/a_1393_n318#" "XM20/a_1551_n2062#" -3.19011
+cap "XM20/a_1451_n2595#" "vsub" 1.10649
+cap "XM20/a_1451_n2595#" "XM20/a_1393_118#" 795.468
+cap "XM20/a_1393_n754#" "XM20/a_1551_n2062#" -32.8433
+cap "XM20/a_1393_n318#" "XM20/a_1393_118#" -20.5161
+cap "vdd" "XM20/a_1393_118#" 1.49691
+cap "XM20/a_1393_n318#" "XM20/a_1451_n2595#" 795.468
+cap "XM20/a_1451_n2595#" "vdd" 94.5782
+cap "XM20/a_1393_n318#" "vdd" 1.49691
+cap "XM20/a_1393_554#" "XM20/a_1551_n2062#" 66.4034
+cap "XM20/a_1451_n2595#" "XM20/a_1393_n754#" 583.584
+cap "XM20/a_1393_n754#" "vdd" -6.88344
+cap "XM20/a_1393_n318#" "XM20/a_1393_n754#" -20.5161
+cap "XM20/a_1393_554#" "XM20/a_1393_118#" -20.5161
+cap "XM20/a_1551_n2062#" "XM20/a_1393_118#" -3.19011
+cap "XM20/a_1393_554#" "XM20/a_1451_n2595#" 519.217
+cap "XM20/a_1451_n2595#" "XM20/a_1551_n2062#" 3036.81
+cap "XM20/a_1393_554#" "vdd" 9.03418
+cap "vdd" "XM20/a_1551_n2062#" 282.897
+cap "vdd" "XM20/a_1551_n2062#" -1.13687e-13
+cap "vsub" "XM20/a_1551_n2062#" 2.84217e-14
+cap "XM20/a_603_990#" "XM20/a_603_554#" -20.5714
+cap "XM20/a_603_990#" "XM20/a_445_n754#" 31.0586
+cap "XM20/a_445_n754#" "XM20/a_603_1426#" 31.1017
+cap "XM20/a_603_1862#" "XM20/a_445_n754#" 19.9424
+cap "XM20/a_661_n851#" "XM20/a_603_554#" 336.992
+cap "XM20/a_603_2298#" "XM20/a_603_1862#" -10.7238
+cap "XM20/a_661_n851#" "vsub" 1.47291
+cap "XM20/a_661_n851#" "XM20/a_445_n754#" 2164.36
+cap "XM20/a_603_990#" "XM20/a_603_1426#" -20.5714
+cap "XM20/a_603_1862#" "XM20/a_603_1426#" -20.5714
+cap "XM20/a_661_n851#" "XM20/a_603_990#" 783.316
+cap "XM20/a_661_n851#" "XM20/a_603_1426#" 783.316
+cap "XM20/a_603_554#" "XM20/a_445_n754#" -29.9719
+cap "XM20/a_661_n851#" "XM20/a_603_1862#" 738.361
+cap "XM20/a_1551_n754#" "XM20/a_1393_n754#" -192.496
+cap "XM20/a_1551_n754#" "XM20/a_1451_n851#" 3602.23
+cap "XM20/a_1451_n851#" "XM20/a_1393_n754#" 4491.91
+cap "XM20/a_1393_990#" "XM20/a_1393_554#" -20.5161
+cap "XM20/a_1393_1426#" "XM20/a_1393_1862#" -20.5161
+cap "XM20/a_1551_n754#" "XM20/a_1451_n851#" 3054.09
+cap "vdd" "XM20/a_1451_n851#" 103.349
+cap "XM20/a_1551_n754#" "XM20/a_1393_554#" -69.5935
+cap "XM20/a_1551_n754#" "XM20/a_1393_990#" -3.19011
+cap "vdd" "XM20/a_1393_554#" -7.53726
+cap "vdd" "XM20/a_1393_990#" 1.49691
+cap "XM20/a_1393_1862#" "XM20/a_1451_n851#" 757.351
+cap "vdd" "XM20/a_1551_n754#" 273.413
+cap "XM20/a_1393_1426#" "XM20/a_1451_n851#" 795.468
+cap "XM20/a_1393_1426#" "XM20/a_1393_990#" -20.5161
+cap "XM20/a_1393_1862#" "XM20/a_1551_n754#" -3.19011
+cap "vsub" "XM20/a_1451_n851#" 1.14261
+cap "XM20/a_1393_2298#" "XM20/a_1551_n754#" 3.05732
+cap "vdd" "XM20/a_1393_1862#" 1.49691
+cap "XM20/a_1393_2298#" "XM20/a_1393_1862#" -9.79227
+cap "XM20/a_1393_1426#" "XM20/a_1551_n754#" -3.19011
+cap "XM20/a_1393_1426#" "vdd" 1.49691
+cap "XM20/a_1393_554#" "XM20/a_1451_n851#" 276.252
+cap "XM20/a_1393_990#" "XM20/a_1451_n851#" 795.468
+cap "vdd" "XM20/a_1551_n754#" 1.13687e-13
+cap "XM20/a_445_554#" "XM20/a_603_1862#" 10.5427
+cap "XM20/a_603_2298#" "XM20/a_603_2734#" -20.5714
+cap "XM20/a_661_457#" "vsub" 2.74587
+cap "XM20/a_661_457#" "XM20/a_603_2298#" 783.316
+cap "XM20/a_603_2734#" "XM20/a_445_554#" 24.8674
+cap "XM20/a_661_457#" "XM20/a_445_554#" 1394.91
+cap "XM20/a_661_457#" "XM20/a_603_1862#" 44.9552
+cap "XM20/a_661_457#" "XM20/a_603_2734#" 783.588
+cap "XM20/a_603_2298#" "XM20/a_445_554#" 29.516
+cap "XM20/a_603_1426#" "XM20/a_445_554#" -0.305797
+cap "XM20/a_603_2298#" "XM20/a_603_1862#" -9.84764
+cap "XM20/a_1393_554#" "XM20/a_1551_554#" -80.2683
+cap "XM20/a_1393_554#" "XM20/a_1451_457#" 2863.84
+cap "XM20/a_1551_554#" "XM20/a_1451_457#" 2201.9
+cap "vsub" "XM20/a_1451_457#" 2.91542
+cap "XM20/a_1393_2734#" "XM20/a_1393_2298#" -20.5161
+cap "XM20/a_1551_554#" "vdd" 192.806
+cap "XM20/a_1451_457#" "vdd" 129.335
+cap "XM20/a_1551_554#" "XM20/a_1393_2298#" -6.24743
+cap "XM20/a_1393_1426#" "vdd" 0.0879856
+cap "XM20/a_1451_457#" "XM20/a_1393_2298#" 795.468
+cap "XM20/a_1451_457#" "vsub" 3.00776
+cap "XM20/a_1393_1862#" "XM20/a_1451_457#" 38.1167
+cap "XM20/a_1551_554#" "XM20/a_1393_2734#" -3.19011
+cap "XM20/a_1451_457#" "XM20/a_1393_2734#" 794.449
+cap "XM20/a_1393_2298#" "vdd" 0.227755
+cap "XM20/a_1451_457#" "XM20/a_1551_554#" 1863.94
+cap "XM20/a_1393_1862#" "vdd" -0.601451
+cap "XM20/a_1393_1862#" "XM20/a_1393_2298#" -10.7238
+cap "XM20/a_1393_2734#" "vdd" -3.01831
+cap "vsub" "vdd" 1.13687e-13
+cap "XM20/a_1551_554#" "vdd" 1.13687e-13
+merge "XM20/a_1551_2298#" "XM20/a_1235_2298#" -30585.9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -956409 -57930 -439166 -35328 0 0 0 0 0 0 0 0
+merge "XM20/a_1235_2298#" "XM20/a_919_2298#"
+merge "XM20/a_919_2298#" "XM20/a_1551_2734#"
+merge "XM20/a_1551_2734#" "XM20/a_1235_2734#"
+merge "XM20/a_1235_2734#" "XM20/a_919_2734#"
+merge "XM20/a_919_2734#" "amp_via_2cut_286/m1_16088_n7926#"
+merge "amp_via_2cut_286/m1_16088_n7926#" "amp_via_2cut_288/m1_16088_n7926#"
+merge "amp_via_2cut_288/m1_16088_n7926#" "amp_via_2cut_290/m1_16088_n7926#"
+merge "amp_via_2cut_290/m1_16088_n7926#" "amp_via_2cut_307/m1_16088_n7926#"
+merge "amp_via_2cut_307/m1_16088_n7926#" "amp_via_2cut_309/m1_16088_n7926#"
+merge "amp_via_2cut_309/m1_16088_n7926#" "amp_via_2cut_311/m1_16088_n7926#"
+merge "amp_via_2cut_311/m1_16088_n7926#" "XM20/a_603_2298#"
+merge "XM20/a_603_2298#" "XM20/a_287_2298#"
+merge "XM20/a_287_2298#" "XM20/a_n29_2298#"
+merge "XM20/a_n29_2298#" "XM20/a_n345_2298#"
+merge "XM20/a_n345_2298#" "XM20/a_n661_2298#"
+merge "XM20/a_n661_2298#" "XM20/a_n977_2298#"
+merge "XM20/a_n977_2298#" "XM20/a_n1293_2298#"
+merge "XM20/a_n1293_2298#" "XM20/a_n1609_2298#"
+merge "XM20/a_n1609_2298#" "XM20/a_603_2734#"
+merge "XM20/a_603_2734#" "XM20/a_287_2734#"
+merge "XM20/a_287_2734#" "XM20/a_n29_2734#"
+merge "XM20/a_n29_2734#" "XM20/a_n345_2734#"
+merge "XM20/a_n345_2734#" "XM20/a_n661_2734#"
+merge "XM20/a_n661_2734#" "XM20/a_n977_2734#"
+merge "XM20/a_n977_2734#" "XM20/a_n1293_2734#"
+merge "XM20/a_n1293_2734#" "XM20/a_n1609_2734#"
+merge "XM20/a_n1609_2734#" "amp_via_2cut_292/m1_16088_n7926#"
+merge "amp_via_2cut_292/m1_16088_n7926#" "amp_via_2cut_277/m1_16088_n7926#"
+merge "amp_via_2cut_277/m1_16088_n7926#" "amp_via_2cut_279/m1_16088_n7926#"
+merge "amp_via_2cut_279/m1_16088_n7926#" "amp_via_2cut_280/m1_16088_n7926#"
+merge "amp_via_2cut_280/m1_16088_n7926#" "amp_via_2cut_282/m1_16088_n7926#"
+merge "amp_via_2cut_282/m1_16088_n7926#" "amp_via_2cut_284/m1_16088_n7926#"
+merge "amp_via_2cut_284/m1_16088_n7926#" "amp_via_2cut_273/m1_16088_n7926#"
+merge "amp_via_2cut_273/m1_16088_n7926#" "amp_via_2cut_275/m1_16088_n7926#"
+merge "amp_via_2cut_275/m1_16088_n7926#" "amp_via_2cut_313/m1_16088_n7926#"
+merge "amp_via_2cut_313/m1_16088_n7926#" "amp_via_2cut_298/m1_16088_n7926#"
+merge "amp_via_2cut_298/m1_16088_n7926#" "amp_via_2cut_300/m1_16088_n7926#"
+merge "amp_via_2cut_300/m1_16088_n7926#" "amp_via_2cut_301/m1_16088_n7926#"
+merge "amp_via_2cut_301/m1_16088_n7926#" "amp_via_2cut_303/m1_16088_n7926#"
+merge "amp_via_2cut_303/m1_16088_n7926#" "amp_via_2cut_305/m1_16088_n7926#"
+merge "amp_via_2cut_305/m1_16088_n7926#" "amp_via_2cut_294/m1_16088_n7926#"
+merge "amp_via_2cut_294/m1_16088_n7926#" "amp_via_2cut_296/m1_16088_n7926#"
+merge "amp_via_2cut_296/m1_16088_n7926#" "XM20/a_1551_990#"
+merge "XM20/a_1551_990#" "XM20/a_1235_990#"
+merge "XM20/a_1235_990#" "XM20/a_919_990#"
+merge "XM20/a_919_990#" "XM20/a_1551_1426#"
+merge "XM20/a_1551_1426#" "XM20/a_1235_1426#"
+merge "XM20/a_1235_1426#" "XM20/a_919_1426#"
+merge "XM20/a_919_1426#" "XM20/a_1551_1862#"
+merge "XM20/a_1551_1862#" "XM20/a_1235_1862#"
+merge "XM20/a_1235_1862#" "XM20/a_919_1862#"
+merge "XM20/a_919_1862#" "amp_via_2cut_223/m1_16088_n7926#"
+merge "amp_via_2cut_223/m1_16088_n7926#" "amp_via_2cut_225/m1_16088_n7926#"
+merge "amp_via_2cut_225/m1_16088_n7926#" "amp_via_2cut_227/m1_16088_n7926#"
+merge "amp_via_2cut_227/m1_16088_n7926#" "amp_via_2cut_265/m1_16088_n7926#"
+merge "amp_via_2cut_265/m1_16088_n7926#" "amp_via_2cut_267/m1_16088_n7926#"
+merge "amp_via_2cut_267/m1_16088_n7926#" "amp_via_2cut_269/m1_16088_n7926#"
+merge "amp_via_2cut_269/m1_16088_n7926#" "amp_via_2cut_244/m1_16088_n7926#"
+merge "amp_via_2cut_244/m1_16088_n7926#" "amp_via_2cut_246/m1_16088_n7926#"
+merge "amp_via_2cut_246/m1_16088_n7926#" "amp_via_2cut_248/m1_16088_n7926#"
+merge "amp_via_2cut_248/m1_16088_n7926#" "XM20/a_603_990#"
+merge "XM20/a_603_990#" "XM20/a_287_990#"
+merge "XM20/a_287_990#" "XM20/a_n29_990#"
+merge "XM20/a_n29_990#" "XM20/a_n345_990#"
+merge "XM20/a_n345_990#" "XM20/a_n661_990#"
+merge "XM20/a_n661_990#" "XM20/a_n977_990#"
+merge "XM20/a_n977_990#" "XM20/a_n1293_990#"
+merge "XM20/a_n1293_990#" "XM20/a_n1609_990#"
+merge "XM20/a_n1609_990#" "XM20/a_603_1426#"
+merge "XM20/a_603_1426#" "XM20/a_287_1426#"
+merge "XM20/a_287_1426#" "XM20/a_n29_1426#"
+merge "XM20/a_n29_1426#" "XM20/a_n345_1426#"
+merge "XM20/a_n345_1426#" "XM20/a_n661_1426#"
+merge "XM20/a_n661_1426#" "XM20/a_n977_1426#"
+merge "XM20/a_n977_1426#" "XM20/a_n1293_1426#"
+merge "XM20/a_n1293_1426#" "XM20/a_n1609_1426#"
+merge "XM20/a_n1609_1426#" "XM20/a_603_1862#"
+merge "XM20/a_603_1862#" "XM20/a_287_1862#"
+merge "XM20/a_287_1862#" "XM20/a_n29_1862#"
+merge "XM20/a_n29_1862#" "XM20/a_n345_1862#"
+merge "XM20/a_n345_1862#" "XM20/a_n661_1862#"
+merge "XM20/a_n661_1862#" "XM20/a_n977_1862#"
+merge "XM20/a_n977_1862#" "XM20/a_n1293_1862#"
+merge "XM20/a_n1293_1862#" "XM20/a_n1609_1862#"
+merge "XM20/a_n1609_1862#" "amp_via_2cut_229/m1_16088_n7926#"
+merge "amp_via_2cut_229/m1_16088_n7926#" "amp_via_2cut_262/m1_16088_n7926#"
+merge "amp_via_2cut_262/m1_16088_n7926#" "amp_via_2cut_264/m1_16088_n7926#"
+merge "amp_via_2cut_264/m1_16088_n7926#" "amp_via_2cut_260/m1_16088_n7926#"
+merge "amp_via_2cut_260/m1_16088_n7926#" "amp_via_2cut_258/m1_16088_n7926#"
+merge "amp_via_2cut_258/m1_16088_n7926#" "amp_via_2cut_256/m1_16088_n7926#"
+merge "amp_via_2cut_256/m1_16088_n7926#" "amp_via_2cut_210/m1_16088_n7926#"
+merge "amp_via_2cut_210/m1_16088_n7926#" "amp_via_2cut_212/m1_16088_n7926#"
+merge "amp_via_2cut_212/m1_16088_n7926#" "amp_via_2cut_271/m1_16088_n7926#"
+merge "amp_via_2cut_271/m1_16088_n7926#" "amp_via_2cut_214/m1_16088_n7926#"
+merge "amp_via_2cut_214/m1_16088_n7926#" "amp_via_2cut_216/m1_16088_n7926#"
+merge "amp_via_2cut_216/m1_16088_n7926#" "amp_via_2cut_217/m1_16088_n7926#"
+merge "amp_via_2cut_217/m1_16088_n7926#" "amp_via_2cut_219/m1_16088_n7926#"
+merge "amp_via_2cut_219/m1_16088_n7926#" "amp_via_2cut_221/m1_16088_n7926#"
+merge "amp_via_2cut_221/m1_16088_n7926#" "amp_via_2cut_252/m1_16088_n7926#"
+merge "amp_via_2cut_252/m1_16088_n7926#" "amp_via_2cut_254/m1_16088_n7926#"
+merge "amp_via_2cut_254/m1_16088_n7926#" "amp_via_2cut_250/m1_16088_n7926#"
+merge "amp_via_2cut_250/m1_16088_n7926#" "amp_via_2cut_235/m1_16088_n7926#"
+merge "amp_via_2cut_235/m1_16088_n7926#" "amp_via_2cut_237/m1_16088_n7926#"
+merge "amp_via_2cut_237/m1_16088_n7926#" "amp_via_2cut_238/m1_16088_n7926#"
+merge "amp_via_2cut_238/m1_16088_n7926#" "amp_via_2cut_240/m1_16088_n7926#"
+merge "amp_via_2cut_240/m1_16088_n7926#" "amp_via_2cut_242/m1_16088_n7926#"
+merge "amp_via_2cut_242/m1_16088_n7926#" "amp_via_2cut_231/m1_16088_n7926#"
+merge "amp_via_2cut_231/m1_16088_n7926#" "amp_via_2cut_233/m1_16088_n7926#"
+merge "amp_via_2cut_233/m1_16088_n7926#" "XM20/a_1551_n318#"
+merge "XM20/a_1551_n318#" "XM20/a_1235_n318#"
+merge "XM20/a_1235_n318#" "XM20/a_919_n318#"
+merge "XM20/a_919_n318#" "XM20/a_1551_118#"
+merge "XM20/a_1551_118#" "XM20/a_1235_118#"
+merge "XM20/a_1235_118#" "XM20/a_919_118#"
+merge "XM20/a_919_118#" "XM20/a_1551_554#"
+merge "XM20/a_1551_554#" "XM20/a_1235_554#"
+merge "XM20/a_1235_554#" "XM20/a_919_554#"
+merge "XM20/a_919_554#" "amp_via_2cut_208/m1_16088_n7926#"
+merge "amp_via_2cut_208/m1_16088_n7926#" "amp_via_2cut_206/m1_16088_n7926#"
+merge "amp_via_2cut_206/m1_16088_n7926#" "amp_via_2cut_204/m1_16088_n7926#"
+merge "amp_via_2cut_204/m1_16088_n7926#" "amp_via_2cut_143/m1_16088_n7926#"
+merge "amp_via_2cut_143/m1_16088_n7926#" "amp_via_2cut_144/m1_16088_n7926#"
+merge "amp_via_2cut_144/m1_16088_n7926#" "amp_via_2cut_145/m1_16088_n7926#"
+merge "amp_via_2cut_145/m1_16088_n7926#" "amp_via_2cut_181/m1_16088_n7926#"
+merge "amp_via_2cut_181/m1_16088_n7926#" "amp_via_2cut_183/m1_16088_n7926#"
+merge "amp_via_2cut_183/m1_16088_n7926#" "amp_via_2cut_185/m1_16088_n7926#"
+merge "amp_via_2cut_185/m1_16088_n7926#" "XM20/a_603_n318#"
+merge "XM20/a_603_n318#" "XM20/a_287_n318#"
+merge "XM20/a_287_n318#" "XM20/a_n29_n318#"
+merge "XM20/a_n29_n318#" "XM20/a_n345_n318#"
+merge "XM20/a_n345_n318#" "XM20/a_n661_n318#"
+merge "XM20/a_n661_n318#" "XM20/a_n977_n318#"
+merge "XM20/a_n977_n318#" "XM20/a_n1293_n318#"
+merge "XM20/a_n1293_n318#" "XM20/a_n1609_n318#"
+merge "XM20/a_n1609_n318#" "XM20/a_603_118#"
+merge "XM20/a_603_118#" "XM20/a_287_118#"
+merge "XM20/a_287_118#" "XM20/a_n29_118#"
+merge "XM20/a_n29_118#" "XM20/a_n345_118#"
+merge "XM20/a_n345_118#" "XM20/a_n661_118#"
+merge "XM20/a_n661_118#" "XM20/a_n977_118#"
+merge "XM20/a_n977_118#" "XM20/a_n1293_118#"
+merge "XM20/a_n1293_118#" "XM20/a_n1609_118#"
+merge "XM20/a_n1609_118#" "XM20/a_603_554#"
+merge "XM20/a_603_554#" "XM20/a_287_554#"
+merge "XM20/a_287_554#" "XM20/a_n29_554#"
+merge "XM20/a_n29_554#" "XM20/a_n345_554#"
+merge "XM20/a_n345_554#" "XM20/a_n661_554#"
+merge "XM20/a_n661_554#" "XM20/a_n977_554#"
+merge "XM20/a_n977_554#" "XM20/a_n1293_554#"
+merge "XM20/a_n1293_554#" "XM20/a_n1609_554#"
+merge "XM20/a_n1609_554#" "amp_via_2cut_202/m1_16088_n7926#"
+merge "amp_via_2cut_202/m1_16088_n7926#" "amp_via_2cut_200/m1_16088_n7926#"
+merge "amp_via_2cut_200/m1_16088_n7926#" "amp_via_2cut_198/m1_16088_n7926#"
+merge "amp_via_2cut_198/m1_16088_n7926#" "amp_via_2cut_195/m1_16088_n7926#"
+merge "amp_via_2cut_195/m1_16088_n7926#" "amp_via_2cut_196/m1_16088_n7926#"
+merge "amp_via_2cut_196/m1_16088_n7926#" "amp_via_2cut_193/m1_16088_n7926#"
+merge "amp_via_2cut_193/m1_16088_n7926#" "amp_via_2cut_192/m1_16088_n7926#"
+merge "amp_via_2cut_192/m1_16088_n7926#" "amp_via_2cut_191/m1_16088_n7926#"
+merge "amp_via_2cut_191/m1_16088_n7926#" "amp_via_2cut_146/m1_16088_n7926#"
+merge "amp_via_2cut_146/m1_16088_n7926#" "amp_via_2cut_179/m1_16088_n7926#"
+merge "amp_via_2cut_179/m1_16088_n7926#" "amp_via_2cut_177/m1_16088_n7926#"
+merge "amp_via_2cut_177/m1_16088_n7926#" "amp_via_2cut_174/m1_16088_n7926#"
+merge "amp_via_2cut_174/m1_16088_n7926#" "amp_via_2cut_175/m1_16088_n7926#"
+merge "amp_via_2cut_175/m1_16088_n7926#" "amp_via_2cut_172/m1_16088_n7926#"
+merge "amp_via_2cut_172/m1_16088_n7926#" "amp_via_2cut_136/m1_16088_n7926#"
+merge "amp_via_2cut_136/m1_16088_n7926#" "amp_via_2cut_137/m1_16088_n7926#"
+merge "amp_via_2cut_137/m1_16088_n7926#" "amp_via_2cut_187/m1_16088_n7926#"
+merge "amp_via_2cut_187/m1_16088_n7926#" "amp_via_2cut_138/m1_16088_n7926#"
+merge "amp_via_2cut_138/m1_16088_n7926#" "amp_via_2cut_139/m1_16088_n7926#"
+merge "amp_via_2cut_139/m1_16088_n7926#" "amp_via_2cut_140/m1_16088_n7926#"
+merge "amp_via_2cut_140/m1_16088_n7926#" "amp_via_2cut_141/m1_16088_n7926#"
+merge "amp_via_2cut_141/m1_16088_n7926#" "amp_via_2cut_142/m1_16088_n7926#"
+merge "amp_via_2cut_142/m1_16088_n7926#" "amp_via_2cut_168/m1_16088_n7926#"
+merge "amp_via_2cut_168/m1_16088_n7926#" "amp_via_2cut_170/m1_16088_n7926#"
+merge "amp_via_2cut_170/m1_16088_n7926#" "XM20/a_1551_n1626#"
+merge "XM20/a_1551_n1626#" "XM20/a_1235_n1626#"
+merge "XM20/a_1235_n1626#" "XM20/a_919_n1626#"
+merge "XM20/a_919_n1626#" "XM20/a_1551_n1190#"
+merge "XM20/a_1551_n1190#" "XM20/a_1235_n1190#"
+merge "XM20/a_1235_n1190#" "XM20/a_919_n1190#"
+merge "XM20/a_919_n1190#" "XM20/a_1551_n754#"
+merge "XM20/a_1551_n754#" "XM20/a_1235_n754#"
+merge "XM20/a_1235_n754#" "XM20/a_919_n754#"
+merge "XM20/a_919_n754#" "amp_via_2cut_164/m1_16088_n7926#"
+merge "amp_via_2cut_164/m1_16088_n7926#" "amp_via_2cut_165/m1_16088_n7926#"
+merge "amp_via_2cut_165/m1_16088_n7926#" "amp_via_2cut_166/m1_16088_n7926#"
+merge "amp_via_2cut_166/m1_16088_n7926#" "amp_via_2cut_63/m1_16088_n7926#"
+merge "amp_via_2cut_63/m1_16088_n7926#" "amp_via_2cut_65/m1_16088_n7926#"
+merge "amp_via_2cut_65/m1_16088_n7926#" "amp_via_2cut_67/m1_16088_n7926#"
+merge "amp_via_2cut_67/m1_16088_n7926#" "amp_via_2cut_118/m1_16088_n7926#"
+merge "amp_via_2cut_118/m1_16088_n7926#" "amp_via_2cut_120/m1_16088_n7926#"
+merge "amp_via_2cut_120/m1_16088_n7926#" "amp_via_2cut_122/m1_16088_n7926#"
+merge "amp_via_2cut_122/m1_16088_n7926#" "XM20/a_1551_n2062#"
+merge "XM20/a_1551_n2062#" "amp_via_2cut_104/m1_16088_n7926#"
+merge "amp_via_2cut_104/m1_16088_n7926#" "XM20/a_1235_n2062#"
+merge "XM20/a_1235_n2062#" "amp_via_2cut_102/m1_16088_n7926#"
+merge "amp_via_2cut_102/m1_16088_n7926#" "XM20/a_919_n2062#"
+merge "XM20/a_919_n2062#" "amp_via_2cut_100/m1_16088_n7926#"
+merge "amp_via_2cut_100/m1_16088_n7926#" "XM20/a_603_n1626#"
+merge "XM20/a_603_n1626#" "XM20/a_287_n1626#"
+merge "XM20/a_287_n1626#" "XM20/a_n29_n1626#"
+merge "XM20/a_n29_n1626#" "XM20/a_n345_n1626#"
+merge "XM20/a_n345_n1626#" "XM20/a_n661_n1626#"
+merge "XM20/a_n661_n1626#" "XM20/a_n977_n1626#"
+merge "XM20/a_n977_n1626#" "XM20/a_n1293_n1626#"
+merge "XM20/a_n1293_n1626#" "XM20/a_n1609_n1626#"
+merge "XM20/a_n1609_n1626#" "XM20/a_603_n1190#"
+merge "XM20/a_603_n1190#" "XM20/a_287_n1190#"
+merge "XM20/a_287_n1190#" "XM20/a_n29_n1190#"
+merge "XM20/a_n29_n1190#" "XM20/a_n345_n1190#"
+merge "XM20/a_n345_n1190#" "XM20/a_n661_n1190#"
+merge "XM20/a_n661_n1190#" "XM20/a_n977_n1190#"
+merge "XM20/a_n977_n1190#" "XM20/a_n1293_n1190#"
+merge "XM20/a_n1293_n1190#" "XM20/a_n1609_n1190#"
+merge "XM20/a_n1609_n1190#" "XM20/a_603_n754#"
+merge "XM20/a_603_n754#" "XM20/a_287_n754#"
+merge "XM20/a_287_n754#" "XM20/a_n29_n754#"
+merge "XM20/a_n29_n754#" "XM20/a_n345_n754#"
+merge "XM20/a_n345_n754#" "XM20/a_n661_n754#"
+merge "XM20/a_n661_n754#" "XM20/a_n977_n754#"
+merge "XM20/a_n977_n754#" "XM20/a_n1293_n754#"
+merge "XM20/a_n1293_n754#" "XM20/a_n1609_n754#"
+merge "XM20/a_n1609_n754#" "amp_via_2cut_167/m1_16088_n7926#"
+merge "amp_via_2cut_167/m1_16088_n7926#" "amp_via_2cut_155/m1_16088_n7926#"
+merge "amp_via_2cut_155/m1_16088_n7926#" "amp_via_2cut_156/m1_16088_n7926#"
+merge "amp_via_2cut_156/m1_16088_n7926#" "amp_via_2cut_157/m1_16088_n7926#"
+merge "amp_via_2cut_157/m1_16088_n7926#" "amp_via_2cut_158/m1_16088_n7926#"
+merge "amp_via_2cut_158/m1_16088_n7926#" "amp_via_2cut_159/m1_16088_n7926#"
+merge "amp_via_2cut_159/m1_16088_n7926#" "amp_via_2cut_149/m1_16088_n7926#"
+merge "amp_via_2cut_149/m1_16088_n7926#" "amp_via_2cut_150/m1_16088_n7926#"
+merge "amp_via_2cut_150/m1_16088_n7926#" "amp_via_2cut_69/m1_16088_n7926#"
+merge "amp_via_2cut_69/m1_16088_n7926#" "amp_via_2cut_116/m1_16088_n7926#"
+merge "amp_via_2cut_116/m1_16088_n7926#" "amp_via_2cut_117/m1_16088_n7926#"
+merge "amp_via_2cut_117/m1_16088_n7926#" "amp_via_2cut_115/m1_16088_n7926#"
+merge "amp_via_2cut_115/m1_16088_n7926#" "amp_via_2cut_114/m1_16088_n7926#"
+merge "amp_via_2cut_114/m1_16088_n7926#" "amp_via_2cut_113/m1_16088_n7926#"
+merge "amp_via_2cut_113/m1_16088_n7926#" "amp_via_2cut_80/m1_16088_n7926#"
+merge "amp_via_2cut_80/m1_16088_n7926#" "amp_via_2cut_82/m1_16088_n7926#"
+merge "amp_via_2cut_82/m1_16088_n7926#" "amp_via_2cut_124/m1_16088_n7926#"
+merge "amp_via_2cut_124/m1_16088_n7926#" "amp_via_2cut_71/m1_16088_n7926#"
+merge "amp_via_2cut_71/m1_16088_n7926#" "amp_via_2cut_73/m1_16088_n7926#"
+merge "amp_via_2cut_73/m1_16088_n7926#" "amp_via_2cut_74/m1_16088_n7926#"
+merge "amp_via_2cut_74/m1_16088_n7926#" "amp_via_2cut_76/m1_16088_n7926#"
+merge "amp_via_2cut_76/m1_16088_n7926#" "amp_via_2cut_78/m1_16088_n7926#"
+merge "amp_via_2cut_78/m1_16088_n7926#" "amp_via_2cut_105/m1_16088_n7926#"
+merge "amp_via_2cut_105/m1_16088_n7926#" "amp_via_2cut_107/m1_16088_n7926#"
+merge "amp_via_2cut_107/m1_16088_n7926#" "XM20/a_603_n2062#"
+merge "XM20/a_603_n2062#" "amp_via_2cut_98/m1_16088_n7926#"
+merge "amp_via_2cut_98/m1_16088_n7926#" "XM20/a_287_n2062#"
+merge "XM20/a_287_n2062#" "amp_via_2cut_96/m1_16088_n7926#"
+merge "amp_via_2cut_96/m1_16088_n7926#" "XM20/a_n29_n2062#"
+merge "XM20/a_n29_n2062#" "amp_via_2cut_94/m1_16088_n7926#"
+merge "amp_via_2cut_94/m1_16088_n7926#" "XM20/a_n345_n2062#"
+merge "XM20/a_n345_n2062#" "amp_via_2cut_93/m1_16088_n7926#"
+merge "amp_via_2cut_93/m1_16088_n7926#" "XM20/a_n661_n2062#"
+merge "XM20/a_n661_n2062#" "amp_via_2cut_91/m1_16088_n7926#"
+merge "amp_via_2cut_91/m1_16088_n7926#" "XM20/a_n977_n2062#"
+merge "XM20/a_n977_n2062#" "amp_via_2cut_89/m1_16088_n7926#"
+merge "amp_via_2cut_89/m1_16088_n7926#" "XM20/a_n1293_n2062#"
+merge "XM20/a_n1293_n2062#" "amp_via_2cut_87/m1_16088_n7926#"
+merge "amp_via_2cut_87/m1_16088_n7926#" "XM20/a_n1609_n2062#"
+merge "XM20/a_n1609_n2062#" "amp_via_2cut_85/m1_16088_n7926#"
+merge "amp_via_2cut_85/m1_16088_n7926#" "XM20/a_1551_n2934#"
+merge "XM20/a_1551_n2934#" "XM20/a_1235_n2934#"
+merge "XM20/a_1235_n2934#" "XM20/a_919_n2934#"
+merge "XM20/a_919_n2934#" "XM20/a_1551_n2498#"
+merge "XM20/a_1551_n2498#" "XM20/a_1235_n2498#"
+merge "XM20/a_1235_n2498#" "XM20/a_919_n2498#"
+merge "XM20/a_919_n2498#" "amp_via_2cut_56/m1_16088_n7926#"
+merge "amp_via_2cut_56/m1_16088_n7926#" "amp_via_2cut_58/m1_16088_n7926#"
+merge "amp_via_2cut_58/m1_16088_n7926#" "amp_via_2cut_60/m1_16088_n7926#"
+merge "amp_via_2cut_60/m1_16088_n7926#" "amp_via_2cut_15/m1_16088_n7926#"
+merge "amp_via_2cut_15/m1_16088_n7926#" "amp_via_2cut_20/m1_16088_n7926#"
+merge "amp_via_2cut_20/m1_16088_n7926#" "amp_via_2cut_19/m1_16088_n7926#"
+merge "amp_via_2cut_19/m1_16088_n7926#" "XM20/a_603_n2934#"
+merge "XM20/a_603_n2934#" "XM20/a_287_n2934#"
+merge "XM20/a_287_n2934#" "XM20/a_n29_n2934#"
+merge "XM20/a_n29_n2934#" "XM20/a_n345_n2934#"
+merge "XM20/a_n345_n2934#" "XM20/a_n661_n2934#"
+merge "XM20/a_n661_n2934#" "XM20/a_n977_n2934#"
+merge "XM20/a_n977_n2934#" "XM20/a_n1293_n2934#"
+merge "XM20/a_n1293_n2934#" "XM20/a_n1609_n2934#"
+merge "XM20/a_n1609_n2934#" "XM20/a_603_n2498#"
+merge "XM20/a_603_n2498#" "XM20/a_287_n2498#"
+merge "XM20/a_287_n2498#" "XM20/a_n29_n2498#"
+merge "XM20/a_n29_n2498#" "XM20/a_n345_n2498#"
+merge "XM20/a_n345_n2498#" "XM20/a_n661_n2498#"
+merge "XM20/a_n661_n2498#" "XM20/a_n977_n2498#"
+merge "XM20/a_n977_n2498#" "XM20/a_n1293_n2498#"
+merge "XM20/a_n1293_n2498#" "XM20/a_n1609_n2498#"
+merge "XM20/a_n1609_n2498#" "amp_via_2cut_62/m1_16088_n7926#"
+merge "amp_via_2cut_62/m1_16088_n7926#" "amp_via_2cut_47/m1_16088_n7926#"
+merge "amp_via_2cut_47/m1_16088_n7926#" "amp_via_2cut_49/m1_16088_n7926#"
+merge "amp_via_2cut_49/m1_16088_n7926#" "amp_via_2cut_50/m1_16088_n7926#"
+merge "amp_via_2cut_50/m1_16088_n7926#" "amp_via_2cut_52/m1_16088_n7926#"
+merge "amp_via_2cut_52/m1_16088_n7926#" "amp_via_2cut_54/m1_16088_n7926#"
+merge "amp_via_2cut_54/m1_16088_n7926#" "amp_via_2cut_42/m1_16088_n7926#"
+merge "amp_via_2cut_42/m1_16088_n7926#" "amp_via_2cut_44/m1_16088_n7926#"
+merge "amp_via_2cut_44/m1_16088_n7926#" "amp_via_2cut_17/m1_16088_n7926#"
+merge "amp_via_2cut_17/m1_16088_n7926#" "amp_via_2cut_31/m1_16088_n7926#"
+merge "amp_via_2cut_31/m1_16088_n7926#" "amp_via_2cut_33/m1_16088_n7926#"
+merge "amp_via_2cut_33/m1_16088_n7926#" "amp_via_2cut_28/m1_16088_n7926#"
+merge "amp_via_2cut_28/m1_16088_n7926#" "amp_via_2cut_25/m1_16088_n7926#"
+merge "amp_via_2cut_25/m1_16088_n7926#" "amp_via_2cut_26/m1_16088_n7926#"
+merge "amp_via_2cut_26/m1_16088_n7926#" "amp_via_2cut_3/m1_16088_n7926#"
+merge "amp_via_2cut_3/m1_16088_n7926#" "amp_via_2cut_0/m1_16088_n7926#"
+merge "amp_via_2cut_0/m1_16088_n7926#" "XM12/a_1551_n100#"
+merge "XM12/a_1551_n100#" "XM12/a_1235_n100#"
+merge "XM12/a_1235_n100#" "XM12/a_919_n100#"
+merge "XM12/a_919_n100#" "amp_via_2cut_35/m1_16088_n7926#"
+merge "amp_via_2cut_35/m1_16088_n7926#" "amp_via_2cut_37/m1_16088_n7926#"
+merge "amp_via_2cut_37/m1_16088_n7926#" "amp_via_2cut_39/m1_16088_n7926#"
+merge "amp_via_2cut_39/m1_16088_n7926#" "XM12/a_603_n100#"
+merge "XM12/a_603_n100#" "XM12/a_287_n100#"
+merge "XM12/a_287_n100#" "XM12/a_n29_n100#"
+merge "XM12/a_n29_n100#" "XM12/a_n345_n100#"
+merge "XM12/a_n345_n100#" "XM12/a_n661_n100#"
+merge "XM12/a_n661_n100#" "XM12/a_n977_n100#"
+merge "XM12/a_n977_n100#" "XM12/a_n1293_n100#"
+merge "XM12/a_n1293_n100#" "XM12/a_n1609_n100#"
+merge "XM12/a_n1609_n100#" "amp_via_2cut_41/m1_16088_n7926#"
+merge "amp_via_2cut_41/m1_16088_n7926#" "amp_via_2cut_5/m1_16088_n7926#"
+merge "amp_via_2cut_5/m1_16088_n7926#" "amp_via_2cut_13/m1_16088_n7926#"
+merge "amp_via_2cut_13/m1_16088_n7926#" "amp_via_2cut_11/m1_16088_n7926#"
+merge "amp_via_2cut_11/m1_16088_n7926#" "amp_via_2cut_9/m1_16088_n7926#"
+merge "amp_via_2cut_9/m1_16088_n7926#" "amp_via_2cut_7/m1_16088_n7926#"
+merge "amp_via_2cut_7/m1_16088_n7926#" "amp_via_2cut_22/m1_16088_n7926#"
+merge "amp_via_2cut_22/m1_16088_n7926#" "amp_via_2cut_23/m1_16088_n7926#"
+merge "amp_via_2cut_23/m1_16088_n7926#" "amp_via_2cut_352/m1_16088_n7926#"
+merge "amp_via_2cut_352/m1_16088_n7926#" "amp_via_2cut_353/m1_16088_n7926#"
+merge "amp_via_2cut_353/m1_16088_n7926#" "m2_2159_2828#"
+merge "m2_2159_2828#" "XM1/a_29_n188#"
+merge "XM1/a_29_n188#" "m1_1846_2308#"
+merge "m1_1846_2308#" "XM27/a_187_n197#"
+merge "XM27/a_187_n197#" "XM27/a_29_n197#"
+merge "XM27/a_29_n197#" "XM9/a_29_n188#"
+merge "XM9/a_29_n188#" "XM22/a_129_n100#"
+merge "XM22/a_129_n100#" "XM22/a_n187_n100#"
+merge "XM22/a_n187_n100#" "amp_via_2cut_362/m1_16088_n7926#"
+merge "amp_via_2cut_362/m1_16088_n7926#" "amp_via_2cut_364/m1_16088_n7926#"
+merge "amp_via_2cut_364/m1_16088_n7926#" "out"
+merge "XM20/a_1451_2637#" "XM20/a_1293_2637#" -22285.3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2080720 -155728 -15616 -744 0 0 0 0 0 0 0 0
+merge "XM20/a_1293_2637#" "XM20/a_1135_2637#"
+merge "XM20/a_1135_2637#" "XM20/a_977_2637#"
+merge "XM20/a_977_2637#" "XM20/a_819_2637#"
+merge "XM20/a_819_2637#" "XM20/a_661_2637#"
+merge "XM20/a_661_2637#" "XM20/a_503_2637#"
+merge "XM20/a_503_2637#" "XM20/a_345_2637#"
+merge "XM20/a_345_2637#" "XM20/a_187_2637#"
+merge "XM20/a_187_2637#" "XM20/a_29_2637#"
+merge "XM20/a_29_2637#" "XM20/a_n129_2637#"
+merge "XM20/a_n129_2637#" "XM20/a_n287_2637#"
+merge "XM20/a_n287_2637#" "XM20/a_n445_2637#"
+merge "XM20/a_n445_2637#" "XM20/a_n603_2637#"
+merge "XM20/a_n603_2637#" "XM20/a_n761_2637#"
+merge "XM20/a_n761_2637#" "XM20/a_n919_2637#"
+merge "XM20/a_n919_2637#" "XM20/a_n1077_2637#"
+merge "XM20/a_n1077_2637#" "XM20/a_n1235_2637#"
+merge "XM20/a_n1235_2637#" "XM20/a_n1393_2637#"
+merge "XM20/a_n1393_2637#" "XM20/a_n1551_2637#"
+merge "XM20/a_n1551_2637#" "XM20/a_1451_893#"
+merge "XM20/a_1451_893#" "XM20/a_1293_893#"
+merge "XM20/a_1293_893#" "XM20/a_1135_893#"
+merge "XM20/a_1135_893#" "XM20/a_977_893#"
+merge "XM20/a_977_893#" "XM20/a_819_893#"
+merge "XM20/a_819_893#" "XM20/a_1451_1329#"
+merge "XM20/a_1451_1329#" "XM20/a_1293_1329#"
+merge "XM20/a_1293_1329#" "XM20/a_1135_1329#"
+merge "XM20/a_1135_1329#" "XM20/a_977_1329#"
+merge "XM20/a_977_1329#" "XM20/a_819_1329#"
+merge "XM20/a_819_1329#" "XM20/a_1451_1765#"
+merge "XM20/a_1451_1765#" "XM20/a_1293_1765#"
+merge "XM20/a_1293_1765#" "XM20/a_1135_1765#"
+merge "XM20/a_1135_1765#" "XM20/a_977_1765#"
+merge "XM20/a_977_1765#" "XM20/a_819_1765#"
+merge "XM20/a_819_1765#" "XM20/a_1451_2201#"
+merge "XM20/a_1451_2201#" "XM20/a_1293_2201#"
+merge "XM20/a_1293_2201#" "XM20/a_1135_2201#"
+merge "XM20/a_1135_2201#" "XM20/a_977_2201#"
+merge "XM20/a_977_2201#" "XM20/a_819_2201#"
+merge "XM20/a_819_2201#" "XM20/a_661_893#"
+merge "XM20/a_661_893#" "XM20/a_503_893#"
+merge "XM20/a_503_893#" "XM20/a_345_893#"
+merge "XM20/a_345_893#" "XM20/a_187_893#"
+merge "XM20/a_187_893#" "XM20/a_29_893#"
+merge "XM20/a_29_893#" "XM20/a_n129_893#"
+merge "XM20/a_n129_893#" "XM20/a_n287_893#"
+merge "XM20/a_n287_893#" "XM20/a_n445_893#"
+merge "XM20/a_n445_893#" "XM20/a_n603_893#"
+merge "XM20/a_n603_893#" "XM20/a_n761_893#"
+merge "XM20/a_n761_893#" "XM20/a_n919_893#"
+merge "XM20/a_n919_893#" "XM20/a_n1077_893#"
+merge "XM20/a_n1077_893#" "XM20/a_n1235_893#"
+merge "XM20/a_n1235_893#" "XM20/a_n1393_893#"
+merge "XM20/a_n1393_893#" "XM20/a_n1551_893#"
+merge "XM20/a_n1551_893#" "XM20/a_661_1329#"
+merge "XM20/a_661_1329#" "XM20/a_503_1329#"
+merge "XM20/a_503_1329#" "XM20/a_345_1329#"
+merge "XM20/a_345_1329#" "XM20/a_187_1329#"
+merge "XM20/a_187_1329#" "XM20/a_29_1329#"
+merge "XM20/a_29_1329#" "XM20/a_n129_1329#"
+merge "XM20/a_n129_1329#" "XM20/a_n287_1329#"
+merge "XM20/a_n287_1329#" "XM20/a_n445_1329#"
+merge "XM20/a_n445_1329#" "XM20/a_n603_1329#"
+merge "XM20/a_n603_1329#" "XM20/a_n761_1329#"
+merge "XM20/a_n761_1329#" "XM20/a_n919_1329#"
+merge "XM20/a_n919_1329#" "XM20/a_n1077_1329#"
+merge "XM20/a_n1077_1329#" "XM20/a_n1235_1329#"
+merge "XM20/a_n1235_1329#" "XM20/a_n1393_1329#"
+merge "XM20/a_n1393_1329#" "XM20/a_n1551_1329#"
+merge "XM20/a_n1551_1329#" "XM20/a_661_1765#"
+merge "XM20/a_661_1765#" "XM20/a_503_1765#"
+merge "XM20/a_503_1765#" "XM20/a_345_1765#"
+merge "XM20/a_345_1765#" "XM20/a_187_1765#"
+merge "XM20/a_187_1765#" "XM20/a_29_1765#"
+merge "XM20/a_29_1765#" "XM20/a_n129_1765#"
+merge "XM20/a_n129_1765#" "XM20/a_n287_1765#"
+merge "XM20/a_n287_1765#" "XM20/a_n445_1765#"
+merge "XM20/a_n445_1765#" "XM20/a_n603_1765#"
+merge "XM20/a_n603_1765#" "XM20/a_n761_1765#"
+merge "XM20/a_n761_1765#" "XM20/a_n919_1765#"
+merge "XM20/a_n919_1765#" "XM20/a_n1077_1765#"
+merge "XM20/a_n1077_1765#" "XM20/a_n1235_1765#"
+merge "XM20/a_n1235_1765#" "XM20/a_n1393_1765#"
+merge "XM20/a_n1393_1765#" "XM20/a_n1551_1765#"
+merge "XM20/a_n1551_1765#" "XM20/a_661_2201#"
+merge "XM20/a_661_2201#" "XM20/a_503_2201#"
+merge "XM20/a_503_2201#" "XM20/a_345_2201#"
+merge "XM20/a_345_2201#" "XM20/a_187_2201#"
+merge "XM20/a_187_2201#" "XM20/a_29_2201#"
+merge "XM20/a_29_2201#" "XM20/a_n129_2201#"
+merge "XM20/a_n129_2201#" "XM20/a_n287_2201#"
+merge "XM20/a_n287_2201#" "XM20/a_n445_2201#"
+merge "XM20/a_n445_2201#" "XM20/a_n603_2201#"
+merge "XM20/a_n603_2201#" "XM20/a_n761_2201#"
+merge "XM20/a_n761_2201#" "XM20/a_n919_2201#"
+merge "XM20/a_n919_2201#" "XM20/a_n1077_2201#"
+merge "XM20/a_n1077_2201#" "XM20/a_n1235_2201#"
+merge "XM20/a_n1235_2201#" "XM20/a_n1393_2201#"
+merge "XM20/a_n1393_2201#" "XM20/a_n1551_2201#"
+merge "XM20/a_n1551_2201#" "XM20/a_1451_n415#"
+merge "XM20/a_1451_n415#" "XM20/a_1293_n415#"
+merge "XM20/a_1293_n415#" "XM20/a_1135_n415#"
+merge "XM20/a_1135_n415#" "XM20/a_977_n415#"
+merge "XM20/a_977_n415#" "XM20/a_819_n415#"
+merge "XM20/a_819_n415#" "XM20/a_1451_21#"
+merge "XM20/a_1451_21#" "XM20/a_1293_21#"
+merge "XM20/a_1293_21#" "XM20/a_1135_21#"
+merge "XM20/a_1135_21#" "XM20/a_977_21#"
+merge "XM20/a_977_21#" "XM20/a_819_21#"
+merge "XM20/a_819_21#" "XM20/a_1451_457#"
+merge "XM20/a_1451_457#" "XM20/a_1293_457#"
+merge "XM20/a_1293_457#" "XM20/a_1135_457#"
+merge "XM20/a_1135_457#" "XM20/a_977_457#"
+merge "XM20/a_977_457#" "XM20/a_819_457#"
+merge "XM20/a_819_457#" "XM20/a_661_n415#"
+merge "XM20/a_661_n415#" "XM20/a_503_n415#"
+merge "XM20/a_503_n415#" "XM20/a_345_n415#"
+merge "XM20/a_345_n415#" "XM20/a_187_n415#"
+merge "XM20/a_187_n415#" "XM20/a_29_n415#"
+merge "XM20/a_29_n415#" "XM20/a_n129_n415#"
+merge "XM20/a_n129_n415#" "XM20/a_n287_n415#"
+merge "XM20/a_n287_n415#" "XM20/a_n445_n415#"
+merge "XM20/a_n445_n415#" "XM20/a_n603_n415#"
+merge "XM20/a_n603_n415#" "XM20/a_n761_n415#"
+merge "XM20/a_n761_n415#" "XM20/a_n919_n415#"
+merge "XM20/a_n919_n415#" "XM20/a_n1077_n415#"
+merge "XM20/a_n1077_n415#" "XM20/a_n1235_n415#"
+merge "XM20/a_n1235_n415#" "XM20/a_n1393_n415#"
+merge "XM20/a_n1393_n415#" "XM20/a_n1551_n415#"
+merge "XM20/a_n1551_n415#" "XM20/a_661_21#"
+merge "XM20/a_661_21#" "XM20/a_503_21#"
+merge "XM20/a_503_21#" "XM20/a_345_21#"
+merge "XM20/a_345_21#" "XM20/a_187_21#"
+merge "XM20/a_187_21#" "XM20/a_29_21#"
+merge "XM20/a_29_21#" "XM20/a_n129_21#"
+merge "XM20/a_n129_21#" "XM20/a_n287_21#"
+merge "XM20/a_n287_21#" "XM20/a_n445_21#"
+merge "XM20/a_n445_21#" "XM20/a_n603_21#"
+merge "XM20/a_n603_21#" "XM20/a_n761_21#"
+merge "XM20/a_n761_21#" "XM20/a_n919_21#"
+merge "XM20/a_n919_21#" "XM20/a_n1077_21#"
+merge "XM20/a_n1077_21#" "XM20/a_n1235_21#"
+merge "XM20/a_n1235_21#" "XM20/a_n1393_21#"
+merge "XM20/a_n1393_21#" "XM20/a_n1551_21#"
+merge "XM20/a_n1551_21#" "XM20/a_661_457#"
+merge "XM20/a_661_457#" "XM20/a_503_457#"
+merge "XM20/a_503_457#" "XM20/a_345_457#"
+merge "XM20/a_345_457#" "XM20/a_187_457#"
+merge "XM20/a_187_457#" "XM20/a_29_457#"
+merge "XM20/a_29_457#" "XM20/a_n129_457#"
+merge "XM20/a_n129_457#" "XM20/a_n287_457#"
+merge "XM20/a_n287_457#" "XM20/a_n445_457#"
+merge "XM20/a_n445_457#" "XM20/a_n603_457#"
+merge "XM20/a_n603_457#" "XM20/a_n761_457#"
+merge "XM20/a_n761_457#" "XM20/a_n919_457#"
+merge "XM20/a_n919_457#" "XM20/a_n1077_457#"
+merge "XM20/a_n1077_457#" "XM20/a_n1235_457#"
+merge "XM20/a_n1235_457#" "XM20/a_n1393_457#"
+merge "XM20/a_n1393_457#" "XM20/a_n1551_457#"
+merge "XM20/a_n1551_457#" "XM20/a_1451_n1723#"
+merge "XM20/a_1451_n1723#" "XM20/a_1293_n1723#"
+merge "XM20/a_1293_n1723#" "XM20/a_1135_n1723#"
+merge "XM20/a_1135_n1723#" "XM20/a_977_n1723#"
+merge "XM20/a_977_n1723#" "XM20/a_819_n1723#"
+merge "XM20/a_819_n1723#" "XM20/a_1451_n1287#"
+merge "XM20/a_1451_n1287#" "XM20/a_1293_n1287#"
+merge "XM20/a_1293_n1287#" "XM20/a_1135_n1287#"
+merge "XM20/a_1135_n1287#" "XM20/a_977_n1287#"
+merge "XM20/a_977_n1287#" "XM20/a_819_n1287#"
+merge "XM20/a_819_n1287#" "XM20/a_1451_n851#"
+merge "XM20/a_1451_n851#" "XM20/a_1293_n851#"
+merge "XM20/a_1293_n851#" "XM20/a_1135_n851#"
+merge "XM20/a_1135_n851#" "XM20/a_977_n851#"
+merge "XM20/a_977_n851#" "XM20/a_819_n851#"
+merge "XM20/a_819_n851#" "XM20/a_661_n1723#"
+merge "XM20/a_661_n1723#" "XM20/a_503_n1723#"
+merge "XM20/a_503_n1723#" "XM20/a_345_n1723#"
+merge "XM20/a_345_n1723#" "XM20/a_187_n1723#"
+merge "XM20/a_187_n1723#" "XM20/a_29_n1723#"
+merge "XM20/a_29_n1723#" "XM20/a_n129_n1723#"
+merge "XM20/a_n129_n1723#" "XM20/a_n287_n1723#"
+merge "XM20/a_n287_n1723#" "XM20/a_n445_n1723#"
+merge "XM20/a_n445_n1723#" "XM20/a_n603_n1723#"
+merge "XM20/a_n603_n1723#" "XM20/a_n761_n1723#"
+merge "XM20/a_n761_n1723#" "XM20/a_n919_n1723#"
+merge "XM20/a_n919_n1723#" "XM20/a_n1077_n1723#"
+merge "XM20/a_n1077_n1723#" "XM20/a_n1235_n1723#"
+merge "XM20/a_n1235_n1723#" "XM20/a_n1393_n1723#"
+merge "XM20/a_n1393_n1723#" "XM20/a_n1551_n1723#"
+merge "XM20/a_n1551_n1723#" "XM20/a_661_n1287#"
+merge "XM20/a_661_n1287#" "XM20/a_503_n1287#"
+merge "XM20/a_503_n1287#" "XM20/a_345_n1287#"
+merge "XM20/a_345_n1287#" "XM20/a_187_n1287#"
+merge "XM20/a_187_n1287#" "XM20/a_29_n1287#"
+merge "XM20/a_29_n1287#" "XM20/a_n129_n1287#"
+merge "XM20/a_n129_n1287#" "XM20/a_n287_n1287#"
+merge "XM20/a_n287_n1287#" "XM20/a_n445_n1287#"
+merge "XM20/a_n445_n1287#" "XM20/a_n603_n1287#"
+merge "XM20/a_n603_n1287#" "XM20/a_n761_n1287#"
+merge "XM20/a_n761_n1287#" "XM20/a_n919_n1287#"
+merge "XM20/a_n919_n1287#" "XM20/a_n1077_n1287#"
+merge "XM20/a_n1077_n1287#" "XM20/a_n1235_n1287#"
+merge "XM20/a_n1235_n1287#" "XM20/a_n1393_n1287#"
+merge "XM20/a_n1393_n1287#" "XM20/a_n1551_n1287#"
+merge "XM20/a_n1551_n1287#" "XM20/a_661_n851#"
+merge "XM20/a_661_n851#" "XM20/a_503_n851#"
+merge "XM20/a_503_n851#" "XM20/a_345_n851#"
+merge "XM20/a_345_n851#" "XM20/a_187_n851#"
+merge "XM20/a_187_n851#" "XM20/a_29_n851#"
+merge "XM20/a_29_n851#" "XM20/a_n129_n851#"
+merge "XM20/a_n129_n851#" "XM20/a_n287_n851#"
+merge "XM20/a_n287_n851#" "XM20/a_n445_n851#"
+merge "XM20/a_n445_n851#" "XM20/a_n603_n851#"
+merge "XM20/a_n603_n851#" "XM20/a_n761_n851#"
+merge "XM20/a_n761_n851#" "XM20/a_n919_n851#"
+merge "XM20/a_n919_n851#" "XM20/a_n1077_n851#"
+merge "XM20/a_n1077_n851#" "XM20/a_n1235_n851#"
+merge "XM20/a_n1235_n851#" "XM20/a_n1393_n851#"
+merge "XM20/a_n1393_n851#" "XM20/a_n1551_n851#"
+merge "XM20/a_n1551_n851#" "XM20/a_1451_n3031#"
+merge "XM20/a_1451_n3031#" "XM20/a_1293_n3031#"
+merge "XM20/a_1293_n3031#" "XM20/a_1135_n3031#"
+merge "XM20/a_1135_n3031#" "XM20/a_977_n3031#"
+merge "XM20/a_977_n3031#" "XM20/a_819_n3031#"
+merge "XM20/a_819_n3031#" "XM20/a_1451_n2595#"
+merge "XM20/a_1451_n2595#" "XM20/a_1293_n2595#"
+merge "XM20/a_1293_n2595#" "XM20/a_1135_n2595#"
+merge "XM20/a_1135_n2595#" "XM20/a_977_n2595#"
+merge "XM20/a_977_n2595#" "XM20/a_819_n2595#"
+merge "XM20/a_819_n2595#" "XM20/a_1451_n2159#"
+merge "XM20/a_1451_n2159#" "XM20/a_1293_n2159#"
+merge "XM20/a_1293_n2159#" "XM20/a_1135_n2159#"
+merge "XM20/a_1135_n2159#" "XM20/a_977_n2159#"
+merge "XM20/a_977_n2159#" "XM20/a_819_n2159#"
+merge "XM20/a_819_n2159#" "XM20/a_661_n3031#"
+merge "XM20/a_661_n3031#" "XM20/a_503_n3031#"
+merge "XM20/a_503_n3031#" "XM20/a_345_n3031#"
+merge "XM20/a_345_n3031#" "XM20/a_187_n3031#"
+merge "XM20/a_187_n3031#" "XM20/a_29_n3031#"
+merge "XM20/a_29_n3031#" "XM20/a_n129_n3031#"
+merge "XM20/a_n129_n3031#" "XM20/a_n287_n3031#"
+merge "XM20/a_n287_n3031#" "XM20/a_n445_n3031#"
+merge "XM20/a_n445_n3031#" "XM20/a_n603_n3031#"
+merge "XM20/a_n603_n3031#" "XM20/a_n761_n3031#"
+merge "XM20/a_n761_n3031#" "XM20/a_n919_n3031#"
+merge "XM20/a_n919_n3031#" "XM20/a_n1077_n3031#"
+merge "XM20/a_n1077_n3031#" "XM20/a_n1235_n3031#"
+merge "XM20/a_n1235_n3031#" "XM20/a_n1393_n3031#"
+merge "XM20/a_n1393_n3031#" "XM20/a_n1551_n3031#"
+merge "XM20/a_n1551_n3031#" "XM20/a_661_n2595#"
+merge "XM20/a_661_n2595#" "XM20/a_503_n2595#"
+merge "XM20/a_503_n2595#" "XM20/a_345_n2595#"
+merge "XM20/a_345_n2595#" "XM20/a_187_n2595#"
+merge "XM20/a_187_n2595#" "XM20/a_29_n2595#"
+merge "XM20/a_29_n2595#" "XM20/a_n129_n2595#"
+merge "XM20/a_n129_n2595#" "XM20/a_n287_n2595#"
+merge "XM20/a_n287_n2595#" "XM20/a_n445_n2595#"
+merge "XM20/a_n445_n2595#" "XM20/a_n603_n2595#"
+merge "XM20/a_n603_n2595#" "XM20/a_n761_n2595#"
+merge "XM20/a_n761_n2595#" "XM20/a_n919_n2595#"
+merge "XM20/a_n919_n2595#" "XM20/a_n1077_n2595#"
+merge "XM20/a_n1077_n2595#" "XM20/a_n1235_n2595#"
+merge "XM20/a_n1235_n2595#" "XM20/a_n1393_n2595#"
+merge "XM20/a_n1393_n2595#" "XM20/a_n1551_n2595#"
+merge "XM20/a_n1551_n2595#" "XM20/a_661_n2159#"
+merge "XM20/a_661_n2159#" "XM20/a_503_n2159#"
+merge "XM20/a_503_n2159#" "XM20/a_345_n2159#"
+merge "XM20/a_345_n2159#" "XM20/a_187_n2159#"
+merge "XM20/a_187_n2159#" "XM20/a_29_n2159#"
+merge "XM20/a_29_n2159#" "XM20/a_n129_n2159#"
+merge "XM20/a_n129_n2159#" "XM20/a_n287_n2159#"
+merge "XM20/a_n287_n2159#" "XM20/a_n445_n2159#"
+merge "XM20/a_n445_n2159#" "XM20/a_n603_n2159#"
+merge "XM20/a_n603_n2159#" "XM20/a_n761_n2159#"
+merge "XM20/a_n761_n2159#" "XM20/a_n919_n2159#"
+merge "XM20/a_n919_n2159#" "XM20/a_n1077_n2159#"
+merge "XM20/a_n1077_n2159#" "XM20/a_n1235_n2159#"
+merge "XM20/a_n1235_n2159#" "XM20/a_n1393_n2159#"
+merge "XM20/a_n1393_n2159#" "XM20/a_n1551_n2159#"
+merge "XM20/a_n1551_n2159#" "XM5/a_n187_n100#"
+merge "XM5/a_n187_n100#" "amp_via_2cut_327/m1_16088_n7926#"
+merge "amp_via_2cut_327/m1_16088_n7926#" "amp_via_2cut_345/m1_16088_n7926#"
+merge "amp_via_2cut_345/m1_16088_n7926#" "m1_505_3709#"
+merge "m1_505_3709#" "XM1/a_n187_n100#"
+merge "XM20/a_1393_2298#" "XM20/a_1077_2298#" -199045 0 0 -18177017 -16014 -13997350 -84172 0 0 0 0 0 0 -1876566 -56318 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3340312 -120522 -2985933 -94551 -571360 -36512 0 0 0 0 0 0 0 0
+merge "XM20/a_1077_2298#" "XM20/a_761_2298#"
+merge "XM20/a_761_2298#" "XM20/a_1393_2734#"
+merge "XM20/a_1393_2734#" "XM20/a_1077_2734#"
+merge "XM20/a_1077_2734#" "XM20/a_761_2734#"
+merge "XM20/a_761_2734#" "amp_via_2cut_287/m1_16088_n7926#"
+merge "amp_via_2cut_287/m1_16088_n7926#" "amp_via_2cut_289/m1_16088_n7926#"
+merge "amp_via_2cut_289/m1_16088_n7926#" "amp_via_2cut_308/m1_16088_n7926#"
+merge "amp_via_2cut_308/m1_16088_n7926#" "amp_via_2cut_310/m1_16088_n7926#"
+merge "amp_via_2cut_310/m1_16088_n7926#" "XM20/a_445_2298#"
+merge "XM20/a_445_2298#" "XM20/a_129_2298#"
+merge "XM20/a_129_2298#" "XM20/a_n187_2298#"
+merge "XM20/a_n187_2298#" "XM20/a_n503_2298#"
+merge "XM20/a_n503_2298#" "XM20/a_n819_2298#"
+merge "XM20/a_n819_2298#" "XM20/a_n1135_2298#"
+merge "XM20/a_n1135_2298#" "XM20/a_n1451_2298#"
+merge "XM20/a_n1451_2298#" "XM20/a_445_2734#"
+merge "XM20/a_445_2734#" "XM20/a_129_2734#"
+merge "XM20/a_129_2734#" "XM20/a_n187_2734#"
+merge "XM20/a_n187_2734#" "XM20/a_n503_2734#"
+merge "XM20/a_n503_2734#" "XM20/a_n819_2734#"
+merge "XM20/a_n819_2734#" "XM20/a_n1135_2734#"
+merge "XM20/a_n1135_2734#" "XM20/a_n1451_2734#"
+merge "XM20/a_n1451_2734#" "amp_via_2cut_291/m1_16088_n7926#"
+merge "amp_via_2cut_291/m1_16088_n7926#" "amp_via_2cut_293/m1_16088_n7926#"
+merge "amp_via_2cut_293/m1_16088_n7926#" "amp_via_2cut_278/m1_16088_n7926#"
+merge "amp_via_2cut_278/m1_16088_n7926#" "amp_via_2cut_281/m1_16088_n7926#"
+merge "amp_via_2cut_281/m1_16088_n7926#" "amp_via_2cut_283/m1_16088_n7926#"
+merge "amp_via_2cut_283/m1_16088_n7926#" "amp_via_2cut_285/m1_16088_n7926#"
+merge "amp_via_2cut_285/m1_16088_n7926#" "amp_via_2cut_274/m1_16088_n7926#"
+merge "amp_via_2cut_274/m1_16088_n7926#" "amp_via_2cut_276/m1_16088_n7926#"
+merge "amp_via_2cut_276/m1_16088_n7926#" "amp_via_2cut_312/m1_16088_n7926#"
+merge "amp_via_2cut_312/m1_16088_n7926#" "amp_via_2cut_314/m1_16088_n7926#"
+merge "amp_via_2cut_314/m1_16088_n7926#" "amp_via_2cut_299/m1_16088_n7926#"
+merge "amp_via_2cut_299/m1_16088_n7926#" "amp_via_2cut_302/m1_16088_n7926#"
+merge "amp_via_2cut_302/m1_16088_n7926#" "amp_via_2cut_304/m1_16088_n7926#"
+merge "amp_via_2cut_304/m1_16088_n7926#" "amp_via_2cut_306/m1_16088_n7926#"
+merge "amp_via_2cut_306/m1_16088_n7926#" "amp_via_2cut_295/m1_16088_n7926#"
+merge "amp_via_2cut_295/m1_16088_n7926#" "amp_via_2cut_297/m1_16088_n7926#"
+merge "amp_via_2cut_297/m1_16088_n7926#" "XM20/a_1393_990#"
+merge "XM20/a_1393_990#" "XM20/a_1077_990#"
+merge "XM20/a_1077_990#" "XM20/a_761_990#"
+merge "XM20/a_761_990#" "XM20/a_1393_1426#"
+merge "XM20/a_1393_1426#" "XM20/a_1077_1426#"
+merge "XM20/a_1077_1426#" "XM20/a_761_1426#"
+merge "XM20/a_761_1426#" "XM20/a_1393_1862#"
+merge "XM20/a_1393_1862#" "XM20/a_1077_1862#"
+merge "XM20/a_1077_1862#" "XM20/a_761_1862#"
+merge "XM20/a_761_1862#" "amp_via_2cut_224/m1_16088_n7926#"
+merge "amp_via_2cut_224/m1_16088_n7926#" "amp_via_2cut_226/m1_16088_n7926#"
+merge "amp_via_2cut_226/m1_16088_n7926#" "amp_via_2cut_266/m1_16088_n7926#"
+merge "amp_via_2cut_266/m1_16088_n7926#" "amp_via_2cut_268/m1_16088_n7926#"
+merge "amp_via_2cut_268/m1_16088_n7926#" "amp_via_2cut_245/m1_16088_n7926#"
+merge "amp_via_2cut_245/m1_16088_n7926#" "amp_via_2cut_247/m1_16088_n7926#"
+merge "amp_via_2cut_247/m1_16088_n7926#" "XM20/a_445_990#"
+merge "XM20/a_445_990#" "XM20/a_129_990#"
+merge "XM20/a_129_990#" "XM20/a_n187_990#"
+merge "XM20/a_n187_990#" "XM20/a_n503_990#"
+merge "XM20/a_n503_990#" "XM20/a_n819_990#"
+merge "XM20/a_n819_990#" "XM20/a_n1135_990#"
+merge "XM20/a_n1135_990#" "XM20/a_n1451_990#"
+merge "XM20/a_n1451_990#" "XM20/a_445_1426#"
+merge "XM20/a_445_1426#" "XM20/a_129_1426#"
+merge "XM20/a_129_1426#" "XM20/a_n187_1426#"
+merge "XM20/a_n187_1426#" "XM20/a_n503_1426#"
+merge "XM20/a_n503_1426#" "XM20/a_n819_1426#"
+merge "XM20/a_n819_1426#" "XM20/a_n1135_1426#"
+merge "XM20/a_n1135_1426#" "XM20/a_n1451_1426#"
+merge "XM20/a_n1451_1426#" "XM20/a_445_1862#"
+merge "XM20/a_445_1862#" "XM20/a_129_1862#"
+merge "XM20/a_129_1862#" "XM20/a_n187_1862#"
+merge "XM20/a_n187_1862#" "XM20/a_n503_1862#"
+merge "XM20/a_n503_1862#" "XM20/a_n819_1862#"
+merge "XM20/a_n819_1862#" "XM20/a_n1135_1862#"
+merge "XM20/a_n1135_1862#" "XM20/a_n1451_1862#"
+merge "XM20/a_n1451_1862#" "amp_via_2cut_228/m1_16088_n7926#"
+merge "amp_via_2cut_228/m1_16088_n7926#" "amp_via_2cut_230/m1_16088_n7926#"
+merge "amp_via_2cut_230/m1_16088_n7926#" "amp_via_2cut_263/m1_16088_n7926#"
+merge "amp_via_2cut_263/m1_16088_n7926#" "amp_via_2cut_261/m1_16088_n7926#"
+merge "amp_via_2cut_261/m1_16088_n7926#" "amp_via_2cut_259/m1_16088_n7926#"
+merge "amp_via_2cut_259/m1_16088_n7926#" "amp_via_2cut_257/m1_16088_n7926#"
+merge "amp_via_2cut_257/m1_16088_n7926#" "amp_via_2cut_211/m1_16088_n7926#"
+merge "amp_via_2cut_211/m1_16088_n7926#" "amp_via_2cut_213/m1_16088_n7926#"
+merge "amp_via_2cut_213/m1_16088_n7926#" "amp_via_2cut_270/m1_16088_n7926#"
+merge "amp_via_2cut_270/m1_16088_n7926#" "amp_via_2cut_272/m1_16088_n7926#"
+merge "amp_via_2cut_272/m1_16088_n7926#" "amp_via_2cut_215/m1_16088_n7926#"
+merge "amp_via_2cut_215/m1_16088_n7926#" "amp_via_2cut_218/m1_16088_n7926#"
+merge "amp_via_2cut_218/m1_16088_n7926#" "amp_via_2cut_220/m1_16088_n7926#"
+merge "amp_via_2cut_220/m1_16088_n7926#" "amp_via_2cut_222/m1_16088_n7926#"
+merge "amp_via_2cut_222/m1_16088_n7926#" "amp_via_2cut_253/m1_16088_n7926#"
+merge "amp_via_2cut_253/m1_16088_n7926#" "amp_via_2cut_255/m1_16088_n7926#"
+merge "amp_via_2cut_255/m1_16088_n7926#" "amp_via_2cut_249/m1_16088_n7926#"
+merge "amp_via_2cut_249/m1_16088_n7926#" "amp_via_2cut_251/m1_16088_n7926#"
+merge "amp_via_2cut_251/m1_16088_n7926#" "amp_via_2cut_236/m1_16088_n7926#"
+merge "amp_via_2cut_236/m1_16088_n7926#" "amp_via_2cut_239/m1_16088_n7926#"
+merge "amp_via_2cut_239/m1_16088_n7926#" "amp_via_2cut_241/m1_16088_n7926#"
+merge "amp_via_2cut_241/m1_16088_n7926#" "amp_via_2cut_243/m1_16088_n7926#"
+merge "amp_via_2cut_243/m1_16088_n7926#" "amp_via_2cut_232/m1_16088_n7926#"
+merge "amp_via_2cut_232/m1_16088_n7926#" "amp_via_2cut_234/m1_16088_n7926#"
+merge "amp_via_2cut_234/m1_16088_n7926#" "XM20/a_1393_n318#"
+merge "XM20/a_1393_n318#" "XM20/a_1077_n318#"
+merge "XM20/a_1077_n318#" "XM20/a_761_n318#"
+merge "XM20/a_761_n318#" "XM20/a_1393_118#"
+merge "XM20/a_1393_118#" "XM20/a_1077_118#"
+merge "XM20/a_1077_118#" "XM20/a_761_118#"
+merge "XM20/a_761_118#" "XM20/a_1393_554#"
+merge "XM20/a_1393_554#" "XM20/a_1077_554#"
+merge "XM20/a_1077_554#" "XM20/a_761_554#"
+merge "XM20/a_761_554#" "amp_via_2cut_209/m1_16088_n7926#"
+merge "amp_via_2cut_209/m1_16088_n7926#" "amp_via_2cut_207/m1_16088_n7926#"
+merge "amp_via_2cut_207/m1_16088_n7926#" "amp_via_2cut_160/m1_16088_n7926#"
+merge "amp_via_2cut_160/m1_16088_n7926#" "amp_via_2cut_161/m1_16088_n7926#"
+merge "amp_via_2cut_161/m1_16088_n7926#" "amp_via_2cut_182/m1_16088_n7926#"
+merge "amp_via_2cut_182/m1_16088_n7926#" "amp_via_2cut_184/m1_16088_n7926#"
+merge "amp_via_2cut_184/m1_16088_n7926#" "XM20/a_445_n318#"
+merge "XM20/a_445_n318#" "XM20/a_129_n318#"
+merge "XM20/a_129_n318#" "XM20/a_n187_n318#"
+merge "XM20/a_n187_n318#" "XM20/a_n503_n318#"
+merge "XM20/a_n503_n318#" "XM20/a_n819_n318#"
+merge "XM20/a_n819_n318#" "XM20/a_n1135_n318#"
+merge "XM20/a_n1135_n318#" "XM20/a_n1451_n318#"
+merge "XM20/a_n1451_n318#" "XM20/a_445_118#"
+merge "XM20/a_445_118#" "XM20/a_129_118#"
+merge "XM20/a_129_118#" "XM20/a_n187_118#"
+merge "XM20/a_n187_118#" "XM20/a_n503_118#"
+merge "XM20/a_n503_118#" "XM20/a_n819_118#"
+merge "XM20/a_n819_118#" "XM20/a_n1135_118#"
+merge "XM20/a_n1135_118#" "XM20/a_n1451_118#"
+merge "XM20/a_n1451_118#" "XM20/a_445_554#"
+merge "XM20/a_445_554#" "XM20/a_129_554#"
+merge "XM20/a_129_554#" "XM20/a_n187_554#"
+merge "XM20/a_n187_554#" "XM20/a_n503_554#"
+merge "XM20/a_n503_554#" "XM20/a_n819_554#"
+merge "XM20/a_n819_554#" "XM20/a_n1135_554#"
+merge "XM20/a_n1135_554#" "XM20/a_n1451_554#"
+merge "XM20/a_n1451_554#" "amp_via_2cut_205/m1_16088_n7926#"
+merge "amp_via_2cut_205/m1_16088_n7926#" "amp_via_2cut_203/m1_16088_n7926#"
+merge "amp_via_2cut_203/m1_16088_n7926#" "amp_via_2cut_201/m1_16088_n7926#"
+merge "amp_via_2cut_201/m1_16088_n7926#" "amp_via_2cut_199/m1_16088_n7926#"
+merge "amp_via_2cut_199/m1_16088_n7926#" "amp_via_2cut_197/m1_16088_n7926#"
+merge "amp_via_2cut_197/m1_16088_n7926#" "amp_via_2cut_194/m1_16088_n7926#"
+merge "amp_via_2cut_194/m1_16088_n7926#" "amp_via_2cut_189/m1_16088_n7926#"
+merge "amp_via_2cut_189/m1_16088_n7926#" "amp_via_2cut_190/m1_16088_n7926#"
+merge "amp_via_2cut_190/m1_16088_n7926#" "amp_via_2cut_162/m1_16088_n7926#"
+merge "amp_via_2cut_162/m1_16088_n7926#" "amp_via_2cut_163/m1_16088_n7926#"
+merge "amp_via_2cut_163/m1_16088_n7926#" "amp_via_2cut_180/m1_16088_n7926#"
+merge "amp_via_2cut_180/m1_16088_n7926#" "amp_via_2cut_178/m1_16088_n7926#"
+merge "amp_via_2cut_178/m1_16088_n7926#" "amp_via_2cut_176/m1_16088_n7926#"
+merge "amp_via_2cut_176/m1_16088_n7926#" "amp_via_2cut_173/m1_16088_n7926#"
+merge "amp_via_2cut_173/m1_16088_n7926#" "amp_via_2cut_147/m1_16088_n7926#"
+merge "amp_via_2cut_147/m1_16088_n7926#" "amp_via_2cut_148/m1_16088_n7926#"
+merge "amp_via_2cut_148/m1_16088_n7926#" "amp_via_2cut_186/m1_16088_n7926#"
+merge "amp_via_2cut_186/m1_16088_n7926#" "amp_via_2cut_188/m1_16088_n7926#"
+merge "amp_via_2cut_188/m1_16088_n7926#" "amp_via_2cut_151/m1_16088_n7926#"
+merge "amp_via_2cut_151/m1_16088_n7926#" "amp_via_2cut_152/m1_16088_n7926#"
+merge "amp_via_2cut_152/m1_16088_n7926#" "amp_via_2cut_153/m1_16088_n7926#"
+merge "amp_via_2cut_153/m1_16088_n7926#" "amp_via_2cut_154/m1_16088_n7926#"
+merge "amp_via_2cut_154/m1_16088_n7926#" "amp_via_2cut_169/m1_16088_n7926#"
+merge "amp_via_2cut_169/m1_16088_n7926#" "amp_via_2cut_171/m1_16088_n7926#"
+merge "amp_via_2cut_171/m1_16088_n7926#" "XM20/a_1393_n1626#"
+merge "XM20/a_1393_n1626#" "XM20/a_1077_n1626#"
+merge "XM20/a_1077_n1626#" "XM20/a_761_n1626#"
+merge "XM20/a_761_n1626#" "XM20/a_1393_n1190#"
+merge "XM20/a_1393_n1190#" "XM20/a_1077_n1190#"
+merge "XM20/a_1077_n1190#" "XM20/a_761_n1190#"
+merge "XM20/a_761_n1190#" "XM20/a_1393_n754#"
+merge "XM20/a_1393_n754#" "XM20/a_1077_n754#"
+merge "XM20/a_1077_n754#" "XM20/a_761_n754#"
+merge "XM20/a_761_n754#" "amp_via_2cut_135/m1_16088_n7926#"
+merge "amp_via_2cut_135/m1_16088_n7926#" "amp_via_2cut_134/m1_16088_n7926#"
+merge "amp_via_2cut_134/m1_16088_n7926#" "amp_via_2cut_64/m1_16088_n7926#"
+merge "amp_via_2cut_64/m1_16088_n7926#" "amp_via_2cut_66/m1_16088_n7926#"
+merge "amp_via_2cut_66/m1_16088_n7926#" "amp_via_2cut_119/m1_16088_n7926#"
+merge "amp_via_2cut_119/m1_16088_n7926#" "amp_via_2cut_121/m1_16088_n7926#"
+merge "amp_via_2cut_121/m1_16088_n7926#" "XM20/a_445_n1626#"
+merge "XM20/a_445_n1626#" "XM20/a_129_n1626#"
+merge "XM20/a_129_n1626#" "XM20/a_n187_n1626#"
+merge "XM20/a_n187_n1626#" "XM20/a_n503_n1626#"
+merge "XM20/a_n503_n1626#" "XM20/a_n819_n1626#"
+merge "XM20/a_n819_n1626#" "XM20/a_n1135_n1626#"
+merge "XM20/a_n1135_n1626#" "XM20/a_n1451_n1626#"
+merge "XM20/a_n1451_n1626#" "XM20/a_445_n1190#"
+merge "XM20/a_445_n1190#" "XM20/a_129_n1190#"
+merge "XM20/a_129_n1190#" "XM20/a_n187_n1190#"
+merge "XM20/a_n187_n1190#" "XM20/a_n503_n1190#"
+merge "XM20/a_n503_n1190#" "XM20/a_n819_n1190#"
+merge "XM20/a_n819_n1190#" "XM20/a_n1135_n1190#"
+merge "XM20/a_n1135_n1190#" "XM20/a_n1451_n1190#"
+merge "XM20/a_n1451_n1190#" "XM20/a_445_n754#"
+merge "XM20/a_445_n754#" "XM20/a_129_n754#"
+merge "XM20/a_129_n754#" "XM20/a_n187_n754#"
+merge "XM20/a_n187_n754#" "XM20/a_n503_n754#"
+merge "XM20/a_n503_n754#" "XM20/a_n819_n754#"
+merge "XM20/a_n819_n754#" "XM20/a_n1135_n754#"
+merge "XM20/a_n1135_n754#" "XM20/a_n1451_n754#"
+merge "XM20/a_n1451_n754#" "amp_via_2cut_133/m1_16088_n7926#"
+merge "amp_via_2cut_133/m1_16088_n7926#" "amp_via_2cut_132/m1_16088_n7926#"
+merge "amp_via_2cut_132/m1_16088_n7926#" "amp_via_2cut_131/m1_16088_n7926#"
+merge "amp_via_2cut_131/m1_16088_n7926#" "amp_via_2cut_130/m1_16088_n7926#"
+merge "amp_via_2cut_130/m1_16088_n7926#" "amp_via_2cut_129/m1_16088_n7926#"
+merge "amp_via_2cut_129/m1_16088_n7926#" "amp_via_2cut_128/m1_16088_n7926#"
+merge "amp_via_2cut_128/m1_16088_n7926#" "amp_via_2cut_127/m1_16088_n7926#"
+merge "amp_via_2cut_127/m1_16088_n7926#" "amp_via_2cut_126/m1_16088_n7926#"
+merge "amp_via_2cut_126/m1_16088_n7926#" "amp_via_2cut_68/m1_16088_n7926#"
+merge "amp_via_2cut_68/m1_16088_n7926#" "amp_via_2cut_70/m1_16088_n7926#"
+merge "amp_via_2cut_70/m1_16088_n7926#" "amp_via_2cut_112/m1_16088_n7926#"
+merge "amp_via_2cut_112/m1_16088_n7926#" "amp_via_2cut_111/m1_16088_n7926#"
+merge "amp_via_2cut_111/m1_16088_n7926#" "amp_via_2cut_110/m1_16088_n7926#"
+merge "amp_via_2cut_110/m1_16088_n7926#" "amp_via_2cut_109/m1_16088_n7926#"
+merge "amp_via_2cut_109/m1_16088_n7926#" "amp_via_2cut_81/m1_16088_n7926#"
+merge "amp_via_2cut_81/m1_16088_n7926#" "amp_via_2cut_83/m1_16088_n7926#"
+merge "amp_via_2cut_83/m1_16088_n7926#" "amp_via_2cut_123/m1_16088_n7926#"
+merge "amp_via_2cut_123/m1_16088_n7926#" "amp_via_2cut_125/m1_16088_n7926#"
+merge "amp_via_2cut_125/m1_16088_n7926#" "amp_via_2cut_72/m1_16088_n7926#"
+merge "amp_via_2cut_72/m1_16088_n7926#" "amp_via_2cut_75/m1_16088_n7926#"
+merge "amp_via_2cut_75/m1_16088_n7926#" "amp_via_2cut_77/m1_16088_n7926#"
+merge "amp_via_2cut_77/m1_16088_n7926#" "amp_via_2cut_79/m1_16088_n7926#"
+merge "amp_via_2cut_79/m1_16088_n7926#" "amp_via_2cut_106/m1_16088_n7926#"
+merge "amp_via_2cut_106/m1_16088_n7926#" "amp_via_2cut_108/m1_16088_n7926#"
+merge "amp_via_2cut_108/m1_16088_n7926#" "XM20/a_1393_n2934#"
+merge "XM20/a_1393_n2934#" "XM20/a_1077_n2934#"
+merge "XM20/a_1077_n2934#" "XM20/a_761_n2934#"
+merge "XM20/a_761_n2934#" "XM20/a_1393_n2498#"
+merge "XM20/a_1393_n2498#" "XM20/a_1077_n2498#"
+merge "XM20/a_1077_n2498#" "XM20/a_761_n2498#"
+merge "XM20/a_761_n2498#" "XM20/a_1393_n2062#"
+merge "XM20/a_1393_n2062#" "XM20/a_1077_n2062#"
+merge "XM20/a_1077_n2062#" "XM20/a_761_n2062#"
+merge "XM20/a_761_n2062#" "amp_via_2cut_103/m1_16088_n7926#"
+merge "amp_via_2cut_103/m1_16088_n7926#" "amp_via_2cut_101/m1_16088_n7926#"
+merge "amp_via_2cut_101/m1_16088_n7926#" "amp_via_2cut_57/m1_16088_n7926#"
+merge "amp_via_2cut_57/m1_16088_n7926#" "amp_via_2cut_59/m1_16088_n7926#"
+merge "amp_via_2cut_59/m1_16088_n7926#" "amp_via_2cut_14/m1_16088_n7926#"
+merge "amp_via_2cut_14/m1_16088_n7926#" "amp_via_2cut_18/m1_16088_n7926#"
+merge "amp_via_2cut_18/m1_16088_n7926#" "XM20/a_445_n2934#"
+merge "XM20/a_445_n2934#" "XM20/a_129_n2934#"
+merge "XM20/a_129_n2934#" "XM20/a_n187_n2934#"
+merge "XM20/a_n187_n2934#" "XM20/a_n503_n2934#"
+merge "XM20/a_n503_n2934#" "XM20/a_n819_n2934#"
+merge "XM20/a_n819_n2934#" "XM20/a_n1135_n2934#"
+merge "XM20/a_n1135_n2934#" "XM20/a_n1451_n2934#"
+merge "XM20/a_n1451_n2934#" "XM20/a_445_n2498#"
+merge "XM20/a_445_n2498#" "XM20/a_129_n2498#"
+merge "XM20/a_129_n2498#" "XM20/a_n187_n2498#"
+merge "XM20/a_n187_n2498#" "XM20/a_n503_n2498#"
+merge "XM20/a_n503_n2498#" "XM20/a_n819_n2498#"
+merge "XM20/a_n819_n2498#" "XM20/a_n1135_n2498#"
+merge "XM20/a_n1135_n2498#" "XM20/a_n1451_n2498#"
+merge "XM20/a_n1451_n2498#" "XM20/a_445_n2062#"
+merge "XM20/a_445_n2062#" "XM20/a_129_n2062#"
+merge "XM20/a_129_n2062#" "XM20/a_n187_n2062#"
+merge "XM20/a_n187_n2062#" "XM20/a_n503_n2062#"
+merge "XM20/a_n503_n2062#" "XM20/a_n819_n2062#"
+merge "XM20/a_n819_n2062#" "XM20/a_n1135_n2062#"
+merge "XM20/a_n1135_n2062#" "XM20/a_n1451_n2062#"
+merge "XM20/a_n1451_n2062#" "XM20/w_n1809_n3231#"
+merge "XM20/w_n1809_n3231#" "amp_via_2cut_99/m1_16088_n7926#"
+merge "amp_via_2cut_99/m1_16088_n7926#" "amp_via_2cut_97/m1_16088_n7926#"
+merge "amp_via_2cut_97/m1_16088_n7926#" "amp_via_2cut_95/m1_16088_n7926#"
+merge "amp_via_2cut_95/m1_16088_n7926#" "amp_via_2cut_92/m1_16088_n7926#"
+merge "amp_via_2cut_92/m1_16088_n7926#" "amp_via_2cut_90/m1_16088_n7926#"
+merge "amp_via_2cut_90/m1_16088_n7926#" "amp_via_2cut_88/m1_16088_n7926#"
+merge "amp_via_2cut_88/m1_16088_n7926#" "amp_via_2cut_86/m1_16088_n7926#"
+merge "amp_via_2cut_86/m1_16088_n7926#" "amp_via_2cut_84/m1_16088_n7926#"
+merge "amp_via_2cut_84/m1_16088_n7926#" "amp_via_2cut_61/m1_16088_n7926#"
+merge "amp_via_2cut_61/m1_16088_n7926#" "amp_via_2cut_46/m1_16088_n7926#"
+merge "amp_via_2cut_46/m1_16088_n7926#" "amp_via_2cut_48/m1_16088_n7926#"
+merge "amp_via_2cut_48/m1_16088_n7926#" "amp_via_2cut_51/m1_16088_n7926#"
+merge "amp_via_2cut_51/m1_16088_n7926#" "amp_via_2cut_53/m1_16088_n7926#"
+merge "amp_via_2cut_53/m1_16088_n7926#" "amp_via_2cut_55/m1_16088_n7926#"
+merge "amp_via_2cut_55/m1_16088_n7926#" "amp_via_2cut_43/m1_16088_n7926#"
+merge "amp_via_2cut_43/m1_16088_n7926#" "amp_via_2cut_45/m1_16088_n7926#"
+merge "amp_via_2cut_45/m1_16088_n7926#" "amp_via_2cut_34/m1_16088_n7926#"
+merge "amp_via_2cut_34/m1_16088_n7926#" "amp_via_2cut_16/m1_16088_n7926#"
+merge "amp_via_2cut_16/m1_16088_n7926#" "amp_via_2cut_32/m1_16088_n7926#"
+merge "amp_via_2cut_32/m1_16088_n7926#" "amp_via_2cut_29/m1_16088_n7926#"
+merge "amp_via_2cut_29/m1_16088_n7926#" "amp_via_2cut_30/m1_16088_n7926#"
+merge "amp_via_2cut_30/m1_16088_n7926#" "amp_via_2cut_27/m1_16088_n7926#"
+merge "amp_via_2cut_27/m1_16088_n7926#" "amp_via_2cut_2/m1_16088_n7926#"
+merge "amp_via_2cut_2/m1_16088_n7926#" "amp_via_2cut_1/m1_16088_n7926#"
+merge "amp_via_2cut_1/m1_16088_n7926#" "XM12/a_1393_n100#"
+merge "XM12/a_1393_n100#" "XM12/a_1077_n100#"
+merge "XM12/a_1077_n100#" "XM12/a_761_n100#"
+merge "XM12/a_761_n100#" "amp_via_2cut_36/m1_16088_n7926#"
+merge "amp_via_2cut_36/m1_16088_n7926#" "amp_via_2cut_38/m1_16088_n7926#"
+merge "amp_via_2cut_38/m1_16088_n7926#" "amp_via_2cut_338/m1_16088_n7926#"
+merge "amp_via_2cut_338/m1_16088_n7926#" "XM6/a_287_n100#"
+merge "XM6/a_287_n100#" "XM6/a_n29_n100#"
+merge "XM6/a_n29_n100#" "XM6/a_n345_n100#"
+merge "XM6/a_n345_n100#" "amp_via_2cut_337/m1_16088_n7926#"
+merge "amp_via_2cut_337/m1_16088_n7926#" "amp_via_2cut_336/m1_16088_n7926#"
+merge "amp_via_2cut_336/m1_16088_n7926#" "XM12/a_445_n100#"
+merge "XM12/a_445_n100#" "XM12/a_129_n100#"
+merge "XM12/a_129_n100#" "XM12/a_n187_n100#"
+merge "XM12/a_n187_n100#" "XM12/a_n503_n100#"
+merge "XM12/a_n503_n100#" "XM12/a_n819_n100#"
+merge "XM12/a_n819_n100#" "XM12/a_n1135_n100#"
+merge "XM12/a_n1135_n100#" "XM12/a_n1451_n100#"
+merge "XM12/a_n1451_n100#" "XM12/w_n1809_n397#"
+merge "XM12/w_n1809_n397#" "amp_via_2cut_40/m1_16088_n7926#"
+merge "amp_via_2cut_40/m1_16088_n7926#" "amp_via_2cut_4/m1_16088_n7926#"
+merge "amp_via_2cut_4/m1_16088_n7926#" "amp_via_2cut_12/m1_16088_n7926#"
+merge "amp_via_2cut_12/m1_16088_n7926#" "amp_via_2cut_10/m1_16088_n7926#"
+merge "amp_via_2cut_10/m1_16088_n7926#" "amp_via_2cut_8/m1_16088_n7926#"
+merge "amp_via_2cut_8/m1_16088_n7926#" "amp_via_2cut_6/m1_16088_n7926#"
+merge "amp_via_2cut_6/m1_16088_n7926#" "amp_via_2cut_21/m1_16088_n7926#"
+merge "amp_via_2cut_21/m1_16088_n7926#" "amp_via_2cut_315/m1_16088_n7926#"
+merge "amp_via_2cut_315/m1_16088_n7926#" "XM6/w_n545_n397#"
+merge "XM6/w_n545_n397#" "amp_via_2cut_331/m1_16088_n7926#"
+merge "amp_via_2cut_331/m1_16088_n7926#" "XM5/a_287_n100#"
+merge "XM5/a_287_n100#" "XM5/a_n29_n100#"
+merge "XM5/a_n29_n100#" "XM5/a_n345_n100#"
+merge "XM5/a_n345_n100#" "XM5/w_n545_n397#"
+merge "XM5/w_n545_n397#" "amp_via_2cut_330/m1_16088_n7926#"
+merge "amp_via_2cut_330/m1_16088_n7926#" "amp_via_2cut_329/m1_16088_n7926#"
+merge "amp_via_2cut_329/m1_16088_n7926#" "XM25/a_208_n100#"
+merge "XM25/a_208_n100#" "XM25/a_n108_n100#"
+merge "XM25/a_n108_n100#" "XM25/w_n466_n397#"
+merge "XM25/w_n466_n397#" "amp_via_2cut_24/m1_16088_n7926#"
+merge "amp_via_2cut_24/m1_16088_n7926#" "amp_via_2cut_317/m1_16088_n7926#"
+merge "amp_via_2cut_317/m1_16088_n7926#" "XM27/w_n545_n397#"
+merge "XM27/w_n545_n397#" "XR1/R2_11"
+merge "XR1/R2_11" "vdd"
+merge "amp_via_2cut_332/m1_16088_n7926#" "XM27/a_n187_n100#" -1527.06 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -28951 -2346 -20261 -1156 0 0 0 0 0 0 0 0
+merge "XM27/a_n187_n100#" "XM22/a_187_n188#"
+merge "XM22/a_187_n188#" "XM22/a_29_n188#"
+merge "XM22/a_29_n188#" "XM22/a_n129_n188#"
+merge "XM22/a_n129_n188#" "XM22/a_n287_n188#"
+merge "XM22/a_n287_n188#" "XM30/a_50_n100#"
+merge "XM30/a_50_n100#" "amp_via_2cut_323/m1_16088_n7926#"
+merge "amp_via_2cut_323/m1_16088_n7926#" "amp_via_2cut_325/m1_16088_n7926#"
+merge "amp_via_2cut_325/m1_16088_n7926#" "m2_526_2596#"
+merge "m2_526_2596#" "amp_via_2cut_350/m1_16088_n7926#"
+merge "amp_via_2cut_350/m1_16088_n7926#" "m1_3154_1409#"
+merge "m1_3154_1409#" "m1_502_1401#"
+merge "amp_via_2cut_357/m1_16088_n7926#" "XM7/a_129_n100#" -581.447 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -18032 -1060 -10349 -698 0 0 0 0 0 0 0 0
+merge "XM7/a_129_n100#" "XM7/a_n187_n100#"
+merge "XM7/a_n187_n100#" "amp_via_2cut_355/m1_16088_n7926#"
+merge "amp_via_2cut_355/m1_16088_n7926#" "amp_via_2cut_344/m1_16088_n7926#"
+merge "amp_via_2cut_344/m1_16088_n7926#" "m2_2845_2323#"
+merge "m2_2845_2323#" "XM9/a_n29_n100#"
+merge "XM7/a_n29_n100#" "XM7/a_n321_n322#" -14000.8 0 0 0 0 0 0 0 0 0 0 -9996 -656 0 0 -212448 -9668 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -967771 -66380 -56380 -3602 -44480 -2542 0 0 0 0 0 0 0 0
+merge "XM7/a_n321_n322#" "amp_via_2cut_358/m1_16088_n7926#"
+merge "amp_via_2cut_358/m1_16088_n7926#" "amp_via_2cut_365/m1_16088_n7926#"
+merge "amp_via_2cut_365/m1_16088_n7926#" "XM22/a_287_n100#"
+merge "XM22/a_287_n100#" "amp_via_2cut_361/m1_16088_n7926#"
+merge "amp_via_2cut_361/m1_16088_n7926#" "XM22/a_n345_n100#"
+merge "XM22/a_n345_n100#" "XM22/a_n29_n100#"
+merge "XM22/a_n29_n100#" "amp_via_2cut_363/m1_16088_n7926#"
+merge "amp_via_2cut_363/m1_16088_n7926#" "XM9/a_n401_n322#"
+merge "XM9/a_n401_n322#" "amp_via_2cut_343/m1_16088_n7926#"
+merge "amp_via_2cut_343/m1_16088_n7926#" "XM8/a_50_n100#"
+merge "XM8/a_50_n100#" "XM8/a_n242_n322#"
+merge "XM8/a_n242_n322#" "XM1/a_n321_n322#"
+merge "XM1/a_n321_n322#" "XM29/a_n108_n100#"
+merge "XM29/a_n108_n100#" "XM29/a_n242_n322#"
+merge "XM29/a_n242_n322#" "XM30/a_n108_n100#"
+merge "XM30/a_n108_n100#" "XM30/a_n242_n322#"
+merge "XM30/a_n242_n322#" "amp_via_2cut_319/m1_16088_n7926#"
+merge "amp_via_2cut_319/m1_16088_n7926#" "amp_via_2cut_326/m1_16088_n7926#"
+merge "amp_via_2cut_326/m1_16088_n7926#" "amp_via_2cut_369/m1_16088_n7926#"
+merge "amp_via_2cut_369/m1_16088_n7926#" "XM24/a_n108_n100#"
+merge "XM24/a_n108_n100#" "XM13/S"
+merge "XM13/S" "amp_via_2cut_346/m1_16088_n7926#"
+merge "amp_via_2cut_346/m1_16088_n7926#" "XXD2/a_n147_n147#"
+merge "XXD2/a_n147_n147#" "XM22/a_n479_n322#"
+merge "XM22/a_n479_n322#" "XM24/a_n242_n322#"
+merge "XM24/a_n242_n322#" "XM13/B"
+merge "XM13/B" "XXD1/a_n147_n147#"
+merge "XXD1/a_n147_n147#" "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n242_n322#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n242_n322#" "XR1/B"
+merge "XR1/B" "vss"
+merge "vss" "w_435_n1106#"
+merge "XM12/a_1451_n197#" "XM12/a_1293_n197#" -2778.21 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -158706 -11722 -15488 -740 0 0 0 0 0 0 0 0
+merge "XM12/a_1293_n197#" "XM12/a_1135_n197#"
+merge "XM12/a_1135_n197#" "XM12/a_977_n197#"
+merge "XM12/a_977_n197#" "XM12/a_819_n197#"
+merge "XM12/a_819_n197#" "XM6/a_n187_n100#"
+merge "XM6/a_n187_n100#" "amp_via_2cut_334/m1_16088_n7926#"
+merge "amp_via_2cut_334/m1_16088_n7926#" "XM12/a_661_n197#"
+merge "XM12/a_661_n197#" "XM12/a_503_n197#"
+merge "XM12/a_503_n197#" "XM12/a_345_n197#"
+merge "XM12/a_345_n197#" "XM12/a_187_n197#"
+merge "XM12/a_187_n197#" "XM12/a_29_n197#"
+merge "XM12/a_29_n197#" "XM12/a_n129_n197#"
+merge "XM12/a_n129_n197#" "XM12/a_n287_n197#"
+merge "XM12/a_n287_n197#" "XM12/a_n445_n197#"
+merge "XM12/a_n445_n197#" "XM12/a_n603_n197#"
+merge "XM12/a_n603_n197#" "XM12/a_n761_n197#"
+merge "XM12/a_n761_n197#" "XM12/a_n919_n197#"
+merge "XM12/a_n919_n197#" "XM12/a_n1077_n197#"
+merge "XM12/a_n1077_n197#" "XM12/a_n1235_n197#"
+merge "XM12/a_n1235_n197#" "XM12/a_n1393_n197#"
+merge "XM12/a_n1393_n197#" "XM12/a_n1551_n197#"
+merge "XM12/a_n1551_n197#" "amp_via_2cut_324/m1_16088_n7926#"
+merge "amp_via_2cut_324/m1_16088_n7926#" "m1_651_3930#"
+merge "m1_651_3930#" "XM9/a_n267_n100#"
+merge "XM7/a_29_n188#" "XM7/a_n129_n188#" -1989.79 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24637 -2454 -16134 -1076 0 0 0 0 0 0 0 0
+merge "XM7/a_n129_n188#" "XM8/a_n50_n188#"
+merge "XM8/a_n50_n188#" "amp_via_2cut_351/m1_16088_n7926#"
+merge "amp_via_2cut_351/m1_16088_n7926#" "m1_2293_2165#"
+merge "m1_2293_2165#" "amp_via_2cut_359/m1_16088_n7926#"
+merge "amp_via_2cut_359/m1_16088_n7926#" "XM24/a_n50_n188#"
+merge "XM24/a_n50_n188#" "m1_2725_1516#"
+merge "m1_2725_1516#" "XM13/D"
+merge "XM13/D" "m1_1865_1553#"
+merge "m1_1865_1553#" "XM13/G"
+merge "XM13/G" "m1_1780_1785#"
+merge "m1_1780_1785#" "amp_via_2cut_366/m1_16088_n7926#"
+merge "amp_via_2cut_366/m1_16088_n7926#" "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_50_n100#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_50_n100#" "amp_via_2cut_340/m1_16088_n7926#"
+merge "amp_via_2cut_340/m1_16088_n7926#" "nbias"
+merge "XR1/R1_7" "XR1/R1_6" -76.2443 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -42100 -1884 0 0 0 0 0 0 0 0 0 0
+merge "XR1/R1_6" "m1_3383_n226#"
+merge "XM6/a_129_n100#" "XM6/a_187_n197#" -823.559 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -33684 -2460 -15424 -738 0 0 0 0 0 0 0 0
+merge "XM6/a_187_n197#" "XM6/a_29_n197#"
+merge "XM6/a_29_n197#" "XM6/a_n129_n197#"
+merge "XM6/a_n129_n197#" "XM6/a_n287_n197#"
+merge "XM6/a_n287_n197#" "amp_via_2cut_333/m1_16088_n7926#"
+merge "amp_via_2cut_333/m1_16088_n7926#" "m1_3198_3148#"
+merge "m1_3198_3148#" "amp_via_2cut_342/m1_16088_n7926#"
+merge "amp_via_2cut_342/m1_16088_n7926#" "m2_3105_2460#"
+merge "m2_3105_2460#" "XM9/a_209_n100#"
+merge "amp_via_2cut_328/m1_16088_n7926#" "amp_via_2cut_368/m1_16088_n7926#" -1259.6 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16132 -1710 -2425 -294 0 0 0 0 0 0 0 0
+merge "amp_via_2cut_368/m1_16088_n7926#" "in"
+merge "in" "XXD2/a_n45_n45#"
+merge "XXD2/a_n45_n45#" "m1_587_1791#"
+merge "m1_587_1791#" "XM27/a_n129_n197#"
+merge "XM27/a_n129_n197#" "XM27/a_n287_n197#"
+merge "XM27/a_n287_n197#" "XM9/a_n209_n188#"
+merge "XM9/a_n209_n188#" "XM1/a_n129_n188#"
+merge "XM1/a_n129_n188#" "m1_866_3066#"
+merge "XR1/R2_2" "XR1/R2_1" -76.5881 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -42100 -1884 0 0 0 0 0 0 0 0 0 0
+merge "XR1/R2_1" "m1_650_604#"
+merge "amp_via_2cut_320/m1_16088_n7926#" "XM27/a_n29_n100#" -828.558 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -22264 -1336 -16192 -1018 0 0 0 0 0 0 0 0
+merge "XM27/a_n29_n100#" "amp_via_2cut_322/m1_16088_n7926#"
+merge "amp_via_2cut_322/m1_16088_n7926#" "XM27/a_287_n100#"
+merge "XM27/a_287_n100#" "XM25/a_50_n100#"
+merge "XM25/a_50_n100#" "amp_via_2cut_316/m1_16088_n7926#"
+merge "amp_via_2cut_316/m1_16088_n7926#" "amp_via_2cut_321/m1_16088_n7926#"
+merge "amp_via_2cut_321/m1_16088_n7926#" "vcomp"
+merge "vcomp" "XM27/a_n345_n100#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n108_n100#" "XR1/R2_0" -176.033 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24005 -1366 0 0 0 0 0 0 0 0 0 0
+merge "XR1/R2_0" "m1_651_936#"
+merge "XR1/R1_1" "XR1/R1_0" -155.005 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -42100 -1884 0 0 0 0 0 0 0 0 0 0
+merge "XR1/R1_0" "m1_3383_770#"
+merge "XXD1/a_n45_n45#" "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n50_n188#" -635.87 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5233 -646 -8784 -632 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__nfet_g5v0d10v5_UNEQFS_0/a_n50_n188#" "amp_via_2cut_367/m1_16088_n7926#"
+merge "amp_via_2cut_367/m1_16088_n7926#" "m1_752_1281#"
+merge "m1_752_1281#" "amp_via_2cut_360/m1_16088_n7926#"
+merge "amp_via_2cut_360/m1_16088_n7926#" "ena"
+merge "ena" "m1_1397_1279#"
+merge "amp_via_2cut_335/m1_16088_n7926#" "amp_via_2cut_341/m1_16088_n7926#" -846.55 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -31189 -2387 -15616 -744 0 0 0 0 0 0 0 0
+merge "amp_via_2cut_341/m1_16088_n7926#" "m2_1930_2454#"
+merge "m2_1930_2454#" "XM1/a_129_n100#"
+merge "XM1/a_129_n100#" "XM5/a_129_n100#"
+merge "XM5/a_129_n100#" "XM5/a_187_n197#"
+merge "XM5/a_187_n197#" "XM5/a_29_n197#"
+merge "XM5/a_29_n197#" "XM5/a_n129_n197#"
+merge "XM5/a_n129_n197#" "XM5/a_n287_n197#"
+merge "XM5/a_n287_n197#" "m1_2295_3148#"
+merge "XR1/R1_3" "XR1/R1_2" -76.1249 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -42100 -1884 0 0 0 0 0 0 0 0 0 0
+merge "XR1/R1_2" "m1_3383_438#"
+merge "XR1/R1_5" "XR1/R1_4" -76.1249 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -42100 -1884 0 0 0 0 0 0 0 0 0 0
+merge "XR1/R1_4" "m1_3383_106#"
+merge "XM25/a_n266_n100#" "XM25/a_108_n197#" -478.944 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -20984 -2016 0 0 0 0 0 0 0 0 0 0
+merge "XM25/a_108_n197#" "XM25/a_n50_n197#"
+merge "XM25/a_n50_n197#" "XM25/a_n208_n197#"
+merge "XM25/a_n208_n197#" "XM24/a_50_n100#"
+merge "XM24/a_50_n100#" "pbias"
+merge "amp_via_2cut_318/m1_16088_n7926#" "XM27/a_129_n100#" -971.125 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -22169 -1614 -15006 -734 0 0 0 0 0 0 0 0
+merge "XM27/a_129_n100#" "XM29/a_50_n100#"
+merge "XM29/a_50_n100#" "XM29/a_n50_n188#"
+merge "XM29/a_n50_n188#" "XM30/a_n50_n188#"
+merge "XM30/a_n50_n188#" "amp_via_2cut_339/m1_16088_n7926#"
+merge "amp_via_2cut_339/m1_16088_n7926#" "m2_1340_2458#"
+merge "m2_1340_2458#" "m1_811_2614#"
+merge "XR1/R1_9" "XR1/R1_8" -76.1249 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -42100 -1884 0 0 0 0 0 0 0 0 0 0
+merge "XR1/R1_8" "m1_3383_n558#"
+merge "XR1/R1_11" "XR1/R1_10" -150.283 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -42100 -1884 0 0 0 0 0 0 0 0 0 0
+merge "XR1/R1_10" "m1_3383_n890#"
+merge "XR1/R2_8" "XR1/R2_7" -76.5881 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -42100 -1884 0 0 0 0 0 0 0 0 0 0
+merge "XR1/R2_7" "m1_650_n392#"
+merge "amp_via_2cut_354/m1_16088_n7926#" "XM1/a_n29_n100#" -372.357 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -12006 -706 -9664 -558 0 0 0 0 0 0 0 0
+merge "XM1/a_n29_n100#" "XM8/a_n108_n100#"
+merge "XM8/a_n108_n100#" "amp_via_2cut_356/m1_16088_n7926#"
+merge "amp_via_2cut_356/m1_16088_n7926#" "m2_1742_2323#"
+merge "XR1/R2_10" "XR1/R2_9" -76.5881 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -42100 -1884 0 0 0 0 0 0 0 0 0 0
+merge "XR1/R2_9" "m1_650_n724#"
+merge "XR1/R2_4" "XR1/R2_3" -76.5881 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -42100 -1884 0 0 0 0 0 0 0 0 0 0
+merge "XR1/R2_3" "m1_650_272#"
+merge "XR1/R2_6" "XR1/R2_5" -76.7389 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -42100 -1884 0 0 0 0 0 0 0 0 0 0
+merge "XR1/R2_5" "m1_650_n60#"
